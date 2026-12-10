@@ -1,0 +1,3838 @@
+[
+  {
+    "id": "apple-iphone-15-blue",
+    "categoryId": "phones",
+    "colorGroup": "iphone-15-128",
+    "color": {
+      "label": "Голубой",
+      "swatch": "#d5e5eb"
+    },
+    "name": "Apple iPhone 15 128 ГБ, голубой",
+    "summary": "6,1″ OLED · A16 Bionic",
+    "price": 61990,
+    "description": "Голубой iPhone 15 сочетает экран Super Retina XDR, 128 ГБ памяти и две задние камеры. Основной модуль снимает с разрешением 48 Мп, второй помогает захватить более широкий план.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,1″, 2556 × 1179, Super Retina XDR, 60 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A16 Bionic, 6 x 3,46 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "6 ГБ / 128 ГБ"
+      ],
+      [
+        "Камера",
+        "48+12 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "3349 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-15-blue.webp",
+      "width": 1088,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-15-blue-2.webp",
+        "width": 545,
+        "height": 1100,
+        "alt": "Apple iPhone 15 128 ГБ, голубой — экран, вид спереди"
+      },
+      {
+        "filename": "apple-iphone-15-blue-3.webp",
+        "width": 483,
+        "height": 671,
+        "alt": "Apple iPhone 15 128 ГБ, голубой — задняя панель под углом"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-15-pink",
+    "categoryId": "phones",
+    "colorGroup": "iphone-15-128",
+    "color": {
+      "label": "Розовый",
+      "swatch": "#f2c8d1"
+    },
+    "name": "Apple iPhone 15 128 ГБ, розовый",
+    "summary": "6,1″ OLED · камера 48 Мп",
+    "price": 60999,
+    "description": "Розовый iPhone 15 с компактным экраном Super Retina XDR. Встроенной памяти объёмом 128 ГБ достаточно для приложений, фотографий и музыки.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,1″, 2556 × 1179, Super Retina XDR, 60 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A16 Bionic, 6 x 3,46 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "6 ГБ / 128 ГБ"
+      ],
+      [
+        "Камера",
+        "48+12 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "3349 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-15-pink.webp",
+      "width": 1089,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-15-pink-2.webp",
+        "width": 545,
+        "height": 1100,
+        "alt": "Apple iPhone 15 128 ГБ, розовый — экран, вид спереди"
+      },
+      {
+        "filename": "apple-iphone-15-pink-3.webp",
+        "width": 495,
+        "height": 676,
+        "alt": "Apple iPhone 15 128 ГБ, розовый — задняя панель под углом"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-15-plus",
+    "categoryId": "phones",
+    "name": "Apple iPhone 15 Plus 128 ГБ, зелёный",
+    "summary": "6,7″ OLED · A16 Bionic",
+    "price": 58990,
+    "description": "Зелёный iPhone 15 Plus получил экран 6,7″ и чип A16 Bionic. Две задние камеры позволяют выбрать обычный ракурс или захватить больше пространства.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,7″, 2796 × 1290, Super Retina XDR, 60 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A16 Bionic, 6 x 3,46 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "6 ГБ / 128 ГБ"
+      ],
+      [
+        "Камера",
+        "48+12 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "4383 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-15-plus.webp",
+      "width": 1083,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-15-plus-2.webp",
+        "width": 540,
+        "height": 1100,
+        "alt": "Apple iPhone 15 Plus 128 ГБ, зелёный — экран, вид спереди"
+      },
+      {
+        "filename": "apple-iphone-15-plus-3.webp",
+        "width": 541,
+        "height": 1100,
+        "alt": "Apple iPhone 15 Plus 128 ГБ, зелёный — задняя панель с камерами"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-14-red",
+    "categoryId": "phones",
+    "name": "Apple iPhone 14 128 ГБ, красный",
+    "summary": "6,1″ OLED · A15 Bionic",
+    "price": 38400,
+    "description": "Красный iPhone 14 с экраном Super Retina XDR и накопителем на 128 ГБ. У обеих задних камер разрешение 12 Мп.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,1″, 2532 × 1170, Super Retina XDR, 60 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A15 Bionic, 6 x 3,23 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "6 ГБ / 128 ГБ"
+      ],
+      [
+        "Камера",
+        "12+12 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "3279 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-14-red.webp",
+      "width": 1100,
+      "height": 1097
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-14-red-2.webp",
+        "width": 548,
+        "height": 1100,
+        "alt": "Apple iPhone 14 128 ГБ, красный — экран, вид спереди"
+      },
+      {
+        "filename": "apple-iphone-14-red-3.webp",
+        "width": 556,
+        "height": 1100,
+        "alt": "Apple iPhone 14 128 ГБ, красный — задняя панель с камерами"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-16-ultramarine",
+    "categoryId": "phones",
+    "name": "Apple iPhone 16 128 ГБ, голубой",
+    "summary": "6,1″ OLED · Apple A18",
+    "price": 62400,
+    "description": "iPhone 16 в голубой расцветке с чипом A18 и экраном Super Retina XDR. Задний блок совмещает основную камеру на 48 Мп и сверхширокоугольную на 12 Мп.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,1″, 2556 × 1179, Super Retina XDR, 60 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A18, 6 x 3,78 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "8 ГБ / 128 ГБ"
+      ],
+      [
+        "Камера",
+        "48+12 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "3561 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-16-ultramarine.webp",
+      "width": 895,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-16-ultramarine-2.webp",
+        "width": 543,
+        "height": 1100,
+        "alt": "Apple iPhone 16 128 ГБ, голубой — задняя панель"
+      },
+      {
+        "filename": "apple-iphone-16-ultramarine-3.webp",
+        "width": 1048,
+        "height": 1100,
+        "alt": "Apple iPhone 16 128 ГБ, голубой — блок камер крупным планом"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-16e-black",
+    "categoryId": "phones",
+    "name": "Apple iPhone 16e 128 ГБ, чёрный",
+    "summary": "6,1″ OLED · 128 ГБ",
+    "price": 45399,
+    "description": "Чёрный iPhone 16e оснащён чипом A18 и экраном 6,1″. Основная камера на 48 Мп справляется с повседневной съёмкой, а фотографии и приложения хранятся во встроенной памяти объёмом 128 ГБ.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,1″, 2532 × 1170, Super Retina XDR"
+      ],
+      [
+        "Процессор",
+        "Apple A18"
+      ],
+      [
+        "Память",
+        "128 ГБ"
+      ],
+      [
+        "Основная камера",
+        "48 Мп"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-16e-black.webp",
+      "width": 907,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-16e-black-2.webp",
+        "width": 547,
+        "height": 1100,
+        "alt": "Apple iPhone 16e 128 ГБ, чёрный — задняя панель"
+      },
+      {
+        "filename": "apple-iphone-16e-black-3.webp",
+        "width": 468,
+        "height": 1100,
+        "alt": "Apple iPhone 16e 128 ГБ, чёрный — боковой профиль корпуса"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-16-pro-white",
+    "categoryId": "phones",
+    "name": "Apple iPhone 16 Pro 128 ГБ, белый",
+    "summary": "6,3″ OLED до 120 Гц · A18 Pro",
+    "price": 83680,
+    "description": "iPhone 16 Pro в белом цвете оснащён экраном с частотой обновления до 120 Гц. Система из трёх задних камер подходит для широких планов, портретов и съёмки с приближением.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,3″, 2622 × 1206, Super Retina XDR, 120 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A18 Pro, 6 x 3,89 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "8 ГБ / 128 ГБ"
+      ],
+      [
+        "Камера",
+        "48+48+12 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "3582 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-16-pro-white.webp",
+      "width": 889,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-16-pro-white-2.webp",
+        "width": 536,
+        "height": 1100,
+        "alt": "Apple iPhone 16 Pro 128 ГБ, белый — задняя панель"
+      },
+      {
+        "filename": "apple-iphone-16-pro-white-3.webp",
+        "width": 1052,
+        "height": 1100,
+        "alt": "Apple iPhone 16 Pro 128 ГБ, белый — блок камер крупным планом"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-17-lavender",
+    "categoryId": "phones",
+    "name": "Apple iPhone 17 256 ГБ, фиолетовый",
+    "summary": "6,3″ OLED до 120 Гц · A19",
+    "price": 75450,
+    "description": "Фиолетовый iPhone 17 с 256 ГБ памяти. Экран Super Retina XDR работает на частоте до 120 Гц, у обеих задних камер разрешение 48 Мп.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,3″, 2622 × 1206, Super Retina XDR, 120 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A19, 6"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "8 ГБ / 256 ГБ"
+      ],
+      [
+        "Камера",
+        "48+48 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "3692 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-17-lavender.webp",
+      "width": 624,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-17-lavender-2.webp",
+        "width": 536,
+        "height": 1100,
+        "alt": "Apple iPhone 17 256 ГБ, фиолетовый — задняя панель"
+      },
+      {
+        "filename": "apple-iphone-17-lavender-3.webp",
+        "width": 874,
+        "height": 1100,
+        "alt": "Apple iPhone 17 256 ГБ, фиолетовый — блок камер крупным планом"
+      }
+    ]
+  },
+  {
+    "id": "apple-iphone-17-pro-max-orange",
+    "categoryId": "phones",
+    "name": "Apple iPhone 17 Pro Max 256 ГБ, оранжевый",
+    "summary": "6,9″ OLED до 120 Гц · A19 Pro",
+    "price": 104880,
+    "description": "Оранжевый iPhone 17 Pro Max с большим экраном 6,9″ и чипом A19 Pro. Сзади установлены три камеры по 48 Мп, а встроенный накопитель рассчитан на 256 ГБ.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,9″, 2868 × 1320, Super Retina XDR, 120 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple A19 Pro, 6"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "12 ГБ / 256 ГБ"
+      ],
+      [
+        "Камера",
+        "48+48+48 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM"
+      ],
+      [
+        "Питание",
+        "5088 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-iphone-17-pro-max-orange.webp",
+      "width": 854,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-iphone-17-pro-max-orange-2.webp",
+        "width": 536,
+        "height": 1100,
+        "alt": "Apple iPhone 17 Pro Max 256 ГБ, оранжевый — задняя панель"
+      },
+      {
+        "filename": "apple-iphone-17-pro-max-orange-3.webp",
+        "width": 877,
+        "height": 1100,
+        "alt": "Apple iPhone 17 Pro Max 256 ГБ, оранжевый — блок камер крупным планом"
+      }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-s24-ultra-black",
+    "categoryId": "phones",
+    "name": "Samsung Galaxy S24 Ultra 256 ГБ, чёрный",
+    "summary": "6,8″ Dynamic AMOLED 2X · 120 Гц",
+    "price": 72457,
+    "description": "Чёрный Galaxy S24 Ultra с чипом Snapdragon 8 Gen 3 for Galaxy и 12 ГБ оперативной памяти. Основная камера на 200 Мп дополняется сверхширокоугольной камерой и двумя телеобъективами.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,8″, 3120 × 1440, Dynamic AMOLED 2X, 120 Гц"
+      ],
+      [
+        "Процессор",
+        "Qualcomm Snapdragon 8 Gen 3 for Galaxy, 8 x 3,39 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "12 ГБ / 256 ГБ"
+      ],
+      [
+        "Камера",
+        "200+50+12+10 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "5000 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "samsung-galaxy-s24-ultra-black.webp",
+      "width": 1085,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "samsung-galaxy-s24-ultra-black-2.webp",
+        "width": 543,
+        "height": 1100,
+        "alt": "Samsung Galaxy S24 Ultra 256 ГБ, чёрный — вид спереди с выключенным экраном"
+      },
+      {
+        "filename": "samsung-galaxy-s24-ultra-black-3.webp",
+        "width": 552,
+        "height": 1100,
+        "alt": "Samsung Galaxy S24 Ultra 256 ГБ, чёрный — задняя панель с камерами"
+      }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-s25-ultra-silverblue",
+    "categoryId": "phones",
+    "name": "Samsung Galaxy S25 Ultra 256 ГБ, синий",
+    "summary": "6,9″ Dynamic AMOLED 2X · 120 Гц",
+    "price": 69490,
+    "description": "Синий Galaxy S25 Ultra с экраном 6,9″ и процессором Snapdragon 8 Elite for Galaxy. Накопитель в этой конфигурации вмещает 256 ГБ.",
+    "specs": [
+      [
+        "Дисплей",
+        "6,9″, 3120 × 1440, Dynamic AMOLED 2X, 120 Гц"
+      ],
+      [
+        "Процессор",
+        "Qualcomm Snapdragon 8 Elite for Galaxy, 8 x 4,47 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "12 ГБ / 256 ГБ"
+      ],
+      [
+        "Камера",
+        "200+50+50+10 Мп"
+      ],
+      [
+        "Связь",
+        "3G, 4G, 5G, eSIM, Nano-SIM"
+      ],
+      [
+        "Питание",
+        "5000 мА·ч (Li-Ion)"
+      ]
+    ],
+    "image": {
+      "filename": "samsung-galaxy-s25-ultra-silverblue.webp",
+      "width": 1100,
+      "height": 1073
+    },
+    "gallery": [
+      {
+        "filename": "samsung-galaxy-s25-ultra-silverblue-2.webp",
+        "width": 537,
+        "height": 1100,
+        "alt": "Samsung Galaxy S25 Ultra 256 ГБ, синий — вид спереди с выключенным экраном"
+      },
+      {
+        "filename": "samsung-galaxy-s25-ultra-silverblue-3.webp",
+        "width": 543,
+        "height": 1100,
+        "alt": "Samsung Galaxy S25 Ultra 256 ГБ, синий — задняя панель с камерами"
+      }
+    ]
+  },
+  {
+    "id": "apple-ipad-air-m1",
+    "categoryId": "phones",
+    "name": "Apple iPad Air (5‑го поколения) Wi‑Fi 64 ГБ, синий",
+    "summary": "10,9″ IPS · Apple M1",
+    "price": 45220,
+    "description": "Синий iPad Air пятого поколения с чипом M1 и IPS-экраном. Планшет подключается к Wi‑Fi 6 и оснащён 64 ГБ встроенной памяти.",
+    "specs": [
+      [
+        "Дисплей",
+        "2360 × 1640, IPS, 60 Гц"
+      ],
+      [
+        "Процессор",
+        "Apple M1, 8 × 3,2 ГГц"
+      ],
+      [
+        "Память (ОЗУ/ПЗУ)",
+        "8 ГБ/64 ГБ"
+      ],
+      [
+        "Связь",
+        "Wi-Fi 4 (802.11n), 5 (802.11ac), 6 (802.11ax)"
+      ],
+      [
+        "Питание",
+        "7606 мА·ч"
+      ],
+      [
+        "ОС",
+        "iPadOS 15"
+      ]
+    ],
+    "image": {
+      "filename": "apple-ipad-air-m1.webp",
+      "width": 813,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-ipad-air-m1-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple iPad Air (5‑го поколения) Wi‑Fi 64 ГБ, синий — задняя панель"
+      },
+      {
+        "filename": "apple-ipad-air-m1-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple iPad Air (5‑го поколения) Wi‑Fi 64 ГБ, синий — камера крупным планом"
+      }
+    ]
+  },
+  {
+    "id": "apple-macbook-air-m2",
+    "categoryId": "laptops",
+    "name": "Apple MacBook Air 13,6″ (M2, 2022) MLY13, Starlight",
+    "summary": "Apple M2 · 8 ГБ / SSD 256 ГБ",
+    "price": 82900,
+    "description": "MacBook Air в цвете Starlight с чипом M2, 8 ГБ оперативной памяти и SSD на 256 ГБ. В комплекте с этой конфигурацией установлена macOS.",
+    "specs": [
+      [
+        "Экран",
+        "13,6″"
+      ],
+      [
+        "Процессор",
+        "Apple M2, 8 ядер"
+      ],
+      [
+        "Память",
+        "8 ГБ / SSD 256 ГБ"
+      ],
+      [
+        "Графика",
+        "Apple M2, 8 ядер"
+      ],
+      [
+        "Операционная система",
+        "macOS"
+      ]
+    ],
+    "image": {
+      "filename": "apple-macbook-air-m2.webp",
+      "width": 1100,
+      "height": 845
+    },
+    "gallery": [
+      {
+        "filename": "apple-macbook-air-m2-2.webp",
+        "width": 1100,
+        "height": 845,
+        "alt": "Apple MacBook Air 13,6″ (M2, 2022) MLY13, Starlight — открытый ноутбук, вид спереди"
+      },
+      {
+        "filename": "apple-macbook-air-m2-3.webp",
+        "width": 1100,
+        "height": 845,
+        "alt": "Apple MacBook Air 13,6″ (M2, 2022) MLY13, Starlight — внешняя крышка"
+      }
+    ]
+  },
+  {
+    "id": "apple-macbook-air-m3",
+    "categoryId": "laptops",
+    "name": "Apple MacBook Air 13,6″ (M3, 2024), чёрный",
+    "summary": "Apple M3 · 8 ГБ / SSD 512 ГБ",
+    "price": 87540,
+    "description": "MacBook Air 2024 года с чипом M3 и SSD на 512 ГБ. Экран с разрешением 2560 × 1664 подходит для работы с текстом, фотографиями и видео.",
+    "specs": [
+      [
+        "Экран",
+        "13,6″ (2560 × 1664)"
+      ],
+      [
+        "Процессор",
+        "Apple M3 (4 + 4)"
+      ],
+      [
+        "Память",
+        "ОЗУ/8 ГБ, SSD/512 ГБ"
+      ],
+      [
+        "ОС",
+        "macOS"
+      ],
+      [
+        "Вес",
+        "1,24 кг"
+      ]
+    ],
+    "image": {
+      "filename": "apple-macbook-air-m3.webp",
+      "width": 1100,
+      "height": 733
+    },
+    "gallery": [
+      {
+        "filename": "apple-macbook-air-m3-2.webp",
+        "width": 1100,
+        "height": 733,
+        "alt": "Apple MacBook Air 13,6″ (M3, 2024), чёрный — клавиатура и трекпад"
+      },
+      {
+        "filename": "apple-macbook-air-m3-3.webp",
+        "width": 1100,
+        "height": 733,
+        "alt": "Apple MacBook Air 13,6″ (M3, 2024), чёрный — два боковых профиля"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-ideapad-slim-3-15abr8",
+    "categoryId": "laptops",
+    "name": "Lenovo IdeaPad Slim 3 15ABR8, серый",
+    "summary": "Ryzen 7 7730U · 16 ГБ / SSD 512 ГБ",
+    "price": 49571,
+    "description": "Серый IdeaPad Slim 3 с IPS-экраном 15,6″ и процессором Ryzen 7. Эта конфигурация оснащена 16 ГБ оперативной памяти и поставляется без операционной системы.",
+    "specs": [
+      [
+        "Экран",
+        "15,6″ (1920 × 1080) IPS"
+      ],
+      [
+        "Процессор",
+        "AMD Ryzen 7 7730U (8 x 2 ГГц)"
+      ],
+      [
+        "Память",
+        "ОЗУ/16 ГБ, SSD/512 ГБ"
+      ],
+      [
+        "ОС",
+        "без ОС"
+      ],
+      [
+        "Вес",
+        "1,62 кг"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "47 Вт*ч"
+      ]
+    ],
+    "image": {
+      "filename": "lenovo-ideapad-slim-3-15abr8.webp",
+      "width": 799,
+      "height": 667
+    },
+    "gallery": [
+      {
+        "filename": "lenovo-ideapad-slim-3-15abr8-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Lenovo IdeaPad Slim 3 15ABR8, серый — выключенный ноутбук, вид спереди"
+      },
+      {
+        "filename": "lenovo-ideapad-slim-3-15abr8-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Lenovo IdeaPad Slim 3 15ABR8, серый — открытый ноутбук под углом"
+      }
+    ]
+  },
+  {
+    "id": "asus-vivobook-x1504va-bq5738",
+    "categoryId": "laptops",
+    "name": "ASUS Vivobook X1504VA-BQ5738, серебристый",
+    "summary": "Core 5 120U · 8 ГБ / SSD 512 ГБ",
+    "price": 51626,
+    "description": "Серебристый Vivobook с экраном Full HD, процессором Intel Core 5 120U и SSD на 512 ГБ. Операционная система в этой конфигурации не установлена.",
+    "specs": [
+      [
+        "Экран",
+        "15,6″ (1920 × 1080) IPS"
+      ],
+      [
+        "Процессор",
+        "Intel Core 5 120U (2 x 1,4 ГГц + 8 x 0,9 ГГц)"
+      ],
+      [
+        "Память",
+        "ОЗУ/8 ГБ, SSD/512 ГБ"
+      ],
+      [
+        "ОС",
+        "без ОС"
+      ],
+      [
+        "Вес",
+        "1,7 кг"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "42 Вт*ч"
+      ]
+    ],
+    "image": {
+      "filename": "asus-vivobook-x1504va-bq5738.webp",
+      "width": 1100,
+      "height": 580
+    },
+    "gallery": [
+      {
+        "filename": "asus-vivobook-x1504va-bq5738-2.webp",
+        "width": 1100,
+        "height": 745,
+        "alt": "ASUS Vivobook X1504VA-BQ5738, серебристый — открытый ноутбук под углом слева"
+      },
+      {
+        "filename": "asus-vivobook-x1504va-bq5738-3.webp",
+        "width": 1100,
+        "height": 746,
+        "alt": "ASUS Vivobook X1504VA-BQ5738, серебристый — открытый ноутбук под углом справа"
+      }
+    ]
+  },
+  {
+    "id": "huawei-matebook-d15-bod-wdi9",
+    "categoryId": "laptops",
+    "name": "HUAWEI MateBook D 15 BOD-WDI9, Space Grey",
+    "summary": "Core i3‑1115G4 · 8 ГБ / SSD 256 ГБ",
+    "price": 36490,
+    "description": "MateBook D 15 в цвете Space Grey с IPS-экраном 15,6″. В конфигурации BOD‑WDI9 установлены SSD на 256 ГБ и Windows 11 Home Single Language.",
+    "specs": [
+      [
+        "Экран",
+        "15,6″ (1920 × 1080) IPS"
+      ],
+      [
+        "Процессор",
+        "Intel Core i3-1115G4 (2 x 3 ГГц)"
+      ],
+      [
+        "Память",
+        "ОЗУ/8 ГБ, SSD/256 ГБ"
+      ],
+      [
+        "ОС",
+        "Windows 11 Home Single Language"
+      ],
+      [
+        "Вес",
+        "1,56 кг"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "42 Вт*ч"
+      ]
+    ],
+    "image": {
+      "filename": "huawei-matebook-d15-bod-wdi9.webp",
+      "width": 1100,
+      "height": 849
+    },
+    "gallery": [
+      {
+        "filename": "huawei-matebook-d15-bod-wdi9-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "HUAWEI MateBook D 15 BOD-WDI9, Space Grey — выключенный ноутбук, вид спереди"
+      },
+      {
+        "filename": "huawei-matebook-d15-bod-wdi9-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "HUAWEI MateBook D 15 BOD-WDI9, Space Grey — открытый ноутбук под углом"
+      }
+    ]
+  },
+  {
+    "id": "acer-aspire-5-a515-58m-53e8",
+    "categoryId": "laptops",
+    "name": "Acer Aspire 5 A515-58M-53E8, серый",
+    "summary": "Core i5‑13420H · 16 ГБ / SSD 512 ГБ",
+    "price": 66700,
+    "description": "Серый Aspire 5 с Full HD-экраном и 16 ГБ оперативной памяти. Для файлов и приложений предусмотрен SSD на 512 ГБ, операционная система — Windows 11 Home.",
+    "specs": [
+      [
+        "Экран",
+        "15,6″ (1920 × 1080) IPS"
+      ],
+      [
+        "Процессор",
+        "Intel Core i5-13420H (4 x 2,1 ГГц + 4 x 1,5 ГГц)"
+      ],
+      [
+        "Память",
+        "ОЗУ/16 ГБ, SSD/512 ГБ"
+      ],
+      [
+        "ОС",
+        "Windows 11 Home"
+      ],
+      [
+        "Вес",
+        "1,8 кг"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "50 Вт*ч"
+      ]
+    ],
+    "image": {
+      "filename": "acer-aspire-5-a515-58m-53e8.webp",
+      "width": 1100,
+      "height": 844
+    },
+    "gallery": [
+      {
+        "filename": "acer-aspire-5-a515-58m-53e8-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Acer Aspire 5 A515-58M-53E8, серый — открытый ноутбук под углом"
+      },
+      {
+        "filename": "acer-aspire-5-a515-58m-53e8-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Acer Aspire 5 A515-58M-53E8, серый — ноутбук с наклонённой крышкой"
+      }
+    ]
+  },
+  {
+    "id": "apple-studio-display-2022",
+    "categoryId": "monitors",
+    "name": "Apple Studio Display 27″ VESA, серебристый",
+    "summary": "27″ 5K · крепление VESA",
+    "price": 243990,
+    "description": "Серебристый монитор Studio Display с панелью 5K и яркостью до 600 кд/м². Версия MMYQ3 комплектуется креплением VESA.",
+    "specs": [
+      [
+        "Диагональ",
+        "27″"
+      ],
+      [
+        "Разрешение экрана",
+        "5120 × 2880"
+      ],
+      [
+        "Частота обновления экрана",
+        "60 Гц"
+      ],
+      [
+        "Тип матрицы",
+        "IPS"
+      ],
+      [
+        "Крепление",
+        "Адаптер VESA (MMYQ3)"
+      ]
+    ],
+    "image": {
+      "filename": "apple-studio-display-2022.webp",
+      "width": 1100,
+      "height": 636
+    },
+    "gallery": [
+      {
+        "filename": "apple-studio-display-2022-2.webp",
+        "width": 1000,
+        "height": 591,
+        "alt": "Apple Studio Display 27″ VESA, серебристый — задняя панель с креплением"
+      },
+      {
+        "filename": "apple-studio-display-2022-3.webp",
+        "width": 404,
+        "height": 705,
+        "alt": "Apple Studio Display 27″ VESA, серебристый — боковой профиль"
+      }
+    ]
+  },
+  {
+    "id": "dell-g2723h",
+    "categoryId": "monitors",
+    "name": "Dell G2723H 27″, чёрный",
+    "summary": "27″ Full HD · до 280 Гц",
+    "price": 28792,
+    "description": "Игровой монитор Dell с панелью IPS и высокой частотой обновления. К нему можно подключить компьютер через DisplayPort, а консоль или другой источник — через HDMI.",
+    "specs": [
+      [
+        "Диагональ",
+        "27″"
+      ],
+      [
+        "Разрешение экрана",
+        "1920 × 1080"
+      ],
+      [
+        "Частота обновления экрана",
+        "До 280 Гц"
+      ],
+      [
+        "Тип матрицы",
+        "IPS"
+      ],
+      [
+        "Входы",
+        "DisplayPort 1.4, 2 × HDMI 2.0"
+      ]
+    ],
+    "image": {
+      "filename": "dell-g2723h.webp",
+      "width": 1100,
+      "height": 860
+    },
+    "gallery": [
+      {
+        "filename": "dell-g2723h-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Dell G2723H 27″, чёрный — выключенный экран, вид спереди"
+      },
+      {
+        "filename": "dell-g2723h-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Dell G2723H 27″, чёрный — выключенный экран под углом"
+      }
+    ]
+  },
+  {
+    "id": "asus-proart-pa278qv",
+    "categoryId": "monitors",
+    "name": "ASUS ProArt PA278QV 27″, чёрный",
+    "summary": "27″ QHD · IPS · 75 Гц",
+    "price": 26990,
+    "description": "ProArt PA278QV с разрешением 2560 × 1440 удобен для работы с изображениями и несколькими окнами. В наборе входов есть DisplayPort, HDMI и DVI‑D.",
+    "specs": [
+      [
+        "Диагональ",
+        "27″"
+      ],
+      [
+        "Разрешение экрана",
+        "2560 × 1440"
+      ],
+      [
+        "Частота обновления экрана",
+        "75 Гц"
+      ],
+      [
+        "Тип матрицы",
+        "IPS"
+      ]
+    ],
+    "image": {
+      "filename": "asus-proart-pa278qv.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "asus-proart-pa278qv-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "ASUS ProArt PA278QV 27″, чёрный — монитор на подставке под углом"
+      },
+      {
+        "filename": "asus-proart-pa278qv-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "ASUS ProArt PA278QV 27″, чёрный — экран в вертикальном положении"
+      }
+    ]
+  },
+  {
+    "id": "lg-27up850n-w",
+    "categoryId": "monitors",
+    "name": "LG 27UP850N-W 27″, белый",
+    "summary": "27″ 4K · IPS · USB‑C",
+    "price": 51880,
+    "description": "Белый монитор LG с разрешением 3840 × 2160. Подключение через USB‑C удобно для совместимого ноутбука, а HDMI и DisplayPort позволяют подключить другие источники.",
+    "specs": [
+      [
+        "Диагональ",
+        "27″"
+      ],
+      [
+        "Разрешение экрана",
+        "3840 × 2160"
+      ],
+      [
+        "Частота обновления экрана",
+        "60 Гц"
+      ],
+      [
+        "Тип матрицы",
+        "IPS"
+      ]
+    ],
+    "image": {
+      "filename": "lg-27up850n-w.webp",
+      "width": 1100,
+      "height": 906
+    },
+    "gallery": [
+      {
+        "filename": "lg-27up850n-w-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "LG 27UP850N-W 27″, белый — монитор на подставке под углом"
+      },
+      {
+        "filename": "lg-27up850n-w-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "LG 27UP850N-W 27″, белый — выключенный экран, вид спереди"
+      }
+    ]
+  },
+  {
+    "id": "aoc-24g2sp",
+    "categoryId": "monitors",
+    "name": "AOC 24G2SP 23,8″, чёрный",
+    "summary": "23,8″ Full HD · IPS · 165 Гц",
+    "price": 11399,
+    "description": "Игровой AOC с IPS-панелью Full HD и частотой 165 Гц. Поддержка Adaptive‑Sync помогает сделать движение плавнее в совместимых играх.",
+    "specs": [
+      [
+        "Диагональ",
+        "23,8″"
+      ],
+      [
+        "Разрешение экрана",
+        "1920 × 1080"
+      ],
+      [
+        "Частота обновления экрана",
+        "165 Гц"
+      ],
+      [
+        "Тип матрицы",
+        "IPS"
+      ]
+    ],
+    "image": {
+      "filename": "aoc-24g2sp.webp",
+      "width": 1100,
+      "height": 969
+    },
+    "gallery": [
+      {
+        "filename": "aoc-24g2sp-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "AOC 24G2SP 23,8″, чёрный — монитор на подставке под углом"
+      },
+      {
+        "filename": "aoc-24g2sp-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "AOC 24G2SP 23,8″, чёрный — выключенный экран, вид спереди"
+      }
+    ]
+  },
+  {
+    "id": "samsung-odyssey-g5-s27cg550ei",
+    "categoryId": "monitors",
+    "name": "Samsung Odyssey G5 G55C S27CG550EI 27″, чёрный",
+    "summary": "27″ QHD · VA · 165 Гц",
+    "price": 16479,
+    "description": "Изогнутый Samsung Odyssey G5 с панелью VA и разрешением QHD. Частота 165 Гц подходит для динамичных игр, а кривизна 1000R обрамляет поле зрения.",
+    "specs": [
+      [
+        "Диагональ",
+        "27″"
+      ],
+      [
+        "Разрешение экрана",
+        "2560 × 1440"
+      ],
+      [
+        "Частота обновления экрана",
+        "165 Гц"
+      ],
+      [
+        "Тип матрицы",
+        "VA"
+      ],
+      [
+        "Радиус кривизны",
+        "1000R"
+      ]
+    ],
+    "image": {
+      "filename": "samsung-odyssey-g5-s27cg550ei.webp",
+      "width": 1100,
+      "height": 859
+    },
+    "gallery": [
+      {
+        "filename": "samsung-odyssey-g5-s27cg550ei-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Samsung Odyssey G5 G55C S27CG550EI 27″, чёрный — изогнутый экран, вид спереди"
+      },
+      {
+        "filename": "samsung-odyssey-g5-s27cg550ei-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Samsung Odyssey G5 G55C S27CG550EI 27″, чёрный — изогнутый экран под углом"
+      }
+    ]
+  },
+  {
+    "id": "apple-watch-ultra-2",
+    "categoryId": "watches",
+    "name": "Apple Watch Ultra 2 49 мм, чёрный корпус, чёрный ремешок",
+    "summary": "49 мм · OLED · чёрный ремешок",
+    "price": 64000,
+    "description": "Apple Watch Ultra 2 в чёрном корпусе с чёрным ремешком. У часов экран OLED, беспроводная связь по Bluetooth и Wi‑Fi, а корпус защищён от пыли по стандарту IP6X.",
+    "specs": [
+      [
+        "Экран",
+        "1,9″ OLED, 502 × 410"
+      ],
+      [
+        "Корпус",
+        "49 мм, чёрный"
+      ],
+      [
+        "Ремешок",
+        "Чёрный"
+      ],
+      [
+        "Степень защиты",
+        "IP6X"
+      ],
+      [
+        "Беспроводная связь",
+        "Bluetooth, NFC, Wi-Fi"
+      ],
+      [
+        "Совместимость",
+        "iOS 17 и выше"
+      ]
+    ],
+    "image": {
+      "filename": "apple-watch-ultra-2.webp",
+      "width": 705,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-watch-ultra-2-2.webp",
+        "width": 421,
+        "height": 1100,
+        "alt": "Apple Watch Ultra 2 49 мм, чёрный корпус, чёрный ремешок — ремешок крупным планом"
+      },
+      {
+        "filename": "apple-watch-ultra-2-3.webp",
+        "width": 949,
+        "height": 1100,
+        "alt": "Apple Watch Ultra 2 49 мм, чёрный корпус, чёрный ремешок — корпус с экраном и застёгнутым ремешком"
+      }
+    ]
+  },
+  {
+    "id": "apple-watch-series-10-42",
+    "categoryId": "watches",
+    "name": "Apple Watch Series 10 42 мм, коралловый ремешок",
+    "summary": "42 мм · OLED · коралловый ремешок",
+    "price": 36999,
+    "description": "Apple Watch Series 10 с коралловым ремешком и экраном OLED диагональю 1,77″. Часы показывают уведомления, отслеживают пульс и помогают наблюдать за качеством сна.",
+    "specs": [
+      [
+        "Экран",
+        "1,77″ OLED, 374 × 446"
+      ],
+      [
+        "Время работы",
+        "36 ч"
+      ],
+      [
+        "Измерения",
+        "продолжительность и качество сна, пульс, уровень кислорода в крови, ЭКГ"
+      ],
+      [
+        "Навигация",
+        "BeiDou, Galileo, GPS, ГЛОНАСС"
+      ],
+      [
+        "Степень защиты",
+        "IP6X"
+      ],
+      [
+        "Беспроводная связь",
+        "Bluetooth, Wi-Fi"
+      ],
+      [
+        "Ремешок",
+        "Коралловый"
+      ]
+    ],
+    "image": {
+      "filename": "apple-watch-series-10-42.webp",
+      "width": 577,
+      "height": 820
+    },
+    "gallery": [
+      {
+        "filename": "apple-watch-series-10-42-2.webp",
+        "width": 496,
+        "height": 739,
+        "alt": "Apple Watch Series 10 42 мм, коралловый ремешок — коралловый ремешок крупным планом"
+      },
+      {
+        "filename": "apple-watch-series-10-42-3.webp",
+        "width": 715,
+        "height": 820,
+        "alt": "Apple Watch Series 10 42 мм, коралловый ремешок — корпус с экраном и застёгнутым ремешком"
+      }
+    ]
+  },
+  {
+    "id": "apple-watch-se-2022-40",
+    "categoryId": "watches",
+    "name": "Apple Watch SE 2022 40 мм, Starlight",
+    "summary": "40 мм · OLED · Starlight",
+    "price": 26850,
+    "description": "Apple Watch SE 2022 в расцветке Starlight с 40-миллиметровым корпусом. Модель подсчитывает шаги, отслеживает сон и записывает маршрут с помощью спутниковой навигации.",
+    "specs": [
+      [
+        "Экран",
+        "1,57″ OLED, 394 × 324"
+      ],
+      [
+        "Измерения",
+        "количество шагов, потраченные калории, продолжительность и качество сна, пройденное расстояние"
+      ],
+      [
+        "Навигация",
+        "Galileo, GPS, QZSS, ГЛОНАСС"
+      ],
+      [
+        "Беспроводная связь",
+        "Bluetooth, NFC, Wi-Fi"
+      ],
+      [
+        "Цвет",
+        "Starlight"
+      ]
+    ],
+    "image": {
+      "filename": "apple-watch-se-2022-40.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-watch-se-2022-40-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple Watch SE 2022 40 мм, Starlight — корпус с выключенным экраном спереди"
+      },
+      {
+        "filename": "apple-watch-se-2022-40-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple Watch SE 2022 40 мм, Starlight — корпус и ремешок сбоку"
+      }
+    ]
+  },
+  {
+    "id": "samsung-galaxy-watch7-44",
+    "categoryId": "watches",
+    "name": "Samsung Galaxy Watch7 44 мм, серебристые",
+    "summary": "44 мм · Super AMOLED · IP68",
+    "price": 14990,
+    "description": "Серебристые Galaxy Watch7 с экраном Super AMOLED и защитой корпуса IP68. Часы поддерживают спутниковую навигацию и измеряют показатели физической активности.",
+    "specs": [
+      [
+        "Экран",
+        "1,47″ Super AMOLED, 480 × 480"
+      ],
+      [
+        "Измерения",
+        "артериальное давление, биоимпедансный анализ (БИА), количество шагов, потраченные калории"
+      ],
+      [
+        "Навигация",
+        "BeiDou, Galileo, GPS, ГЛОНАСС"
+      ],
+      [
+        "Степень защиты",
+        "IP68"
+      ],
+      [
+        "Беспроводная связь",
+        "Bluetooth, NFC, Wi-Fi"
+      ],
+      [
+        "Корпус",
+        "Серебристый"
+      ],
+      [
+        "Ремешок",
+        "Серебристый"
+      ]
+    ],
+    "image": {
+      "filename": "samsung-galaxy-watch7-44.webp",
+      "width": 657,
+      "height": 725
+    },
+    "gallery": [
+      {
+        "filename": "samsung-galaxy-watch7-44-2.webp",
+        "width": 594,
+        "height": 736,
+        "alt": "Samsung Galaxy Watch7 44 мм, серебристые — циферблат и ремешок спереди"
+      },
+      {
+        "filename": "samsung-galaxy-watch7-44-3.webp",
+        "width": 631,
+        "height": 726,
+        "alt": "Samsung Galaxy Watch7 44 мм, серебристые — корпус с циферблатом под углом"
+      }
+    ]
+  },
+  {
+    "id": "garmin-venu-3",
+    "categoryId": "watches",
+    "name": "Garmin Venu 3, серебристый корпус, белый ремешок",
+    "summary": "AMOLED 1,4″ · GPS · белый ремешок",
+    "price": 65999,
+    "description": "Garmin Venu 3 с серебристым корпусом и белым ремешком подходит для тренировок и повседневной активности. Есть спутниковая навигация, измерение пульса и отслеживание сна.",
+    "specs": [
+      [
+        "Экран",
+        "1,4″ AMOLED, 454 × 454"
+      ],
+      [
+        "Время работы",
+        "624 ч"
+      ],
+      [
+        "Измерения",
+        "потраченные калории, продолжительность и качество сна, пройденное расстояние, пульс"
+      ],
+      [
+        "Навигация",
+        "Galileo, GPS, ГЛОНАСС"
+      ],
+      [
+        "Беспроводная связь",
+        "ANT+, Bluetooth, NFC, Wi-Fi"
+      ],
+      [
+        "Корпус",
+        "Серебристый"
+      ],
+      [
+        "Ремешок",
+        "Белый"
+      ]
+    ],
+    "image": {
+      "filename": "garmin-venu-3.webp",
+      "width": 728,
+      "height": 790
+    },
+    "gallery": [
+      {
+        "filename": "garmin-venu-3-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Garmin Venu 3, серебристый корпус, белый ремешок — выключенный экран и застёгнутый ремешок"
+      },
+      {
+        "filename": "garmin-venu-3-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Garmin Venu 3, серебристый корпус, белый ремешок — выключенный экран спереди"
+      }
+    ]
+  },
+  {
+    "id": "amazfit-balance-a2287",
+    "categoryId": "watches",
+    "name": "Amazfit Balance A2287, серый корпус, чёрный ремешок",
+    "summary": "AMOLED 1,5″ · GPS · чёрный ремешок",
+    "price": 22490,
+    "description": "Amazfit Balance с серым корпусом, чёрным ремешком и круглым AMOLED-дисплеем. Часы поддерживают GPS и собирают данные о пульсе, сне и активности.",
+    "specs": [
+      [
+        "Экран",
+        "1,5″ AMOLED, 480 × 480"
+      ],
+      [
+        "Время работы",
+        "600 ч"
+      ],
+      [
+        "Измерения",
+        "биоимпедансный анализ (БИА), продолжительность и качество сна, пульс, уровень кислорода в крови"
+      ],
+      [
+        "Навигация",
+        "BeiDou, Galileo, GPS, ГЛОНАСС"
+      ],
+      [
+        "Беспроводная связь",
+        "Bluetooth, Wi-Fi"
+      ],
+      [
+        "Корпус",
+        "Серый"
+      ],
+      [
+        "Ремешок",
+        "Чёрный"
+      ]
+    ],
+    "image": {
+      "filename": "amazfit-balance-a2287.webp",
+      "width": 848,
+      "height": 816
+    },
+    "gallery": [
+      {
+        "filename": "amazfit-balance-a2287-2.webp",
+        "width": 656,
+        "height": 848,
+        "alt": "Amazfit Balance A2287, серый корпус, чёрный ремешок — циферблат спереди"
+      },
+      {
+        "filename": "amazfit-balance-a2287-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Amazfit Balance A2287, серый корпус, чёрный ремешок — корпус под углом с выключенным экраном"
+      }
+    ]
+  },
+  {
+    "id": "apple-airpods-max-lightning",
+    "categoryId": "headphones",
+    "name": "Apple AirPods Max (2020), серые",
+    "summary": "Bluetooth 5.0 · до 20 ч",
+    "price": 37990,
+    "description": "Серые полноразмерные наушники AirPods Max 2020 года с активным шумоподавлением. Подключаются по Bluetooth и работают до 20 часов от заряда.",
+    "specs": [
+      [
+        "Тип конструкции",
+        "охватывающие"
+      ],
+      [
+        "Тип соединения",
+        "Bluetooth 5.0"
+      ],
+      [
+        "Активное шумоподавление",
+        "есть"
+      ],
+      [
+        "Время работы",
+        "до 20 ч"
+      ],
+      [
+        "Диапазон частот",
+        "8 Гц - 20000 Гц"
+      ],
+      [
+        "Сопротивление",
+        "32Ω"
+      ]
+    ],
+    "image": {
+      "filename": "apple-airpods-max-lightning.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-airpods-max-lightning-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple AirPods Max (2020), серые — внешняя сторона чашек и оголовье"
+      },
+      {
+        "filename": "apple-airpods-max-lightning-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple AirPods Max (2020), серые — амбушюры с внутренней стороны"
+      }
+    ]
+  },
+  {
+    "id": "apple-airpods-pro-2-lightning",
+    "categoryId": "headphones",
+    "name": "Apple AirPods Pro 2 (2022), белые",
+    "summary": "Внутриканальные · до 6 ч",
+    "price": 15990,
+    "description": "Белые AirPods Pro второго поколения в версии 2022 года. Поддерживают активное шумоподавление, Bluetooth 5.3 и беспроводную зарядку кейса.",
+    "specs": [
+      [
+        "Тип конструкции",
+        "внутриканальные"
+      ],
+      [
+        "Тип соединения",
+        "Bluetooth 5.3"
+      ],
+      [
+        "Активное шумоподавление",
+        "есть"
+      ],
+      [
+        "Время работы",
+        "до 6 ч"
+      ],
+      [
+        "Беспроводная зарядка",
+        "есть"
+      ],
+      [
+        "Степень пылевлагозащиты",
+        "IPX4"
+      ]
+    ],
+    "image": {
+      "filename": "apple-airpods-pro-2-lightning.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-airpods-pro-2-lightning-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple AirPods Pro 2 (2022), белые — наушники со стороны внешних микрофонов"
+      },
+      {
+        "filename": "apple-airpods-pro-2-lightning-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple AirPods Pro 2 (2022), белые — силиконовые насадки и звуководы"
+      }
+    ]
+  },
+  {
+    "id": "sony-wh-1000xm5",
+    "categoryId": "headphones",
+    "name": "Sony WH-1000XM5, чёрные",
+    "summary": "Беспроводные и проводные · до 40 ч",
+    "price": 25490,
+    "description": "Чёрные Sony WH‑1000XM5 подключаются по Bluetooth или аудиокабелю. Активное шумоподавление помогает приглушить окружающие звуки во время работы и поездок.",
+    "specs": [
+      [
+        "Тип конструкции",
+        "охватывающие"
+      ],
+      [
+        "Тип соединения",
+        "проводной, Bluetooth 5.2, кабель 1,5 м"
+      ],
+      [
+        "Активное шумоподавление",
+        "есть"
+      ],
+      [
+        "Время работы",
+        "до 40 ч"
+      ],
+      [
+        "Диапазон частот",
+        "20 Гц - 40000 Гц"
+      ],
+      [
+        "Сопротивление",
+        "48Ω"
+      ]
+    ],
+    "image": {
+      "filename": "sony-wh-1000xm5.webp",
+      "width": 1100,
+      "height": 1099
+    },
+    "gallery": [
+      {
+        "filename": "sony-wh-1000xm5-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony WH-1000XM5, чёрные — внешняя сторона чашек и оголовье"
+      },
+      {
+        "filename": "sony-wh-1000xm5-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony WH-1000XM5, чёрные — амбушюры с внутренней стороны"
+      }
+    ]
+  },
+  {
+    "id": "bose-quietcomfort-2023",
+    "categoryId": "headphones",
+    "name": "Bose QuietComfort 2023, чёрные",
+    "summary": "Bluetooth 5.1 · до 24 ч",
+    "price": 19990,
+    "description": "Полноразмерные Bose QuietComfort с активным шумоподавлением. В беспроводном режиме работают до 24 часов, для проводного подключения предусмотрен кабель.",
+    "specs": [
+      [
+        "Тип конструкции",
+        "охватывающие"
+      ],
+      [
+        "Тип соединения",
+        "проводной, Bluetooth 5.1, кабель 1,2 м"
+      ],
+      [
+        "Активное шумоподавление",
+        "есть"
+      ],
+      [
+        "Время работы",
+        "до 24 ч"
+      ],
+      [
+        "Диапазон частот",
+        "20 Гц - 20000 Гц"
+      ]
+    ],
+    "image": {
+      "filename": "bose-quietcomfort-2023.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "bose-quietcomfort-2023-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Bose QuietComfort 2023, чёрные — внешняя сторона чашек и оголовье"
+      },
+      {
+        "filename": "bose-quietcomfort-2023-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Bose QuietComfort 2023, чёрные — амбушюры с внутренней стороны"
+      }
+    ]
+  },
+  {
+    "id": "sennheiser-momentum-4",
+    "categoryId": "headphones",
+    "name": "Sennheiser Momentum 4 Wireless, чёрные",
+    "summary": "Bluetooth 5.2 · до 60 ч",
+    "price": 20990,
+    "description": "Чёрные Sennheiser Momentum 4 поддерживают подключение по Bluetooth и кабелю. Предусмотрено активное шумоподавление, заявленное время работы — до 60 часов.",
+    "specs": [
+      [
+        "Тип конструкции",
+        "охватывающие"
+      ],
+      [
+        "Тип соединения",
+        "проводной, Bluetooth 5.2, кабель 1,2 м"
+      ],
+      [
+        "Активное шумоподавление",
+        "есть"
+      ],
+      [
+        "Время работы",
+        "до 60 ч"
+      ],
+      [
+        "Диапазон частот",
+        "6 Гц - 22000 Гц"
+      ],
+      [
+        "Сопротивление",
+        "60Ω"
+      ]
+    ],
+    "image": {
+      "filename": "sennheiser-momentum-4.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "sennheiser-momentum-4-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sennheiser Momentum 4 Wireless, чёрные — внешняя сторона чашек и оголовье"
+      },
+      {
+        "filename": "sennheiser-momentum-4-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sennheiser Momentum 4 Wireless, чёрные — амбушюры с внутренней стороны"
+      }
+    ]
+  },
+  {
+    "id": "jbl-tune-770nc",
+    "categoryId": "headphones",
+    "name": "JBL Tune 770NC, синие",
+    "summary": "Bluetooth 5.3 · до 70 ч",
+    "price": 7190,
+    "description": "Синие JBL Tune 770NC с чашками, закрывающими уши. Поддерживают Bluetooth и кабель, а активное шумоподавление помогает в шумной обстановке.",
+    "specs": [
+      [
+        "Тип конструкции",
+        "охватывающие"
+      ],
+      [
+        "Тип соединения",
+        "Bluetooth 5.3, кабель 1,2 м"
+      ],
+      [
+        "Активное шумоподавление",
+        "есть"
+      ],
+      [
+        "Время работы",
+        "до 70 ч"
+      ],
+      [
+        "Диапазон частот",
+        "20 Гц - 20000 Гц"
+      ],
+      [
+        "Сопротивление",
+        "32Ω"
+      ]
+    ],
+    "image": {
+      "filename": "jbl-tune-770nc.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "jbl-tune-770nc-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "JBL Tune 770NC, синие — синие чашки и оголовье"
+      },
+      {
+        "filename": "jbl-tune-770nc-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "JBL Tune 770NC, синие — амбушюры с внутренней стороны"
+      }
+    ]
+  },
+  {
+    "id": "apple-homepod-mini-orange",
+    "categoryId": "speakers",
+    "name": "Apple HomePod mini, оранжевая",
+    "summary": "AirPlay · Siri · питание от сети",
+    "price": 17990,
+    "description": "Оранжевая умная колонка HomePod mini поддерживает Siri, AirPlay и Matter. Она подключается к Wi‑Fi и питается от сети.",
+    "specs": [
+      [
+        "Интерфейсы",
+        "AirPlay, Bluetooth, Matter, Wi-Fi"
+      ],
+      [
+        "Формат акустики",
+        "1.0"
+      ],
+      [
+        "Материал",
+        "пластик, ткань"
+      ],
+      [
+        "Формат системы",
+        "1.0"
+      ],
+      [
+        "Голосовой помощник",
+        "Siri"
+      ],
+      [
+        "Питание",
+        "От сети"
+      ]
+    ],
+    "image": {
+      "filename": "apple-homepod-mini-orange.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-homepod-mini-orange-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple HomePod mini, оранжевая — верхняя сенсорная панель"
+      },
+      {
+        "filename": "apple-homepod-mini-orange-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple HomePod mini, оранжевая — сетчатый корпус сбоку"
+      }
+    ]
+  },
+  {
+    "id": "jbl-flip-6",
+    "categoryId": "speakers",
+    "name": "JBL Flip 6, чёрная",
+    "summary": "Bluetooth · до 12 ч",
+    "price": 10500,
+    "description": "Чёрная портативная колонка JBL Flip 6 подключается к телефону через Bluetooth. Аккумулятор рассчитан на воспроизведение до 12 часов.",
+    "specs": [
+      [
+        "Интерфейсы воспроизведения",
+        "Bluetooth"
+      ],
+      [
+        "Время работы",
+        "до 12 ч"
+      ],
+      [
+        "Диапазон частот",
+        "63 Гц - 20000 Гц"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "4800 мА·ч"
+      ]
+    ],
+    "image": {
+      "filename": "jbl-flip-6.webp",
+      "width": 1099,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "jbl-flip-6-2.webp",
+        "width": 1099,
+        "height": 1100,
+        "alt": "JBL Flip 6, чёрная — решётка с логотипом JBL спереди"
+      },
+      {
+        "filename": "jbl-flip-6-3.webp",
+        "width": 1099,
+        "height": 1100,
+        "alt": "JBL Flip 6, чёрная — торцевой пассивный излучатель"
+      }
+    ]
+  },
+  {
+    "id": "jbl-charge-5",
+    "categoryId": "speakers",
+    "name": "JBL Charge 5, синяя",
+    "summary": "Bluetooth · до 20 ч",
+    "price": 11430,
+    "description": "Синяя JBL Charge 5 с Bluetooth-подключением и аккумулятором на 7500 мА·ч. Заявленное время воспроизведения — до 20 часов.",
+    "specs": [
+      [
+        "Интерфейсы воспроизведения",
+        "Bluetooth"
+      ],
+      [
+        "Время работы",
+        "до 20 ч"
+      ],
+      [
+        "Диапазон частот",
+        "60 Гц - 20000 Гц"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "7500 мА·ч"
+      ]
+    ],
+    "image": {
+      "filename": "jbl-charge-5.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "jbl-charge-5-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "JBL Charge 5, синяя — решётка с логотипом JBL спереди"
+      },
+      {
+        "filename": "jbl-charge-5-3.webp",
+        "width": 1100,
+        "height": 1099,
+        "alt": "JBL Charge 5, синяя — торцевой пассивный излучатель"
+      }
+    ]
+  },
+  {
+    "id": "sony-srs-xb100",
+    "categoryId": "speakers",
+    "name": "Sony SRS-XB100, чёрная",
+    "summary": "Bluetooth · до 16 ч",
+    "price": 9990,
+    "description": "Чёрная мини-колонка Sony SRS‑XB100 для музыки со смартфона по Bluetooth. От одного заряда работает до 16 часов.",
+    "specs": [
+      [
+        "Интерфейсы воспроизведения",
+        "Bluetooth"
+      ],
+      [
+        "Время работы",
+        "до 16 ч"
+      ],
+      [
+        "Диапазон частот",
+        "100 Гц - 7000 Гц"
+      ]
+    ],
+    "image": {
+      "filename": "sony-srs-xb100.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "sony-srs-xb100-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony SRS-XB100, чёрная — верхняя решётка динамика"
+      },
+      {
+        "filename": "sony-srs-xb100-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony SRS-XB100, чёрная — разъём и кнопки на корпусе"
+      }
+    ]
+  },
+  {
+    "id": "marshall-emberton-2",
+    "categoryId": "speakers",
+    "name": "Marshall Emberton II, чёрная",
+    "summary": "20 Вт · стерео · до 30 ч",
+    "price": 16990,
+    "description": "Чёрная Marshall Emberton II с двумя каналами и суммарной мощностью 20 Вт. Колонка работает от аккумулятора до 30 часов и подключается по Bluetooth.",
+    "specs": [
+      [
+        "Интерфейсы воспроизведения",
+        "Bluetooth"
+      ],
+      [
+        "Время работы",
+        "до 30 ч"
+      ],
+      [
+        "Мощность",
+        "20 Вт"
+      ],
+      [
+        "Диапазон частот",
+        "60 Гц - 20000 Гц"
+      ],
+      [
+        "Стереосистема",
+        "есть"
+      ]
+    ],
+    "image": {
+      "filename": "marshall-emberton-2.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "marshall-emberton-2-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Marshall Emberton II, чёрная — передняя решётка с логотипом Marshall"
+      },
+      {
+        "filename": "marshall-emberton-2-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Marshall Emberton II, чёрная — противоположная сторона корпуса"
+      }
+    ]
+  },
+  {
+    "id": "jbl-go-4",
+    "categoryId": "speakers",
+    "name": "JBL GO 4, фиолетовая",
+    "summary": "Bluetooth · до 7 ч",
+    "price": 4835,
+    "description": "Компактная фиолетовая JBL GO 4 воспроизводит музыку через Bluetooth. Ёмкость аккумулятора составляет 850 мА·ч, время работы — до 7 часов.",
+    "specs": [
+      [
+        "Интерфейсы воспроизведения",
+        "Bluetooth"
+      ],
+      [
+        "Время работы",
+        "до 7 ч"
+      ],
+      [
+        "Диапазон частот",
+        "90 Гц - 20000 Гц"
+      ],
+      [
+        "Ёмкость аккумулятора",
+        "850 мА·ч"
+      ]
+    ],
+    "image": {
+      "filename": "jbl-go-4.webp",
+      "width": 1100,
+      "height": 1099
+    },
+    "gallery": [
+      {
+        "filename": "jbl-go-4-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "JBL GO 4, фиолетовая — передняя решётка с логотипом JBL"
+      },
+      {
+        "filename": "jbl-go-4-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "JBL GO 4, фиолетовая — боковая грань и петля"
+      }
+    ]
+  },
+  {
+    "id": "logitech-g502-hero",
+    "categoryId": "peripherals",
+    "name": "Мышь Logitech G502 HERO (910-005470), чёрная",
+    "summary": "25 600 dpi · 1000 Гц",
+    "price": 2711,
+    "description": "Чёрная проводная мышь с датчиком до 25 600 dpi и программируемыми кнопками. Частота опроса 1000 Гц подходит для быстрых перемещений в игре.",
+    "specs": [
+      [
+        "Подключение",
+        "проводная"
+      ],
+      [
+        "Разрешение датчика",
+        "25600 dpi"
+      ],
+      [
+        "Частота опроса",
+        "1000 Гц"
+      ],
+      [
+        "Вес",
+        "121 г"
+      ]
+    ],
+    "image": {
+      "filename": "logitech-g502-hero.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "logitech-g502-hero-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Мышь Logitech G502 HERO (910-005470), чёрная — колесо прокрутки и верхние кнопки"
+      },
+      {
+        "filename": "logitech-g502-hero-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Мышь Logitech G502 HERO (910-005470), чёрная — левые боковые кнопки"
+      }
+    ]
+  },
+  {
+    "id": "logitech-mx-master-3s",
+    "categoryId": "peripherals",
+    "name": "Мышь Logitech MX Master 3S (910-006560), серая",
+    "summary": "Bluetooth и радиоканал · 8000 dpi",
+    "price": 8120,
+    "description": "Серая беспроводная MX Master 3S с тихими кнопками и датчиком до 8000 dpi. Подключается по Bluetooth или через радиоканал.",
+    "specs": [
+      [
+        "Подключение",
+        "беспроводная"
+      ],
+      [
+        "Беспроводное подключение",
+        "Bluetooth, радиоканал"
+      ],
+      [
+        "Разрешение датчика",
+        "8000 dpi"
+      ],
+      [
+        "Вес",
+        "141 г"
+      ]
+    ],
+    "image": {
+      "filename": "logitech-mx-master-3s.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "logitech-mx-master-3s-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Мышь Logitech MX Master 3S (910-006560), серая — корпус и колесо прокрутки под углом"
+      },
+      {
+        "filename": "logitech-mx-master-3s-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Мышь Logitech MX Master 3S (910-006560), серая — боковые кнопки и боковое колесо"
+      }
+    ]
+  },
+  {
+    "id": "logitech-g-pro-x-superlight-2",
+    "categoryId": "peripherals",
+    "name": "Мышь Logitech G PRO X SUPERLIGHT 2 (910-006642), белая",
+    "summary": "60 г · беспроводная · до 44 000 dpi",
+    "price": 14200,
+    "description": "Белая игровая мышь весом 60 г с подключением по радиоканалу. Для настройки под игру предусмотрены программируемые кнопки.",
+    "specs": [
+      [
+        "Подключение",
+        "беспроводная"
+      ],
+      [
+        "Беспроводное подключение",
+        "радиоканал"
+      ],
+      [
+        "Разрешение датчика",
+        "44000 dpi"
+      ],
+      [
+        "Частота опроса",
+        "8000 Гц"
+      ],
+      [
+        "Вес",
+        "60 г"
+      ]
+    ],
+    "image": {
+      "filename": "logitech-g-pro-x-superlight-2.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "logitech-g-pro-x-superlight-2-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Мышь Logitech G PRO X SUPERLIGHT 2 (910-006642), белая — верх корпуса с колесом прокрутки"
+      },
+      {
+        "filename": "logitech-g-pro-x-superlight-2-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Мышь Logitech G PRO X SUPERLIGHT 2 (910-006642), белая — боковая грань и кнопки"
+      }
+    ]
+  },
+  {
+    "id": "logitech-k380",
+    "categoryId": "peripherals",
+    "name": "Клавиатура Logitech K380, серая",
+    "summary": "Bluetooth · формат 75%",
+    "price": 3888,
+    "description": "Компактная серая Logitech K380 с мембранным механизмом. Подключается по Bluetooth и занимает меньше места на столе благодаря формату 75%.",
+    "specs": [
+      [
+        "Тип клавиатуры",
+        "мембранная"
+      ],
+      [
+        "Подключение",
+        "беспроводная"
+      ],
+      [
+        "Интерфейс подключения",
+        "Bluetooth"
+      ],
+      [
+        "Формат клавиатуры",
+        "75%"
+      ],
+      [
+        "Материал корпуса",
+        "пластик"
+      ]
+    ],
+    "image": {
+      "filename": "logitech-k380.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "logitech-k380-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Клавиатура Logitech K380, серая — клавиатура под углом"
+      },
+      {
+        "filename": "logitech-k380-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Клавиатура Logitech K380, серая — клавиши быстрого переключения устройств"
+      }
+    ]
+  },
+  {
+    "id": "keychron-k2",
+    "categoryId": "peripherals",
+    "name": "Клавиатура Keychron K2, чёрная",
+    "summary": "Механическая · формат 75% · RGB",
+    "price": 13167,
+    "description": "Чёрная механическая клавиатура Keychron K2 с подсветкой RGB. Работает с кабелем или через Bluetooth, компактный формат сохраняет ряд функциональных клавиш.",
+    "specs": [
+      [
+        "Тип клавиатуры",
+        "механическая"
+      ],
+      [
+        "Подключение",
+        "проводная + беспроводная"
+      ],
+      [
+        "Интерфейс подключения",
+        "Bluetooth"
+      ],
+      [
+        "Формат клавиатуры",
+        "75%"
+      ],
+      [
+        "Подсветка клавиш",
+        "RGB"
+      ],
+      [
+        "Материал корпуса",
+        "алюминий, пластик"
+      ]
+    ],
+    "image": {
+      "filename": "keychron-k2.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "keychron-k2-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Клавиатура Keychron K2, чёрная — раскладка клавиш сверху"
+      },
+      {
+        "filename": "keychron-k2-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Клавиатура Keychron K2, чёрная — корпус и профиль клавиш под углом"
+      }
+    ]
+  },
+  {
+    "id": "logitech-c920s-hd-pro",
+    "categoryId": "peripherals",
+    "name": "Веб-камера Logitech C920s HD PRO, чёрная",
+    "summary": "Full HD · USB‑A · микрофон",
+    "price": 7910,
+    "description": "Веб-камера Logitech для видеозвонков с разрешением до 1920 × 1080. Встроенный микрофон передаёт звук, для подключения используется USB‑A.",
+    "specs": [
+      [
+        "Разрешение (видео)",
+        "1280 × 720, 1920 × 1080"
+      ],
+      [
+        "Число мегапикселей матрицы",
+        "2 Мп"
+      ],
+      [
+        "Угол обзора (градус)",
+        "78°"
+      ],
+      [
+        "Максимальная частота кадров",
+        "30 кадр./сек"
+      ],
+      [
+        "Разъём",
+        "USB Type-A"
+      ],
+      [
+        "Микрофон",
+        "Встроенный"
+      ]
+    ],
+    "image": {
+      "filename": "logitech-c920s-hd-pro.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "logitech-c920s-hd-pro-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Веб-камера Logitech C920s HD PRO, чёрная — объектив и раскрытое крепление"
+      },
+      {
+        "filename": "logitech-c920s-hd-pro-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Веб-камера Logitech C920s HD PRO, чёрная — корпус и крепление сбоку"
+      }
+    ]
+  },
+  {
+    "id": "sony-dualsense-white",
+    "categoryId": "gaming",
+    "name": "Sony DualSense CFI-ZCT1W, белый",
+    "summary": "PlayStation 5 · Bluetooth и USB‑C",
+    "price": 6089,
+    "description": "Белый контроллер DualSense для PlayStation 5. Подключается по Bluetooth или через USB‑C, поддерживает виброотдачу и питание от аккумулятора.",
+    "specs": [
+      [
+        "Совместимость",
+        "Android, iOS, ПК, PlayStation 5"
+      ],
+      [
+        "Подключение",
+        "USB Type-C, Bluetooth"
+      ],
+      [
+        "Питание",
+        "от USB, от аккумулятора"
+      ],
+      [
+        "Виброотдача",
+        "Есть"
+      ]
+    ],
+    "image": {
+      "filename": "sony-dualsense-white.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "sony-dualsense-white-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony DualSense CFI-ZCT1W, белый — задняя сторона контроллера"
+      },
+      {
+        "filename": "sony-dualsense-white-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony DualSense CFI-ZCT1W, белый — боковой профиль контроллера"
+      }
+    ]
+  },
+  {
+    "id": "nintendo-switch-pro-controller",
+    "categoryId": "gaming",
+    "name": "Nintendo Switch Pro, чёрный",
+    "summary": "Nintendo Switch · Bluetooth",
+    "price": 8490,
+    "description": "Чёрный Nintendo Switch Pro с матовым покрытием и беспроводным подключением по Bluetooth. Встроенный аккумулятор позволяет играть без кабеля.",
+    "specs": [
+      [
+        "Совместимость",
+        "Nintendo Switch"
+      ],
+      [
+        "Подключение",
+        "Bluetooth"
+      ],
+      [
+        "Питание",
+        "Встроенный аккумулятор"
+      ],
+      [
+        "Виброотдача",
+        "Есть"
+      ],
+      [
+        "Покрытие",
+        "Матовое"
+      ]
+    ],
+    "image": {
+      "filename": "nintendo-switch-pro-controller.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "nintendo-switch-pro-controller-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Nintendo Switch Pro, чёрный — задняя сторона контроллера"
+      },
+      {
+        "filename": "nintendo-switch-pro-controller-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Nintendo Switch Pro, чёрный — боковой профиль контроллера"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-xbox-wireless-controller",
+    "categoryId": "gaming",
+    "name": "Microsoft Xbox Wireless Controller, чёрный",
+    "summary": "Xbox One · Bluetooth · батарейки",
+    "price": 6990,
+    "description": "Чёрный беспроводной контроллер Microsoft для Xbox One и совместимых устройств. Поддерживает Bluetooth и питается от сменных батареек.",
+    "specs": [
+      [
+        "Совместимость",
+        "Android, iOS, ПК, Xbox One"
+      ],
+      [
+        "Подключение",
+        "Bluetooth"
+      ],
+      [
+        "Питание",
+        "от батареек"
+      ]
+    ],
+    "image": {
+      "filename": "microsoft-xbox-wireless-controller.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "microsoft-xbox-wireless-controller-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Microsoft Xbox Wireless Controller, чёрный — задняя сторона контроллера"
+      },
+      {
+        "filename": "microsoft-xbox-wireless-controller-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Microsoft Xbox Wireless Controller, чёрный — боковой профиль контроллера"
+      }
+    ]
+  },
+  {
+    "id": "sony-dualshock-4-v2",
+    "categoryId": "gaming",
+    "name": "Sony DualShock 4 Ver. 2, чёрный",
+    "summary": "Bluetooth и USB · чёрный",
+    "price": 5490,
+    "description": "Чёрный DualShock 4 второй версии можно использовать с кабелем или через Bluetooth. Для беспроводной работы предусмотрен встроенный аккумулятор.",
+    "specs": [
+      [
+        "Совместимость",
+        "Android, iOS, ПК, PlayStation 3"
+      ],
+      [
+        "Подключение",
+        "USB Type-A, Bluetooth"
+      ],
+      [
+        "Питание",
+        "от USB, от аккумулятора"
+      ]
+    ],
+    "image": {
+      "filename": "sony-dualshock-4-v2.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "sony-dualshock-4-v2-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony DualShock 4 Ver. 2, чёрный — задняя сторона контроллера"
+      },
+      {
+        "filename": "sony-dualshock-4-v2-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Sony DualShock 4 Ver. 2, чёрный — боковой профиль контроллера"
+      }
+    ]
+  },
+  {
+    "id": "8bitdo-ultimate",
+    "categoryId": "gaming",
+    "name": "8BitDo Ultimate, чёрный",
+    "summary": "Nintendo Switch, ПК и Steam Deck",
+    "price": 6778,
+    "description": "Чёрный 8BitDo Ultimate подключается по Bluetooth, радиоканалу или с помощью USB. Совместим с Nintendo Switch, ПК и Steam Deck.",
+    "specs": [
+      [
+        "Совместимость",
+        "Nintendo Switch, ПК, Steam Deck"
+      ],
+      [
+        "Подключение",
+        "USB Type-A, Bluetooth, радиоканал"
+      ],
+      [
+        "Питание",
+        "от USB, от аккумулятора"
+      ]
+    ],
+    "image": {
+      "filename": "8bitdo-ultimate.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "8bitdo-ultimate-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "8BitDo Ultimate, чёрный — кнопки и стики спереди"
+      },
+      {
+        "filename": "8bitdo-ultimate-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "8BitDo Ultimate, чёрный — задняя сторона контроллера"
+      }
+    ]
+  },
+  {
+    "id": "nintendo-joy-con-pair",
+    "categoryId": "gaming",
+    "name": "Nintendo Joy-Con Pair, красный и синий",
+    "summary": "Nintendo Switch · красный и синий",
+    "price": 7990,
+    "description": "Комплект из двух контроллеров Joy‑Con для Nintendo Switch. Они подключаются к консоли по Bluetooth или через её боковые разъёмы.",
+    "specs": [
+      [
+        "Совместимость",
+        "Nintendo Switch"
+      ],
+      [
+        "Подключение",
+        "проприетарный разъем, Bluetooth"
+      ],
+      [
+        "Питание",
+        "от аккумулятора, по шине"
+      ],
+      [
+        "Цвет",
+        "Красный и синий"
+      ]
+    ],
+    "image": {
+      "filename": "nintendo-joy-con-pair.webp",
+      "width": 792,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "nintendo-joy-con-pair-2.webp",
+        "width": 825,
+        "height": 1100,
+        "alt": "Nintendo Joy-Con Pair, красный и синий — задняя сторона красного и синего контроллеров"
+      },
+      {
+        "filename": "nintendo-joy-con-pair-3.webp",
+        "width": 1100,
+        "height": 825,
+        "alt": "Nintendo Joy-Con Pair, красный и синий — кнопки двух контроллеров под углом"
+      }
+    ]
+  },
+  {
+    "id": "sandisk-extreme-portable-1tb",
+    "categoryId": "storage",
+    "name": "SanDisk Extreme Portable 1 ТБ, SDSSDE60-1T00-R25",
+    "summary": "1 ТБ · USB‑C",
+    "price": 18990,
+    "description": "Внешний накопитель SanDisk Extreme Portable на 1 ТБ. Подключение по USB‑C подходит для переноса рабочих файлов, фотографий и резервных копий.",
+    "specs": [
+      [
+        "Объём",
+        "1 ТБ"
+      ],
+      [
+        "Интерфейс",
+        "USB 3.2 Gen 2 Type-C"
+      ],
+      [
+        "Артикул",
+        "SDSSDE60-1T00-R25"
+      ]
+    ],
+    "image": {
+      "filename": "sandisk-extreme-portable-1tb.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "sandisk-extreme-portable-1tb-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "SanDisk Extreme Portable 1 ТБ, SDSSDE60-1T00-R25 — задняя сторона корпуса"
+      },
+      {
+        "filename": "sandisk-extreme-portable-1tb-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "SanDisk Extreme Portable 1 ТБ, SDSSDE60-1T00-R25 — торец с разъёмом"
+      }
+    ]
+  },
+  {
+    "id": "samsung-t7-shield-1tb",
+    "categoryId": "storage",
+    "name": "Samsung T7 Shield 1 ТБ (MU-PE1T0S/WW), чёрный",
+    "summary": "1 ТБ · чтение до 1050 МБ/с",
+    "price": 29990,
+    "description": "Чёрный Samsung T7 Shield с объёмом 1 ТБ и подключением через USB‑C. При подходящем интерфейсе читает данные со скоростью до 1050 МБ/с.",
+    "specs": [
+      [
+        "Объём",
+        "1000 ГБ"
+      ],
+      [
+        "Интерфейс",
+        "USB 3.2 Gen 2 Type-C"
+      ],
+      [
+        "Скорость чтения",
+        "1050 МБ/с"
+      ],
+      [
+        "Скорость записи",
+        "1000 МБ/с"
+      ]
+    ],
+    "image": {
+      "filename": "samsung-t7-shield-1tb.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "samsung-t7-shield-1tb-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Samsung T7 Shield 1 ТБ (MU-PE1T0S/WW), чёрный — обратная сторона ребристого корпуса"
+      },
+      {
+        "filename": "samsung-t7-shield-1tb-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Samsung T7 Shield 1 ТБ (MU-PE1T0S/WW), чёрный — ребристый корпус под углом"
+      }
+    ]
+  },
+  {
+    "id": "kingston-xs1000-1tb",
+    "categoryId": "storage",
+    "name": "Kingston XS1000 1 ТБ (SXS1000/1000G), чёрный",
+    "summary": "1 ТБ · USB 3.2 Gen 2",
+    "price": 20528,
+    "description": "Компактный Kingston XS1000 на 1 ТБ для хранения файлов и резервных копий. Скорость чтения достигает 1050 МБ/с, записи — 1000 МБ/с.",
+    "specs": [
+      [
+        "Объём",
+        "1000 ГБ"
+      ],
+      [
+        "Интерфейс",
+        "USB 3.2 Gen 2 Type-C"
+      ],
+      [
+        "Скорость чтения",
+        "1050 МБ/с"
+      ],
+      [
+        "Скорость записи",
+        "1000 МБ/с"
+      ]
+    ],
+    "image": {
+      "filename": "kingston-xs1000-1tb.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "kingston-xs1000-1tb-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Kingston XS1000 1 ТБ (SXS1000/1000G), чёрный — наклейка на задней панели"
+      },
+      {
+        "filename": "kingston-xs1000-1tb-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Kingston XS1000 1 ТБ (SXS1000/1000G), чёрный — торец с разъёмом USB"
+      }
+    ]
+  },
+  {
+    "id": "adata-elite-se880-1tb",
+    "categoryId": "storage",
+    "name": "ADATA Elite SE880 1 ТБ (AELI-SE880-1TCGY), серый",
+    "summary": "1 ТБ · до 2000 МБ/с",
+    "price": 17360,
+    "description": "Серый ADATA Elite SE880 рассчитан на подключение по USB 3.2 Gen 2×2. При совместимом порте заявленная скорость чтения и записи достигает 2000 МБ/с.",
+    "specs": [
+      [
+        "Объём",
+        "1000 ГБ"
+      ],
+      [
+        "Интерфейс",
+        "USB 3.2 Gen 2 × 2 Type-C"
+      ],
+      [
+        "Скорость чтения",
+        "2000 МБ/с"
+      ],
+      [
+        "Скорость записи",
+        "2000 МБ/с"
+      ]
+    ],
+    "image": {
+      "filename": "adata-elite-se880-1tb.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "adata-elite-se880-1tb-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "ADATA Elite SE880 1 ТБ (AELI-SE880-1TCGY), серый — маркировка на обратной стороне"
+      },
+      {
+        "filename": "adata-elite-se880-1tb-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "ADATA Elite SE880 1 ТБ (AELI-SE880-1TCGY), серый — разъём USB-C на торце"
+      }
+    ]
+  },
+  {
+    "id": "wd-black-sn770-1tb",
+    "categoryId": "storage",
+    "name": "WD Black SN770 1 ТБ WDS100T3X0E",
+    "summary": "1 ТБ · M.2 2280 · PCIe 4.0",
+    "price": 15924,
+    "description": "Внутренний WD Black SN770 на 1 ТБ для компьютеров с разъёмом M.2. В последовательном режиме читает данные со скоростью до 5150 МБ/с.",
+    "specs": [
+      [
+        "Объём",
+        "1 ТБ"
+      ],
+      [
+        "Интерфейс",
+        "PCIe 4.0 ×4, NVMe"
+      ],
+      [
+        "Форм-фактор",
+        "M.2 2280"
+      ],
+      [
+        "Скорость чтения",
+        "До 5150 МБ/с"
+      ],
+      [
+        "Скорость записи",
+        "До 4900 МБ/с"
+      ],
+      [
+        "Ресурс записи",
+        "600 ТБ"
+      ]
+    ],
+    "image": {
+      "filename": "wd-black-sn770-1tb.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "wd-black-sn770-1tb-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "WD Black SN770 1 ТБ WDS100T3X0E — обратная сторона платы"
+      },
+      {
+        "filename": "wd-black-sn770-1tb-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "WD Black SN770 1 ТБ WDS100T3X0E — розничная упаковка с накопителем"
+      }
+    ]
+  },
+  {
+    "id": "samsung-990-pro-1tb",
+    "categoryId": "storage",
+    "name": "Samsung 990 PRO 1 ТБ MZ-V9P1T0BW",
+    "summary": "1 ТБ · M.2 2280 · PCIe 4.0",
+    "price": 22727,
+    "description": "Внутренний Samsung 990 PRO на 1 ТБ с интерфейсом PCIe 4.0. Заявленные максимумы составляют 7450 МБ/с для чтения и 6900 МБ/с для записи.",
+    "specs": [
+      [
+        "Объём",
+        "1 ТБ"
+      ],
+      [
+        "Интерфейс",
+        "PCIe 4.0 ×4, NVMe"
+      ],
+      [
+        "Форм-фактор",
+        "M.2 2280"
+      ],
+      [
+        "Скорость чтения",
+        "До 7450 МБ/с"
+      ],
+      [
+        "Скорость записи",
+        "До 6900 МБ/с"
+      ],
+      [
+        "Ресурс записи",
+        "600 ТБ"
+      ]
+    ],
+    "image": {
+      "filename": "samsung-990-pro-1tb.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "samsung-990-pro-1tb-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Samsung 990 PRO 1 ТБ MZ-V9P1T0BW — плата накопителя с маркировкой"
+      },
+      {
+        "filename": "samsung-990-pro-1tb-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Samsung 990 PRO 1 ТБ MZ-V9P1T0BW — обратная сторона платы"
+      }
+    ]
+  },
+  {
+    "id": "apple-magsafe-charger",
+    "categoryId": "power",
+    "name": "Apple MagSafe Charger 15 Вт, белый",
+    "summary": "15 Вт · магнитная зарядка",
+    "price": 3490,
+    "description": "Магнитная зарядка для совместимых моделей iPhone. Крепится к задней панели телефона и передаёт питание без подключения кабеля к смартфону.",
+    "specs": [
+      [
+        "Выходная мощность",
+        "15 Вт"
+      ],
+      [
+        "Совместимость",
+        "Apple iPhone с MagSafe"
+      ],
+      [
+        "Поколение беспроводной зарядки",
+        "Qi1"
+      ]
+    ],
+    "image": {
+      "filename": "apple-magsafe-charger.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-magsafe-charger-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple MagSafe Charger 15 Вт, белый — оборотная сторона зарядной площадки"
+      },
+      {
+        "filename": "apple-magsafe-charger-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Apple MagSafe Charger 15 Вт, белый — площадка и её кабель"
+      }
+    ]
+  },
+  {
+    "id": "apple-usb-c-20w",
+    "categoryId": "power",
+    "name": "Адаптер Apple USB-C 20 Вт, белый",
+    "summary": "20 Вт · один порт USB‑C",
+    "price": 2490,
+    "description": "Белый сетевой адаптер Apple мощностью 20 Вт. Подходит для зарядки совместимых устройств через USB‑C, кабель приобретается отдельно.",
+    "specs": [
+      [
+        "Выходная мощность",
+        "20 Вт"
+      ],
+      [
+        "Разъемы подключения",
+        "1 × USB-C"
+      ],
+      [
+        "Кабель в комплекте",
+        "Нет"
+      ]
+    ],
+    "image": {
+      "filename": "apple-usb-c-20w.webp",
+      "width": 662,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "apple-usb-c-20w-2.webp",
+        "width": 548,
+        "height": 1100,
+        "alt": "Адаптер Apple USB-C 20 Вт, белый — корпус и вилка под углом"
+      },
+      {
+        "filename": "apple-usb-c-20w-3.webp",
+        "width": 1100,
+        "height": 650,
+        "alt": "Адаптер Apple USB-C 20 Вт, белый — разъём USB-C крупным планом"
+      }
+    ]
+  },
+  {
+    "id": "anker-735-65w",
+    "categoryId": "power",
+    "name": "Anker 735 Charger Nano II 65 Вт, чёрное",
+    "summary": "65 Вт · два USB‑C и один USB‑A",
+    "price": 6190,
+    "description": "Чёрное зарядное устройство Anker 735 с тремя выходами. Мощность до 65 Вт позволяет использовать его с совместимыми смартфонами и ноутбуками.",
+    "specs": [
+      [
+        "Выходная мощность",
+        "65 Вт"
+      ],
+      [
+        "Разъемы подключения",
+        "1 × USB+2xUSB-C"
+      ],
+      [
+        "Быстрая зарядка",
+        "PD 3.0, PPS, QC 3.0, QC 4.0"
+      ]
+    ],
+    "image": {
+      "filename": "anker-735-65w.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "anker-735-65w-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Anker 735 Charger Nano II 65 Вт, чёрное — вилка и боковая грань"
+      },
+      {
+        "filename": "anker-735-65w-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Anker 735 Charger Nano II 65 Вт, чёрное — три разъёма зарядки"
+      }
+    ]
+  },
+  {
+    "id": "ugreen-cd275-65w",
+    "categoryId": "power",
+    "name": "UGREEN CD275 65 Вт, белое",
+    "summary": "65 Вт · два USB‑C и один USB‑A",
+    "price": 3147,
+    "description": "Белый UGREEN CD275 предназначен для зарядки нескольких устройств от одной розетки. На корпусе два USB‑C и один USB‑A, максимальная мощность — 65 Вт.",
+    "specs": [
+      [
+        "Выходная мощность",
+        "65 Вт"
+      ],
+      [
+        "Разъемы подключения",
+        "1 × USB+2xUSB-C"
+      ],
+      [
+        "Быстрая зарядка",
+        "BC 1.2, FCP, PD 2.0, PD 3.0"
+      ]
+    ],
+    "image": {
+      "filename": "ugreen-cd275-65w.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "ugreen-cd275-65w-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "UGREEN CD275 65 Вт, белое — вилка и боковая грань"
+      },
+      {
+        "filename": "ugreen-cd275-65w-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "UGREEN CD275 65 Вт, белое — три разъёма зарядки"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-mi-power-bank-3-ultra-compact",
+    "categoryId": "power",
+    "name": "Xiaomi Mi Power Bank 3 Ultra Compact 10 000 мА·ч, чёрный",
+    "summary": "10 000 мА·ч · до 22,5 Вт",
+    "price": 1859,
+    "description": "Компактный чёрный аккумулятор Xiaomi с ёмкостью 10 000 мА·ч. Предусмотрены два выхода USB‑A и один USB‑C для зарядки гаджетов в дороге.",
+    "specs": [
+      [
+        "Мощность",
+        "22,5 Вт"
+      ],
+      [
+        "Ёмкость",
+        "10000 мА·ч"
+      ],
+      [
+        "Выходные разъемы",
+        "USB Type-A, USB Type-C"
+      ],
+      [
+        "Число портов USB-A",
+        "2 шт"
+      ],
+      [
+        "Число портов USB Type-C",
+        "1 шт"
+      ]
+    ],
+    "image": {
+      "filename": "xiaomi-mi-power-bank-3-ultra-compact.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "xiaomi-mi-power-bank-3-ultra-compact-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Xiaomi Mi Power Bank 3 Ultra Compact 10 000 мА·ч, чёрный — обратная сторона корпуса"
+      },
+      {
+        "filename": "xiaomi-mi-power-bank-3-ultra-compact-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Xiaomi Mi Power Bank 3 Ultra Compact 10 000 мА·ч, чёрный — торец с разъёмами"
+      }
+    ]
+  },
+  {
+    "id": "baseus-blade-100w",
+    "categoryId": "power",
+    "name": "Baseus Blade 20 000 мА·ч 100 Вт, чёрный",
+    "summary": "20 000 мА·ч · до 100 Вт",
+    "price": 6090,
+    "description": "Чёрный Baseus Blade с дисплеем, двумя портами USB‑A и двумя USB‑C. На выходе поддерживает до 100 Вт для совместимого оборудования.",
+    "specs": [
+      [
+        "Мощность",
+        "100 Вт"
+      ],
+      [
+        "Ёмкость",
+        "20000 мА·ч"
+      ],
+      [
+        "Выходные разъемы",
+        "USB Type-A, USB Type-C"
+      ],
+      [
+        "Число портов USB-A",
+        "2 шт"
+      ],
+      [
+        "Число портов USB Type-C",
+        "2 шт"
+      ]
+    ],
+    "image": {
+      "filename": "baseus-blade-100w.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "baseus-blade-100w-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Baseus Blade 20 000 мА·ч 100 Вт, чёрный — панель с индикатором"
+      },
+      {
+        "filename": "baseus-blade-100w-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Baseus Blade 20 000 мА·ч 100 Вт, чёрный — задняя панель с технической маркировкой"
+      }
+    ]
+  },
+  {
+    "id": "tp-link-tl-wr841n",
+    "categoryId": "network",
+    "name": "TP-Link TL-WR841N, белый",
+    "summary": "Wi‑Fi 4 · 4 LAN · до 300 Мбит/с",
+    "price": 2190,
+    "description": "Белый TL‑WR841N для домашней сети 2,4 ГГц. Через четыре LAN-порта можно подключить стационарный компьютер, телевизор или другие устройства кабелем.",
+    "specs": [
+      [
+        "Стандарты Wi-Fi",
+        "4 (802.11n)"
+      ],
+      [
+        "Количество портов",
+        "1x WAN, 4x LAN"
+      ],
+      [
+        "Передача данных",
+        "100 Мбит/с"
+      ],
+      [
+        "Скорость Wi-Fi",
+        "До 300 Мбит/с"
+      ]
+    ],
+    "image": {
+      "filename": "tp-link-tl-wr841n.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "tp-link-tl-wr841n-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link TL-WR841N, белый — корпус и антенны спереди"
+      },
+      {
+        "filename": "tp-link-tl-wr841n-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link TL-WR841N, белый — корпус с антеннами сбоку"
+      }
+    ]
+  },
+  {
+    "id": "tp-link-archer-ax23",
+    "categoryId": "network",
+    "name": "TP-Link Archer AX23, чёрный",
+    "summary": "Wi‑Fi 6 · 4 LAN · до 1775 Мбит/с",
+    "price": 5096,
+    "description": "Чёрный Archer AX23 с Wi‑Fi 6 и четырьмя гигабитными LAN-портами. Поддерживает проводное и беспроводное подключение домашних устройств.",
+    "specs": [
+      [
+        "Стандарты Wi-Fi",
+        "4 (802.11n), 5 (802.11ac), 6 (802.11ax)"
+      ],
+      [
+        "Количество портов",
+        "1x WAN, 4x LAN"
+      ],
+      [
+        "Передача данных",
+        "1000 Мбит/с"
+      ],
+      [
+        "Скорость Wi-Fi",
+        "До 1775 Мбит/с"
+      ]
+    ],
+    "image": {
+      "filename": "tp-link-archer-ax23.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "tp-link-archer-ax23-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link Archer AX23, чёрный — корпус и антенны спереди"
+      },
+      {
+        "filename": "tp-link-archer-ax23-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link Archer AX23, чёрный — корпус с антеннами сбоку"
+      }
+    ]
+  },
+  {
+    "id": "tp-link-archer-ax55",
+    "categoryId": "network",
+    "name": "TP-Link Archer AX55, чёрный",
+    "summary": "Wi‑Fi 6 · до 2976 Мбит/с · USB",
+    "price": 5885,
+    "description": "Двухдиапазонный TP‑Link Archer AX55 с Wi‑Fi 6. Порт USB позволяет использовать совместимый накопитель для обмена файлами в локальной сети.",
+    "specs": [
+      [
+        "Стандарты Wi-Fi",
+        "4 (802.11n), 5 (802.11ac), 6 (802.11ax)"
+      ],
+      [
+        "Количество портов",
+        "1x WAN, 4x LAN"
+      ],
+      [
+        "Передача данных",
+        "100 Мбит/с, 1000 Мбит/с"
+      ],
+      [
+        "Функции USB",
+        "FTP-сервер, Media-сервер, Samba-сервер, Time Machine"
+      ],
+      [
+        "Скорость Wi-Fi",
+        "До 2976 Мбит/с"
+      ]
+    ],
+    "image": {
+      "filename": "tp-link-archer-ax55.webp",
+      "width": 1100,
+      "height": 1099
+    },
+    "gallery": [
+      {
+        "filename": "tp-link-archer-ax55-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link Archer AX55, чёрный — корпус и антенны спереди"
+      },
+      {
+        "filename": "tp-link-archer-ax55-3.webp",
+        "width": 1100,
+        "height": 1099,
+        "alt": "TP-Link Archer AX55, чёрный — корпус с антеннами сбоку"
+      }
+    ]
+  },
+  {
+    "id": "tp-link-deco-x20",
+    "categoryId": "network",
+    "name": "TP-Link Deco X20 2-pack, белый",
+    "summary": "Wi‑Fi 6 · комплект из 2 устройств",
+    "price": 13780,
+    "description": "Белый комплект Deco X20 из двух устройств помогает расширить покрытие Wi‑Fi по квартире. У каждой точки предусмотрены два гигабитных порта LAN/WAN.",
+    "specs": [
+      [
+        "Стандарты Wi-Fi",
+        "4 (802.11n), 5 (802.11ac), 6 (802.11ax)"
+      ],
+      [
+        "Количество портов",
+        "2x LAN/WAN"
+      ],
+      [
+        "Передача данных",
+        "1000 Мбит/с"
+      ],
+      [
+        "Комплект",
+        "2 устройства"
+      ]
+    ],
+    "image": {
+      "filename": "tp-link-deco-x20.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "tp-link-deco-x20-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link Deco X20 2-pack, белый — отдельный модуль под углом"
+      },
+      {
+        "filename": "tp-link-deco-x20-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "TP-Link Deco X20 2-pack, белый — отдельный модуль, вид спереди"
+      }
+    ]
+  },
+  {
+    "id": "asus-rt-ax57",
+    "categoryId": "network",
+    "name": "ASUS RT-AX57, чёрный",
+    "summary": "Wi‑Fi 6 · до 2976 Мбит/с · 4 LAN",
+    "price": 8468,
+    "description": "Домашний ASUS RT‑AX57 с Wi‑Fi 6 и четырьмя LAN-портами. Подходит для сочетания проводных подключений с беспроводной сетью в двух диапазонах.",
+    "specs": [
+      [
+        "Стандарты Wi-Fi",
+        "4 (802.11n), 5 (802.11ac), 6 (802.11ax)"
+      ],
+      [
+        "Количество портов",
+        "1x WAN, 4x LAN"
+      ],
+      [
+        "Передача данных",
+        "100 Мбит/с, 1000 Мбит/с"
+      ],
+      [
+        "Скорость Wi-Fi",
+        "До 2976 Мбит/с"
+      ]
+    ],
+    "image": {
+      "filename": "asus-rt-ax57.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "asus-rt-ax57-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "ASUS RT-AX57, чёрный — корпус и антенны спереди"
+      },
+      {
+        "filename": "asus-rt-ax57-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "ASUS RT-AX57, чёрный — корпус с антеннами сбоку"
+      }
+    ]
+  },
+  {
+    "id": "keenetic-hopper-kn-3810",
+    "categoryId": "network",
+    "name": "Keenetic Hopper KN-3810, белый",
+    "summary": "Wi‑Fi 6 · 4 LAN/WAN · USB",
+    "price": 9238,
+    "description": "Белый Keenetic Hopper с четырьмя гигабитными портами и USB для совместимых накопителей или модемов. Поддерживает Wi‑Fi 6.",
+    "specs": [
+      [
+        "Стандарты Wi-Fi",
+        "4 (802.11n), 5 (802.11ac), 6 (802.11ax)"
+      ],
+      [
+        "Количество портов",
+        "4x LAN/WAN"
+      ],
+      [
+        "Передача данных",
+        "10 Мбит/с, 100 Мбит/с, 1000 Мбит/с"
+      ],
+      [
+        "Функции USB",
+        "DLNA-сервер, FTP-сервер, Time Machine, подключение USB модема"
+      ],
+      [
+        "Скорость Wi-Fi",
+        "До 1775 Мбит/с"
+      ]
+    ],
+    "image": {
+      "filename": "keenetic-hopper-kn-3810.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "keenetic-hopper-kn-3810-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Keenetic Hopper KN-3810, белый — корпус и антенны спереди"
+      },
+      {
+        "filename": "keenetic-hopper-kn-3810-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Keenetic Hopper KN-3810, белый — корпус с антеннами сбоку"
+      }
+    ]
+  },
+  {
+    "id": "hp-laserjet-pro-p1102",
+    "categoryId": "printers",
+    "name": "HP LaserJet Pro P1102, с пробегом",
+    "summary": "Лазерная печать A4 · до 18 стр/мин",
+    "price": 6000,
+    "description": "Монохромный принтер HP LaserJet Pro P1102 для текстовых документов A4. Подключается к компьютеру по USB и использует картридж HP 85A.",
+    "specs": [
+      [
+        "Печать",
+        "чёрно-белая"
+      ],
+      [
+        "Скорость ч/б печати",
+        "18 стр/мин (A4)"
+      ],
+      [
+        "Разрешение ч/б печати",
+        "600 × 600 dpi"
+      ],
+      [
+        "Интерфейсы",
+        "USB Type-B"
+      ],
+      [
+        "Совместимые картриджи",
+        "HP 85A (CE285A)"
+      ]
+    ],
+    "image": {
+      "filename": "hp-laserjet-pro-p1102.webp",
+      "width": 1100,
+      "height": 810
+    },
+    "gallery": [
+      {
+        "filename": "hp-laserjet-pro-p1102-2.webp",
+        "width": 1100,
+        "height": 825,
+        "alt": "HP LaserJet Pro P1102, с пробегом — корпус в три четверти"
+      },
+      {
+        "filename": "hp-laserjet-pro-p1102-3.webp",
+        "width": 1100,
+        "height": 825,
+        "alt": "HP LaserJet Pro P1102, с пробегом — открытый лоток для бумаги"
+      }
+    ]
+  },
+  {
+    "id": "hp-laserjet-m111w",
+    "categoryId": "printers",
+    "name": "HP LaserJet M111w, белый",
+    "summary": "Лазерная печать A4 · USB и Wi‑Fi",
+    "price": 12360,
+    "description": "Белый компактный HP LaserJet M111w для чёрно-белой печати. Поддерживает подключение по USB и Wi‑Fi, печатает до 20 страниц A4 в минуту.",
+    "specs": [
+      [
+        "Печать",
+        "чёрно-белая"
+      ],
+      [
+        "Скорость ч/б печати",
+        "20 стр/мин (A4)"
+      ],
+      [
+        "Разрешение ч/б печати",
+        "600 × 600 dpi"
+      ],
+      [
+        "Интерфейсы",
+        "USB Type-B, Wi-Fi"
+      ],
+      [
+        "Совместимые картриджи",
+        "HP 150A (W1500A)"
+      ]
+    ],
+    "image": {
+      "filename": "hp-laserjet-m111w.webp",
+      "width": 1099,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "hp-laserjet-m111w-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "HP LaserJet M111w, белый — корпус спереди"
+      },
+      {
+        "filename": "hp-laserjet-m111w-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "HP LaserJet M111w, белый — открытая крышка отсека картриджа"
+      }
+    ]
+  },
+  {
+    "id": "brother-hl-l2400d",
+    "categoryId": "printers",
+    "name": "Brother HL-L2400D",
+    "summary": "Лазерная печать A4 · до 30 стр/мин",
+    "price": 11549,
+    "description": "Монохромный принтер Brother для документов A4. В характеристиках указана скорость до 30 страниц в минуту, подключение к компьютеру — по USB.",
+    "specs": [
+      [
+        "Печать",
+        "чёрно-белая"
+      ],
+      [
+        "Скорость ч/б печати",
+        "30 стр/мин (A4)"
+      ],
+      [
+        "Разрешение ч/б печати",
+        "1200 × 1200 dpi"
+      ],
+      [
+        "Интерфейсы",
+        "USB Type-B"
+      ],
+      [
+        "Совместимые картриджи",
+        "Brother TN-2570XL, Brother TN-2570XXL"
+      ]
+    ],
+    "image": {
+      "filename": "brother-hl-l2400d.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "brother-hl-l2400d-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Brother HL-L2400D — корпус спереди"
+      },
+      {
+        "filename": "brother-hl-l2400d-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Brother HL-L2400D — выдвинутый лоток для бумаги"
+      }
+    ]
+  },
+  {
+    "id": "canon-pixma-g3470",
+    "categoryId": "printers",
+    "name": "Canon PIXMA G3470, чёрное",
+    "summary": "Цветная печать · сканер · Wi‑Fi",
+    "price": 19770,
+    "description": "Чёрное струйное МФУ Canon PIXMA совмещает печать, копирование и сканирование. Поддерживает USB и Wi‑Fi, а чернила заправляются в резервуары.",
+    "specs": [
+      [
+        "Функции",
+        "копир, принтер, сканер"
+      ],
+      [
+        "Скорость ч/б печати",
+        "11 стр/мин (A4)"
+      ],
+      [
+        "Скорость цв. печати",
+        "6 стр/мин (A4)"
+      ],
+      [
+        "Разрешение цв. печати",
+        "1200 × 4800 dpi"
+      ],
+      [
+        "Интерфейсы",
+        "USB Type-B, Wi-Fi"
+      ],
+      [
+        "Совместимые картриджи",
+        "Canon GI-41 C, Canon GI-41 M, Canon GI-41 PGBK, Canon GI-41 Y"
+      ]
+    ],
+    "image": {
+      "filename": "canon-pixma-g3470.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "canon-pixma-g3470-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Canon PIXMA G3470, чёрное — панель управления спереди"
+      },
+      {
+        "filename": "canon-pixma-g3470-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Canon PIXMA G3470, чёрное — открытые лотки для бумаги"
+      }
+    ]
+  },
+  {
+    "id": "epson-l3250",
+    "categoryId": "printers",
+    "name": "Epson L3250, чёрное",
+    "summary": "Цветная печать · сканер · Wi‑Fi",
+    "price": 19944,
+    "description": "Epson L3250 подходит для цветной печати, копирования и сканирования. Устройство подключается по USB или Wi‑Fi и использует заправляемые ёмкости для чернил.",
+    "specs": [
+      [
+        "Функции",
+        "копир, принтер, сканер"
+      ],
+      [
+        "Скорость ч/б печати",
+        "10 стр/мин (A4)"
+      ],
+      [
+        "Скорость цв. печати",
+        "5 стр/мин (A4)"
+      ],
+      [
+        "Разрешение цв. печати",
+        "1440 × 5760 dpi"
+      ],
+      [
+        "Интерфейсы",
+        "USB Type-B, Wi-Fi"
+      ],
+      [
+        "Совместимые картриджи",
+        "Epson 003 (C13T00V198), Epson 003 (C13T00V298), Epson 003 (C13T00V398), Epson 003 (C13T00V498)"
+      ]
+    ],
+    "image": {
+      "filename": "epson-l3250.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "epson-l3250-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Epson L3250, чёрное — передняя панель с чернильными ёмкостями"
+      },
+      {
+        "filename": "epson-l3250-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Epson L3250, чёрное — открытая крышка корпуса"
+      }
+    ]
+  },
+  {
+    "id": "pantum-m6500w",
+    "categoryId": "printers",
+    "name": "Pantum M6500W, чёрное",
+    "summary": "Лазерное МФУ · до 22 стр/мин",
+    "price": 17234,
+    "description": "Чёрное Pantum M6500W печатает монохромные документы A4 и может работать как сканер или копир. Подключение возможно через USB или Wi‑Fi.",
+    "specs": [
+      [
+        "Печать",
+        "чёрно-белая"
+      ],
+      [
+        "Функции устройства",
+        "копир, принтер, сканер"
+      ],
+      [
+        "Скорость ч/б печати",
+        "22 стр/мин (A4)"
+      ],
+      [
+        "Разрешение ч/б печати",
+        "1200 × 1200 dpi"
+      ],
+      [
+        "Интерфейсы",
+        "USB, Wi-Fi"
+      ],
+      [
+        "Совместимые картриджи",
+        "Pantum P-230R, Pantum ПК-211EV"
+      ]
+    ],
+    "image": {
+      "filename": "pantum-m6500w.webp",
+      "width": 1100,
+      "height": 1100
+    },
+    "gallery": [
+      {
+        "filename": "pantum-m6500w-2.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Pantum M6500W, чёрное — панель управления спереди"
+      },
+      {
+        "filename": "pantum-m6500w-3.webp",
+        "width": 1100,
+        "height": 1100,
+        "alt": "Pantum M6500W, чёрное — поднятая крышка сканера"
+      }
+    ]
+  }
+]
