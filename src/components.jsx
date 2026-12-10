@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { formatPrice, imageUrl, pageUrl, productUrl, storeContact } from './shop';
 import { AddToCart, CartIcon, useCart } from './cart-state';
 import { CompareToggle } from './compare-state';
@@ -61,8 +61,72 @@ function LanguageFlag({ language }) {
   );
 }
 
-export function Header({ page, compact, search }) {
+const siteLanguages = [['ru', 'Русский'], ['en', 'English']];
+
+function LanguagePicker() {
   const { language, setLanguage, t } = useLanguage();
+  const picker = useRef(null);
+  const trigger = useRef(null);
+  const currentLabel = siteLanguages.find(([id]) => id === language)[1];
+
+  useEffect(() => {
+    function dismiss(event) {
+      if (!picker.current.contains(event.target)) picker.current.open = false;
+    }
+    document.addEventListener('pointerdown', dismiss);
+    return () => document.removeEventListener('pointerdown', dismiss);
+  }, []);
+
+  function closePicker() {
+    trigger.current.focus();
+    picker.current.open = false;
+  }
+
+  function handleKeys(event) {
+    if (event.key === 'Escape' && picker.current.open) {
+      event.preventDefault();
+      closePicker();
+    }
+    if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+    event.preventDefault();
+    picker.current.open = true;
+    const options = [...picker.current.querySelectorAll('button')];
+    const focused = options.indexOf(event.target);
+    const step = event.key === 'ArrowDown' ? 1 : -1;
+    const next = focused === -1 ? (step === 1 ? 0 : options.length - 1) : (focused + step + options.length) % options.length;
+    options[next].focus();
+  }
+
+  return (
+    <details className="header-language" ref={picker} onKeyDown={handleKeys}
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
+      }}>
+      <summary className="header-language__trigger" ref={trigger}
+        aria-label={t(`Язык сайта: ${currentLabel}`, `Site language: ${currentLabel}`)}>
+        <LanguageFlag language={language} />
+        <span>{language.toUpperCase()}</span>
+        <svg className="header-language__chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor"
+          strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="m3.5 6 4.5 4 4.5-4" />
+        </svg>
+      </summary>
+      <ul className="header-language__options">
+        {siteLanguages.map(([id, label]) => (
+          <li key={id}>
+            <button type="button" lang={id} aria-pressed={language === id}
+              onClick={() => { setLanguage(id); closePicker(); }}>
+              <LanguageFlag language={id} /><span>{label}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+export function Header({ page, compact, search }) {
+  const { t } = useLanguage();
   const { quantities } = useCart();
   const cartCount = [...quantities.values()].reduce((total, count) => total + count, 0);
   const active = page === 'category' || page === 'product' ? 'catalog' : page;
@@ -82,14 +146,7 @@ export function Header({ page, compact, search }) {
             </ul>
           </nav>
           <div className="header-actions">
-            <div className="header-language" role="group" aria-label={t('Язык сайта', 'Site language')}>
-              <button type="button" lang="ru" aria-label="Русский" aria-pressed={language === 'ru'} onClick={() => setLanguage('ru')}>
-                <LanguageFlag language="ru" /><span>RU</span>
-              </button>
-              <button type="button" lang="en" aria-label="English" aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>
-                <LanguageFlag language="en" /><span>EN</span>
-              </button>
-            </div>
+            <LanguagePicker />
             <a className="button button--outline header-cart" href={pageUrl('cart')}
               aria-current={page === 'cart' ? 'page' : undefined}
               aria-label={cartCount ? t(`Корзина, товаров: ${cartCount}`, `Cart, items: ${cartCount}`) : t('Корзина', 'Cart')}>

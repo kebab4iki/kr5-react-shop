@@ -64,12 +64,10 @@ img, video { display: block; max-width: 100%; height: auto; }
 
 @media (max-width: 379px) {
   .site-header__inner { column-gap: .5rem; }
-  .site-header .brand { gap: .5rem; }
-  .site-header .brand__wordmark { width: 5.3rem; }
+  .site-header .brand__wordmark { width: 6rem; }
 }
 
 @media (max-width: 479px) {
-  .header-language button span { display: none; }
   .header-actions { gap: .32rem; }
   .header-cart.button { min-width: 2.75rem; padding-inline: .55rem; }
   .header-cart__count { position: absolute; inset: -.25rem -.18rem auto auto; }

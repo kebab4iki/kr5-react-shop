@@ -49,9 +49,9 @@ async function derivePassword(password, salt, iterations) {
 }
 
 function visibleAccount({
-  id, name, email, lastName = '', middleName = '', phone = '', birthday = '', address = '', avatar = '',
+  id, name, email, lastName = '', middleName = '', phone = '', birthday = '', gender = '', address = '', avatar = '',
 }) {
-  return { id, name, email, lastName, middleName, phone, birthday, address, avatar };
+  return { id, name, email, lastName, middleName, phone, birthday, gender, address, avatar };
 }
 
 export function fullName(account) {
@@ -59,10 +59,11 @@ export function fullName(account) {
 }
 
 export async function updateAccount(id, fields) {
-  const { name, lastName, middleName, email, phone, birthday, address, avatar } = fields;
+  const { name, lastName, middleName, email, phone, birthday, gender, address, avatar } = fields;
   const profile = {
     name: name.trim(), lastName: lastName.trim(), middleName: middleName.trim(),
     email: email.trim().toLowerCase(), phone: phone.trim(), birthday, address: address.trim(), avatar,
+    gender: gender === 'male' || gender === 'female' ? gender : '',
   };
   if (!profile.name) throw new Error('Введите имя.');
 

@@ -29,6 +29,9 @@ const profileFields = [
   { name: 'name', ru: 'Имя', en: 'First name', autoComplete: 'given-name', maxLength: 70, required: true, pattern: String.raw`.*\S.*` },
   { name: 'middleName', ru: 'Отчество', en: 'Middle name', autoComplete: 'additional-name', maxLength: 70 },
   { name: 'birthday', ru: 'Дата рождения', en: 'Date of birth', type: 'date', autoComplete: 'bday', min: '1900-01-01' },
+  { name: 'gender', ru: 'Пол', en: 'Gender', options: [
+    ['', 'Не указан', 'Not specified'], ['male', 'Мужской', 'Male'], ['female', 'Женский', 'Female'],
+  ] },
   { name: 'email', ru: 'Электронная почта', en: 'Email', type: 'email', autoComplete: 'email', maxLength: 160, required: true },
   { name: 'phone', ru: 'Телефон', en: 'Phone', type: 'tel', autoComplete: 'tel', maxLength: 21, pattern: phonePattern },
   { name: 'address', ru: 'Адрес доставки', en: 'Delivery address', autoComplete: 'street-address', maxLength: 200 },
@@ -123,11 +126,17 @@ export function AccountProfile({ account, next }) {
           </div>
         </div>
         <div className="account-profile__fields">
-          {profileFields.map(({ name: field, ru, en, ...input }) => (
+          {profileFields.map(({ name: field, ru, en, options, ...input }) => (
             <div className={`field${field === 'address' ? ' account-profile__address' : ''}`} key={field}>
               <label htmlFor={`profile-${field}`}>{t(ru, en)}</label>
-              <input id={`profile-${field}`} name={field} {...input} defaultValue={account[field]}
-                max={input.type === 'date' ? latestBirthday : undefined} readOnly={saving} />
+              {options ? (
+                <select id={`profile-${field}`} name={field} defaultValue={account[field]} disabled={saving}>
+                  {options.map(([value, ruLabel, enLabel]) => <option value={value} key={value}>{t(ruLabel, enLabel)}</option>)}
+                </select>
+              ) : (
+                <input id={`profile-${field}`} name={field} {...input} defaultValue={account[field]}
+                  max={input.type === 'date' ? latestBirthday : undefined} readOnly={saving} />
+              )}
             </div>
           ))}
         </div>
