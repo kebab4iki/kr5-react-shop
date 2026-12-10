@@ -23,20 +23,6 @@ export function normalizeLocationSearch(value) {
   return value.toLowerCase().replaceAll('ё', 'е').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
-function mapPoint({ longitude, latitude }) {
-  return `${longitude},${latitude}`;
-}
-
-export function yandexMapUrl({ activeStore, visibleStores, language, wide }) {
-  const url = new URL('https://yandex.ru/map-widget/v1/');
-  url.searchParams.set('lang', language === 'en' ? 'en_RU' : 'ru_RU');
-  url.searchParams.set('ll', activeStore ? mapPoint(activeStore) : '37.55,55.67');
-  url.searchParams.set('z', activeStore ? '16' : wide ? '10' : '9');
-  const points = activeStore ? [activeStore] : visibleStores;
-  if (points.length) url.searchParams.set('pt', points.map(mapPoint).join('~'));
-  return url.href;
-}
-
 export function yandexDirectionsUrl(store) {
   const url = new URL('https://yandex.ru/maps/');
   url.searchParams.set('rtext', `~${store.latitude},${store.longitude}`);
