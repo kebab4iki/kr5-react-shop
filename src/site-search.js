@@ -1,12 +1,14 @@
 import { catalogProducts, categories } from './catalog-data';
 import { englishCategories } from './language';
 import { categoryUrl, pageUrl, productUrl } from './shop';
+import { stores } from './store-locations';
 
 const pages = [
   ['index', 'Главная', 'Home', 'corekit магазин главная страница storefront'],
   ['catalog', 'Каталог', 'Catalog', 'все товары ассортимент all products shop'],
   ['about', 'О нас', 'About us', 'магазин corekit о компании about store'],
   ['contacts', 'Контакты', 'Contacts', 'адрес телефон почта режим работы афимолл address phone email hours'],
+  ['stores', 'Магазины', 'Stores', 'пункты выдачи москва магазины на карте филиалы pickup points moscow map'],
   ['favorites', 'Избранное', 'Favorites', 'понравившиеся товары wishlist saved products'],
   ['compare', 'Сравнение', 'Compare', 'сравнить товары сравнение товаров comparison'],
   ['account', 'Личный кабинет', 'Account', 'профиль вход регистрация история заказов login sign in register profile order history'],
@@ -26,6 +28,10 @@ function normalize(value) {
 const entries = [
   ...pages.map(([id, title, englishTitle, keywords, hash]) => ({
     type: 'page', title, englishTitle, keywords, href: pageUrl(id) + (hash ? `#${hash}` : ''),
+  })),
+  ...stores.map((store) => ({
+    type: 'page', title: store.name, englishTitle: store.englishName,
+    keywords: `${store.address} ${store.englishAddress}`, href: pageUrl('stores', { store: store.id }),
   })),
   ...categories.map(({ id, name }) => ({
     type: 'category', title: name, englishTitle: englishCategories[id], keywords: id, href: categoryUrl(id),

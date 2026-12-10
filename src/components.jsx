@@ -8,7 +8,8 @@ import { useLanguage } from './language';
 import { SiteSearch } from './search-ui';
 
 const nav = [
-  ['index', 'Главная', 'Home'], ['catalog', 'Каталог', 'Catalog'], ['about', 'О нас', 'About'], ['contacts', 'Контакты', 'Contacts'],
+  ['index', 'Главная', 'Home'], ['catalog', 'Каталог', 'Catalog'], ['stores', 'Магазины', 'Stores'],
+  ['about', 'О нас', 'About'], ['contacts', 'Контакты', 'Contacts'],
 ];
 
 export function Brand() {

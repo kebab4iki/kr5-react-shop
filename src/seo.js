@@ -11,6 +11,7 @@ const pageDetails = {
   catalog: ['Каталог техники и цены — Corekit', 'Каталог Corekit с ценами и характеристиками. Подберите смартфон, ноутбук, консоль или технику для дома по категории, бренду и стоимости.'],
   about: ['О нас — Corekit', 'Corekit — магазин техники для работы, учёбы и дома. Посмотрите, что есть в каталоге, где находится магазин и как с нами связаться.'],
   contacts: ['Контакты и адрес — Corekit', 'Адрес Corekit: Москва, Пресненская набережная, 2, ТРЦ Афимолл Сити, 3 этаж. Режим работы с 10:00 до 22:00.'],
+  stores: ['Магазины и пункты выдачи в Москве — Corekit', 'Адреса магазинов Corekit в Москве. Найдите торговый центр на карте и постройте маршрут.'],
   favorites: ['Избранное — Corekit', 'Товары Corekit, сохранённые в избранном.'],
   cart: ['Корзина — Corekit', 'Корзина Corekit с расчётом стоимости товаров и доставки.'],
   account: ['Личный кабинет — Corekit', 'Профиль покупателя и история заказов в Corekit.'],
@@ -81,13 +82,13 @@ export function getSeo(entry, query = new URLSearchParams()) {
   const canonical = entry === 'index' ? siteUrl : absoluteUrl(`${entry}.html`);
   const structured = entry === 'index'
     ? [{ '@type': 'WebSite', name: 'Corekit', url: siteUrl, inLanguage: 'ru' }]
-    : [breadcrumbs([[{ catalog: 'Каталог', contacts: 'Контакты', about: 'О нас' }[entry], canonical]])];
+    : [breadcrumbs([[{ catalog: 'Каталог', contacts: 'Контакты', stores: 'Магазины', about: 'О нас' }[entry], canonical]])];
   return { ...defaults, index: true, canonical, structured };
 }
 
 export function seoPages() {
   return [
-    ...['index', 'catalog', 'about', 'contacts', 'favorites', 'cart', 'account', 'compare', 'search'].map((entry) => ({
+    ...['index', 'catalog', 'about', 'contacts', 'stores', 'favorites', 'cart', 'account', 'compare', 'search'].map((entry) => ({
       entry, filename: `${entry}.html`, query: new URLSearchParams(),
     })),
     ...[...categories.map(({ id }) => ['category', id]), ...catalogProducts.map(({ id }) => ['product', id])].map(([entry, id]) => ({

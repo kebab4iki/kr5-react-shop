@@ -377,6 +377,7 @@ export function Contacts() {
             <div><span>{t('Адрес', "Address")}</span><strong>{t(storeContact.address, storeContact.addressEn)}</strong></div>
             <div><span>{t('Режим работы', "Opening hours")}</span><strong>{storeContact.hours}</strong></div>
           </address>
+          <a className="button button--outline contact-panel__stores" href={pageUrl('stores')}>{t('Все магазины', 'All stores')}</a>
         </section>
         <section className="surface contact-panel">
           <h2>{t('Заказы', "Orders")}</h2>

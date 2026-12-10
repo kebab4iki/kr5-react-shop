@@ -28,6 +28,7 @@ const englishTitles = {
   catalog: 'Catalog',
   about: 'About us',
   contacts: 'Contacts',
+  stores: 'Stores and pickup points',
   favorites: 'Favorites',
   cart: 'Cart',
   account: 'Account',

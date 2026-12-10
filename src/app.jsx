@@ -14,11 +14,12 @@ import { CompareProvider } from './compare-state';
 import { LanguageProvider } from './language';
 import { SearchPage } from './search-ui';
 import { searchQuery } from './site-search';
+import { StoresPage } from './stores-page';
 
 const routes = {
   index: Home, catalog: Catalog, favorites: Favorites,
   category: Category, product: Product, cart: CartPage, contacts: Contacts, about: About,
-  account: AccountPage, compare: ComparePage, search: SearchPage,
+  account: AccountPage, compare: ComparePage, search: SearchPage, stores: StoresPage,
 };
 
 export function resolveRoute(name, query) {
