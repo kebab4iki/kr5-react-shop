@@ -37,13 +37,13 @@ async function loadCalculator() {
   return calculate;
 }
 
-export async function calculateCart(lines, delivery) {
+export async function calculateCart(lines, delivery, promoCode = '') {
   calculator ??= loadCalculator().catch((error) => {
     calculator = undefined;
     throw error;
   });
   const calculate = await calculator;
-  const totals = calculate(lines, delivery);
+  const totals = calculate(lines, delivery, promoCode);
   if (totals.error) throw new Error(totals.error);
   return totals;
 }

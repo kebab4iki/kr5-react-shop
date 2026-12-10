@@ -1,11 +1,12 @@
 import { useState } from 'react';
 import { formatPrice, imageUrl, pageUrl, productUrl, storeContact } from './shop';
 import { AddToCart, CartIcon, useCart } from './cart-state';
+import { CompareToggle } from './compare-state';
 import { responsiveSource, thumbnailUrl } from './responsive-image';
 import { FavoriteButton, HeartIcon } from './favorites';
 
 const nav = [
-  ['index', 'Главная'], ['catalog', 'Каталог'], ['about', 'О нас'], ['contacts', 'Контакты'],
+  ['index', 'Главная'], ['catalog', 'Каталог'], ['about', 'О нас'], ['contacts', 'Контакты'], ['account', 'Кабинет'],
 ];
 
 export function Brand() {
@@ -77,6 +78,7 @@ export function Footer() {
             <ul className="site-footer__links">
               {nav.map(([id, label]) => <li key={id}><a href={pageUrl(id)}>{label}</a></li>)}
               <li><a href={pageUrl('favorites')}>Избранное</a></li>
+              <li><a href={pageUrl('compare')}>Сравнение</a></li>
               <li><a href={pageUrl('cart')}>Корзина</a></li>
             </ul>
           </nav>
@@ -224,6 +226,7 @@ export function ProductCard({ product, kind, titleTag = 'h3', fadePhoto = false 
           </div>
           <AddToCart product={product} />
         </div>
+        {kind === 'catalog' && <CompareToggle product={product} />}
       </div>
     </article>
   );

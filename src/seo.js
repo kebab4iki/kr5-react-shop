@@ -13,6 +13,8 @@ const pageDetails = {
   contacts: ['Контакты и адрес — Corekit', 'Адрес Corekit: Москва, Пресненская набережная, 2, ТРЦ Афимолл Сити, 3 этаж. Режим работы с 10:00 до 22:00.'],
   favorites: ['Избранное — Corekit', 'Товары Corekit, сохранённые в избранном.'],
   cart: ['Корзина — Corekit', 'Корзина Corekit с расчётом стоимости товаров и доставки.'],
+  account: ['Личный кабинет — Corekit', 'Профиль покупателя и история заказов в Corekit.'],
+  compare: ['Сравнение товаров — Corekit', 'Сравнение цен и характеристик товаров в каталоге Corekit.'],
   product: ['Карточка товара — Corekit', 'Фотографии, цена и характеристики товара из каталога Corekit.'],
   category: ['Категория каталога — Corekit', 'Товары выбранной категории Corekit с фотографиями, ценами и характеристиками.'],
 };
@@ -74,7 +76,7 @@ export function getSeo(entry, query = new URLSearchParams()) {
       structured: [breadcrumbs([['Каталог', absoluteUrl('catalog.html')], [category.name, canonical]])],
     };
   }
-  if (entry === 'cart' || entry === 'favorites') return defaults;
+  if (['cart', 'favorites', 'account', 'compare'].includes(entry)) return defaults;
   const canonical = entry === 'index' ? siteUrl : absoluteUrl(`${entry}.html`);
   const structured = entry === 'index'
     ? [{ '@type': 'WebSite', name: 'Corekit', url: siteUrl, inLanguage: 'ru' }]
@@ -84,7 +86,7 @@ export function getSeo(entry, query = new URLSearchParams()) {
 
 export function seoPages() {
   return [
-    ...['index', 'catalog', 'about', 'contacts', 'favorites', 'cart'].map((entry) => ({
+    ...['index', 'catalog', 'about', 'contacts', 'favorites', 'cart', 'account', 'compare'].map((entry) => ({
       entry, filename: `${entry}.html`, query: new URLSearchParams(),
     })),
     ...[...categories.map(({ id }) => ['category', id]), ...catalogProducts.map(({ id }) => ['product', id])].map(([entry, id]) => ({

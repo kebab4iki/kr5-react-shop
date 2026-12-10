@@ -43,3 +43,30 @@ func TestInvalidInput(t *testing.T) {
 		t.Error("accepted an unknown delivery method")
 	}
 }
+
+func TestCalculateWithPromo(t *testing.T) {
+	for _, tc := range []struct {
+		name        string
+		price       int64
+		code        string
+		discount    int64
+		total       int64
+		invalidCode bool
+	}{
+		{"percentage rounds down", 5_000_19, "COREKIT10", 500_01, 4_990_18, false},
+		{"fixed discount is applied at the minimum", 5_000_00, "WELCOME500", 500_00, 4_990_00, false},
+		{"fixed discount requires a minimum", 4_999_99, "WELCOME500", 0, 5_489_99, true},
+		{"invalid code leaves amount unchanged", 5_000_00, "INVALID", 0, 5_490_00, true},
+		{"free delivery uses subtotal", 15_000_00, "COREKIT10", 1_500_00, 13_500_00, false},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			got, err := CalculateWithPromo([]Line{{UnitPrice: tc.price, Quantity: 1}}, "courier", tc.code)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if got.Discount != tc.discount || got.Total != tc.total || (got.PromoError != "") != tc.invalidCode {
+				t.Fatalf("unexpected result: %+v", got)
+			}
+		})
+	}
+}

@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Breadcrumbs, ProductBadges, ProductCard, ProductGallery } from './components';
 import { AddToCart } from './cart-state';
 import { FavoriteButton, useFavorites } from './favorites';
+import { CompareLink, CompareToggle } from './compare-state';
+import { ProductReviews } from './product-reviews';
 import {
   catalogProducts, categories, categoriesById, findCategory, newArrivals, popular, productVariants,
 } from './catalog-data';
@@ -120,7 +122,7 @@ export function Category({ query }) {
   return (
     <>
       <Breadcrumbs current={title} links={[[pageUrl('catalog'), 'Каталог']]} />
-      <div className="page-heading"><h1>{title}</h1></div>
+      <div className="page-heading page-heading--tools"><h1>{title}</h1><CompareLink /></div>
       <div className="section">
         <CatalogGrid items={items} emptyMessage="В этой категории пока нет товаров." />
       </div>
@@ -134,7 +136,7 @@ export function Favorites() {
   return (
     <>
       <Breadcrumbs current="Избранное" />
-      <div className="page-heading"><h1>Избранное</h1></div>
+      <div className="page-heading page-heading--tools"><h1>Избранное</h1><CompareLink /></div>
       <div className="section">
         {items.length ? <CatalogGrid items={items} /> : (
           <div className="surface empty-state favorites-empty">
@@ -167,7 +169,7 @@ export function Catalog({ query }) {
   return (
     <>
       <Breadcrumbs current="Каталог" />
-      <div className="page-heading"><h1>Каталог</h1></div>
+      <div className="page-heading page-heading--tools"><h1>Каталог</h1><CompareLink /></div>
       <div className="catalog-layout section">
         <aside className="catalog-filters surface" aria-label="Фильтры каталога">
           <h2 className="catalog-filters__title">Подбор товаров</h2>
@@ -298,7 +300,10 @@ export function Product({ query }) {
               <dl className="product-facts">
                 {product.specs.slice(0, 3).map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
               </dl>
-              <a className="product-overview__spec-link" href="#product-specifications">Все характеристики</a>
+              <div className="product-detail-links">
+                <a className="product-overview__spec-link" href="#product-specifications">Все характеристики</a>
+                <a className="product-overview__spec-link" href="#product-reviews">Отзывы о товаре</a>
+              </div>
               <div className="product-purchase">
                 <div className="product-price">
                   <span>Цена</span>
@@ -309,6 +314,7 @@ export function Product({ query }) {
                   <AddToCart product={product} primary />
                 </div>
               </div>
+              <div className="product-compare"><CompareToggle product={product} /><CompareLink /></div>
             </div>
           </div>
           <div className="product-description">
@@ -324,6 +330,7 @@ export function Product({ query }) {
               </tbody>
             </table>
           </div>
+          <ProductReviews key={product.id} product={product} />
         </article>
       ) : (
         <section className="section">

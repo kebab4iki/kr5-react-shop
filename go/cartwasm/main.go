@@ -17,7 +17,11 @@ func calculate(_ js.Value, args []js.Value) any {
 			Quantity:  item.Get("quantity").Int(),
 		}
 	}
-	totals, err := cart.Calculate(lines, args[1].String())
+	promo := ""
+	if len(args) > 2 {
+		promo = args[2].String()
+	}
+	totals, err := cart.CalculateWithPromo(lines, args[1].String(), promo)
 	if err != nil {
 		return map[string]any{"error": err.Error()}
 	}
@@ -29,6 +33,7 @@ func calculate(_ js.Value, args []js.Value) any {
 	return map[string]any{
 		"lineTotals": lineTotals, "quantity": totals.Quantity,
 		"subtotal": float64(totals.Subtotal), "delivery": float64(totals.Delivery), "total": float64(totals.Total),
+		"discount": float64(totals.Discount), "promoError": totals.PromoError,
 		"courierFee": float64(fee), "freeDeliveryFrom": float64(freeFrom),
 	}
 }

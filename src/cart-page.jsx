@@ -1,46 +1,95 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Breadcrumbs, ProductImage } from './components';
+import { saveOrder } from './account-data';
+import { useAccount } from './account-state';
 import { calculateCart } from './cart-calculator';
 import { maxCartQuantity, useCart } from './cart-state';
-import { formatPrice, pageUrl, productUrl, productsById, storeContact } from './shop';
+import { formatMoney, formatPrice, pageUrl, productUrl, productsById, storeContact } from './shop';
 
-const rubles = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', minimumFractionDigits: 0 });
-const formatMoney = (kopecks) => rubles.format(kopecks / 100);
+const checkoutKey = 'corekit.kr5.checkout';
+
+function readCheckout() {
+  try {
+    const saved = JSON.parse(window.sessionStorage.getItem(checkoutKey));
+    return {
+      delivery: saved?.delivery === 'courier' ? 'courier' : 'pickup',
+      promo: typeof saved?.promo === 'string' ? saved.promo.slice(0, 32) : '',
+    };
+  } catch {
+    return { delivery: 'pickup', promo: '' };
+  }
+}
 
 export function CartPage() {
   const { quantities, changeQuantity, removeFromCart, completeOrder } = useCart();
-  const [delivery, setDelivery] = useState('pickup');
+  const { account, accountReady } = useAccount();
+  const [initialCheckout] = useState(readCheckout);
+  const [delivery, setDelivery] = useState(initialCheckout.delivery);
+  const [promoDraft, setPromoDraft] = useState(initialCheckout.promo);
+  const [promoCode, setPromoCode] = useState(initialCheckout.promo);
   const [calculation, setCalculation] = useState(null);
   const [retry, setRetry] = useState(0);
   const [order, setOrder] = useState(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [orderError, setOrderError] = useState('');
+  const submissionLock = useRef(false);
   const dialog = useRef(null);
   const items = useMemo(() => [...quantities].map(([id, quantity]) => ({ product: productsById.get(id), quantity })), [quantities]);
-  const current = calculation?.items === items && calculation.delivery === delivery && calculation.retry === retry
+  const current = calculation?.items === items && calculation.delivery === delivery && calculation.promoCode === promoCode && calculation.retry === retry
     ? calculation : null;
   const totals = current?.totals;
+
+  useEffect(() => {
+    try { window.sessionStorage.setItem(checkoutKey, JSON.stringify({ delivery, promo: promoCode })); } catch {}
+  }, [delivery, promoCode]);
 
   useEffect(() => {
     if (!items.length) return;
     let active = true;
     const lines = items.map(({ product, quantity }) => ({ unitPrice: Math.round(product.price * 100), quantity }));
-    calculateCart(lines, delivery).then(
-      (totals) => { if (active) setCalculation({ totals, items, delivery, retry }); },
-      () => { if (active) setCalculation({ error: true, items, delivery, retry }); },
+    calculateCart(lines, delivery, promoCode).then(
+      (totals) => { if (active) setCalculation({ totals, items, delivery, promoCode, retry }); },
+      () => { if (active) setCalculation({ error: true, items, delivery, promoCode, retry }); },
     );
     return () => { active = false; };
-  }, [items, delivery, retry]);
+  }, [items, delivery, promoCode, retry]);
 
   useEffect(() => {
     if (order) dialog.current.showModal();
   }, [order]);
 
-  function placeOrder(event) {
+  async function placeOrder(event) {
     event.preventDefault();
-    if (!totals) return;
-    const values = new FormData(event.currentTarget);
-    const number = crypto.randomUUID().slice(0, 8).toUpperCase();
-    setOrder({ number, name: values.get('name').trim(), total: totals.total, quantity: totals.quantity });
-    completeOrder(quantities);
+    if (!totals || !account || submissionLock.current) return;
+    submissionLock.current = true;
+    setSubmitting(true);
+    setOrderError('');
+    const id = crypto.randomUUID();
+    const order = {
+      id, accountId: account.id, number: id.slice(0, 8).toUpperCase(), createdAt: Date.now(),
+      delivery, deliveryFee: totals.delivery, discount: totals.discount,
+      promoCode: totals.discount ? promoCode : '',
+      total: totals.total, quantity: totals.quantity,
+      lines: items.map(({ product, quantity }, index) => ({
+        productId: product.id, name: product.name, quantity, total: totals.lineTotals[index],
+      })),
+    };
+    try {
+      await saveOrder(order);
+      completeOrder(quantities);
+      setOrder(order);
+      setPromoCode('');
+      setPromoDraft('');
+    } catch {
+      setOrderError('Не удалось сохранить заказ. Попробуйте ещё раз.');
+    } finally {
+      submissionLock.current = false;
+      setSubmitting(false);
+    }
+  }
+
+  function applyPromo() {
+    setPromoCode(promoDraft.trim().toUpperCase());
   }
 
   return (
@@ -66,16 +115,16 @@ export function CartPage() {
                   <div className="cart-item__info">
                     <h2><a href={productUrl(product)}>{product.name}</a></h2>
                     <p>{formatPrice(product.price)} за шт.</p>
-                    <button className="cart-remove" type="button" onClick={() => removeFromCart(product.id)}
+                    <button className="cart-remove" type="button" disabled={submitting} onClick={() => removeFromCart(product.id)}
                       aria-label={`Удалить из корзины: ${product.name}`}>Удалить</button>
                   </div>
                   <div className="cart-item__controls">
                     <div className="cart-quantity">
                       <button type="button" aria-label={`Уменьшить количество: ${product.name}`}
-                        disabled={quantity <= 1} onClick={() => changeQuantity(product.id, -1)}>−</button>
+                        disabled={quantity <= 1 || submitting} onClick={() => changeQuantity(product.id, -1)}>−</button>
                       <output aria-label={`Количество: ${product.name}`}>{quantity}</output>
                       <button type="button" aria-label={`Увеличить количество: ${product.name}`}
-                        disabled={quantity >= maxCartQuantity} onClick={() => changeQuantity(product.id, 1)}>+</button>
+                        disabled={quantity >= maxCartQuantity || submitting} onClick={() => changeQuantity(product.id, 1)}>+</button>
                     </div>
                     {totals && <strong>{formatMoney(totals.lineTotals[index])}</strong>}
                   </div>
@@ -87,7 +136,7 @@ export function CartPage() {
             <h2>Оформление заказа</h2>
             <div className="field">
               <label htmlFor="cart-delivery">Способ получения</label>
-              <select id="cart-delivery" value={delivery} onChange={(event) => setDelivery(event.target.value)}>
+              <select id="cart-delivery" value={delivery} disabled={submitting} onChange={(event) => setDelivery(event.target.value)}>
                 <option value="pickup">Самовывоз</option>
                 <option value="courier">Доставка по Москве</option>
               </select>
@@ -95,36 +144,57 @@ export function CartPage() {
             {delivery === 'pickup' ? <p className="cart-hint">{storeContact.address}</p> : (
               <>
                 {totals && <p className="cart-hint">Доставка {formatMoney(totals.courierFee)}, бесплатно от {formatMoney(totals.freeDeliveryFrom)}.</p>}
-                <div className="field">
+                {account && <div className="field">
                   <label htmlFor="cart-address">Адрес доставки</label>
                   <input id="cart-address" name="address" autoComplete="street-address" required maxLength={200} />
+                </div>}
+              </>
+            )}
+            {account && (
+              <>
+                <div className="field">
+                  <label htmlFor="cart-name">Имя</label>
+                  <input id="cart-name" name="name" autoComplete="name" defaultValue={account.name} required maxLength={80} pattern={String.raw`.*\S.*`} />
+                </div>
+                <div className="field">
+                  <label htmlFor="cart-email">Электронная почта</label>
+                  <input id="cart-email" name="email" type="email" autoComplete="email" defaultValue={account.email} required maxLength={160} />
+                </div>
+                <div className="field">
+                  <label htmlFor="cart-phone">Телефон</label>
+                  <input id="cart-phone" name="phone" type="tel" autoComplete="tel" required
+                    pattern={String.raw`\+?[0-9][0-9\(\) \-]{6,19}`} title="Введите номер телефона, например +7 999 123-45-67" />
                 </div>
               </>
             )}
             <div className="field">
-              <label htmlFor="cart-name">Имя</label>
-              <input id="cart-name" name="name" autoComplete="name" required maxLength={80} pattern={String.raw`.*\S.*`} />
-            </div>
-            <div className="field">
-              <label htmlFor="cart-email">Электронная почта</label>
-              <input id="cart-email" name="email" type="email" autoComplete="email" required maxLength={160} />
-            </div>
-            <div className="field">
-              <label htmlFor="cart-phone">Телефон</label>
-              <input id="cart-phone" name="phone" type="tel" autoComplete="tel" required
-                pattern={String.raw`\+?[0-9][0-9\(\) \-]{6,19}`} title="Введите номер телефона, например +7 999 123-45-67" />
+              <label htmlFor="cart-promo">Промокод</label>
+              <div className="cart-promo">
+                <input id="cart-promo" value={promoDraft} onChange={(event) => setPromoDraft(event.target.value)}
+                  maxLength={32} placeholder="Введите код" autoComplete="off" disabled={submitting}
+                  onKeyDown={(event) => { if (event.key === 'Enter') { event.preventDefault(); applyPromo(); } }} />
+                <button className="button button--outline" type="button" disabled={submitting} onClick={applyPromo}>Применить</button>
+              </div>
+              {promoCode && totals && (
+                <p role="status" className={totals.promoError ? 'feature-error' : 'feature-hint'}>
+                  {totals.promoError || `Промокод ${promoCode} применён.`}
+                </p>
+              )}
             </div>
             <div className="cart-summary" aria-live="polite">
               {totals ? (
                 <dl>
                   <div><dt>Товары ({totals.quantity})</dt><dd>{formatMoney(totals.subtotal)}</dd></div>
+                  {totals.discount > 0 && <div className="cart-summary__discount"><dt>Скидка</dt><dd>−{formatMoney(totals.discount)}</dd></div>}
                   <div><dt>Доставка</dt><dd>{totals.delivery ? formatMoney(totals.delivery) : 'Бесплатно'}</dd></div>
                   <div className="cart-summary__total"><dt>Итого</dt><dd>{formatMoney(totals.total)}</dd></div>
                 </dl>
               ) : <p>{current?.error ? 'Не удалось рассчитать стоимость.' : 'Рассчитываем стоимость…'}</p>}
             </div>
             {current?.error && <button className="button button--outline" type="button" onClick={() => setRetry(retry + 1)}>Повторить расчёт</button>}
-            <button className="button button--primary" type="submit" disabled={!totals}>Оформить заказ</button>
+            {orderError && <p role="alert" className="feature-error">{orderError}</p>}
+            {account ? <button className="button button--primary" type="submit" disabled={!totals || submitting}>Оформить заказ</button>
+              : accountReady && <a className="button button--primary" href={pageUrl('account', { next: pageUrl('cart') })}>Войти, чтобы оформить заказ</a>}
             <p className="cart-hint">Учебный заказ. Оплата и данные покупателя никуда не отправляются.</p>
           </form>
         </div>
@@ -133,12 +203,15 @@ export function CartPage() {
         {order && (
           <>
             <h2 id="cart-confirmation-title">Заказ оформлен</h2>
-            <p>{order.name}, учебный заказ № {order.number} оформлен.</p>
+            <p>Учебный заказ № {order.number} сохранён в истории заказов.</p>
             <dl>
               <div><dt>Количество</dt><dd>{order.quantity}</dd></div>
               <div><dt>Итого</dt><dd>{formatMoney(order.total)}</dd></div>
             </dl>
-            <form method="dialog"><button className="button button--primary" type="submit" autoFocus>Закрыть</button></form>
+            <form method="dialog" className="review-form__actions">
+              <a className="button button--primary" href={`${pageUrl('account')}#orders`}>История заказов</a>
+              <button className="button button--outline" type="submit" autoFocus>Закрыть</button>
+            </form>
           </>
         )}
       </dialog>

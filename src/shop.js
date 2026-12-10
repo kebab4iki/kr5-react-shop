@@ -10,6 +10,12 @@ export function formatPrice(amount) {
   return amount == null ? 'Цена по запросу' : rubles.format(amount);
 }
 
+const rublesWithKopecks = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', minimumFractionDigits: 0 });
+
+export function formatMoney(kopecks) {
+  return rublesWithKopecks.format(kopecks / 100);
+}
+
 export const storeContact = {
   address: 'Пресненская наб., 2, ТРЦ Афимолл Сити, этаж 3',
   hours: '10:00–22:00',

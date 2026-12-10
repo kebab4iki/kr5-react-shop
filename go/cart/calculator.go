@@ -20,6 +20,8 @@ type Totals struct {
 	Quantity   int
 	Subtotal   int64
 	Delivery   int64
+	Discount   int64
+	PromoError string
 	Total      int64
 }
 
@@ -46,6 +48,30 @@ func Calculate(lines []Line, delivery string) (Totals, error) {
 		totals.Delivery = courierFee
 	}
 	totals.Total = totals.Subtotal + totals.Delivery
+	return totals, nil
+}
+
+// CalculateWithPromo вычитает скидку на товары из итоговой суммы с доставкой.
+func CalculateWithPromo(lines []Line, delivery, code string) (Totals, error) {
+	totals, err := Calculate(lines, delivery)
+	if err != nil {
+		return totals, err
+	}
+
+	switch code {
+	case "":
+	case "COREKIT10":
+		totals.Discount = totals.Subtotal / 10
+	case "WELCOME500":
+		if totals.Subtotal < 5_000_00 {
+			totals.PromoError = "WELCOME500 действует при сумме товаров от 5 000 ₽."
+		} else {
+			totals.Discount = 500_00
+		}
+	default:
+		totals.PromoError = "Промокод не найден."
+	}
+	totals.Total -= totals.Discount
 	return totals, nil
 }
 
