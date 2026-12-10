@@ -1,8 +1,7 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Breadcrumbs } from './components';
 import { useLanguage } from './language';
-import { distanceToStore, normalizeLocationSearch, stores, yandexDirectionsUrl } from './store-locations';
-import { StoresMap } from './stores-map';
+import { distanceToStore, normalizeLocationSearch, stores, yandexDirectionsUrl, yandexMapUrl } from './store-locations';
 
 const wideMap = '(min-width: 860px)';
 
@@ -23,7 +22,6 @@ export function StoresPage({ query }) {
   const [locationStatus, setLocationStatus] = useState('');
   const [wide, setWide] = useState(() => typeof window !== 'undefined' && window.matchMedia(wideMap).matches);
   const details = useRef(null);
-  const searchInput = useRef(null);
   const lastStoreButton = useRef(null);
   const focusDetails = useRef(false);
   const locationRequest = useRef(0);
@@ -47,6 +45,7 @@ export function StoresPage({ query }) {
 
   const activeStore = stores.find(({ id }) => id === selectedId);
   const mapTitle = activeStore ? t(activeStore.name, activeStore.englishName) : t('Магазины на карте', 'Stores on the map');
+  const mapUrl = yandexMapUrl({ activeStore, language, wide });
 
   useEffect(() => {
     if (activeStore && focusDetails.current) {
@@ -59,13 +58,13 @@ export function StoresPage({ query }) {
     }
   }, [activeStore, wide]);
 
-  const showStore = useCallback((id, trigger) => {
+  function showStore(id, trigger) {
     locationRequest.current += 1;
     setLocationStatus((status) => status === 'loading' ? '' : status);
-    lastStoreButton.current = trigger ?? searchInput.current;
+    lastStoreButton.current = trigger;
     focusDetails.current = true;
     setSelectedId(id);
-  }, []);
+  }
 
   function showAll() {
     locationRequest.current += 1;
@@ -109,7 +108,7 @@ export function StoresPage({ query }) {
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden="true">
                 <circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4 4" />
               </svg>
-              <input ref={searchInput} type="search" value={filter} maxLength={100} onChange={(event) => setFilter(event.target.value)}
+              <input type="search" value={filter} maxLength={100} onChange={(event) => setFilter(event.target.value)}
                 aria-label={t('Поиск по названию или адресу магазина', 'Search by store name or address')}
                 placeholder={t('Название или адрес магазина', 'Store name or address')} />
             </label>
@@ -187,7 +186,8 @@ export function StoresPage({ query }) {
             {locationStatus === 'sorted' && t('Магазины отсортированы по расстоянию', 'Stores sorted by distance')}
             {locationStatus === 'unavailable' && t('Не удалось определить местоположение. Можно выбрать магазин в списке.', 'Location unavailable. Choose a store from the list.')}
           </p>}
-          <StoresMap activeStore={activeStore} overviewRevision={overviewRevision} onSelect={showStore} />
+          <iframe key={overviewRevision} src={mapUrl} title={t(`Яндекс Карты — ${mapTitle}`, `Yandex Maps — ${mapTitle}`)}
+            loading="lazy" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />
         </section>
       </div>
     </>
