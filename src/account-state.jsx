@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react';
-import { authenticate, loadSession, register, saveSession } from './account-data';
+import { authenticate, loadSession, register, saveSession, updateAccount } from './account-data';
 
 const AccountContext = createContext(null);
 
@@ -27,8 +27,13 @@ export function AccountProvider({ children }) {
     setAccount(null);
   }
 
+  async function saveProfile(fields) {
+    const updated = await updateAccount(account.id, fields);
+    setAccount((current) => current?.id === updated.id ? updated : current);
+  }
+
   return (
-    <AccountContext.Provider value={{ account, accountReady, signIn, signOut }}>
+    <AccountContext.Provider value={{ account, accountReady, signIn, signOut, saveProfile }}>
       {children}
     </AccountContext.Provider>
   );

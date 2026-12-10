@@ -25,6 +25,8 @@ export const storeContact = {
   email: 'corekitmarket@gmail.com',
 };
 
+export const phonePattern = String.raw`\+?[0-9][0-9\(\) \-]{6,19}`;
+
 export function assetUrl(path) {
   return `${import.meta.env.BASE_URL}${path}`;
 }

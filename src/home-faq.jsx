@@ -14,10 +14,10 @@ export const shopQuestions = [
       topic: 'Оформление заказа',
       question: 'Как оформить заказ?',
       englishQuestion: 'How do I place an order?',
-      englishAnswer: <>Add a product to your <a href={pageUrl('cart')}>cart</a>. Adjust the quantity, select a delivery method and enter your contact details. The cart shows your total and confirms the demo order.</>,
+      englishAnswer: <>Add a product to your <a href={pageUrl('cart')}>cart</a>. Adjust the quantity, select a delivery method and enter your contact details. You can find your order in your account once it’s placed.</>,
       answer: <>Нажмите «В корзину» рядом с товаром и откройте <a href={pageUrl('cart')}>корзину</a>.
         Измените количество, выберите способ получения и заполните контактные поля.
-        Корзина покажет итоговую стоимость и подтверждение учебного заказа.</>,
+        После оформления заказ появится в личном кабинете.</>,
     },
     {
       topic: 'Адрес и режим работы',

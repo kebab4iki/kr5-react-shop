@@ -48,8 +48,41 @@ async function derivePassword(password, salt, iterations) {
   return new Uint8Array(bits);
 }
 
-function visibleAccount({ id, name, email }) {
-  return { id, name, email };
+function visibleAccount({
+  id, name, email, lastName = '', middleName = '', phone = '', birthday = '', address = '', avatar = '',
+}) {
+  return { id, name, email, lastName, middleName, phone, birthday, address, avatar };
+}
+
+export function fullName(account) {
+  return [account.name, account.middleName, account.lastName].filter(Boolean).join(' ');
+}
+
+export async function updateAccount(id, fields) {
+  const { name, lastName, middleName, email, phone, birthday, address, avatar } = fields;
+  const profile = {
+    name: name.trim(), lastName: lastName.trim(), middleName: middleName.trim(),
+    email: email.trim().toLowerCase(), phone: phone.trim(), birthday, address: address.trim(), avatar,
+  };
+  if (!profile.name) throw new Error('Введите имя.');
+
+  let updated;
+  try {
+    await run('accounts', 'readwrite', (store) => {
+      const request = store.get(id);
+      request.onsuccess = () => {
+        if (!request.result) return;
+        updated = { ...request.result, ...profile };
+        store.put(updated);
+      };
+      return request;
+    });
+  } catch (error) {
+    if (error?.name === 'ConstraintError') throw new Error('Профиль с такой почтой уже есть в этом браузере.');
+    throw error;
+  }
+  if (!updated) throw new Error('Не удалось сохранить данные профиля.');
+  return visibleAccount(updated);
 }
 
 export async function register({ name, email, password }) {

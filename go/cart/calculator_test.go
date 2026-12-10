@@ -54,6 +54,7 @@ func TestCalculateWithPromo(t *testing.T) {
 		invalidCode bool
 	}{
 		{"percentage rounds down", 5_000_19, "COREKIT10", 500_01, 4_990_18, false},
+		{"SKIDKA10 takes ten percent off products", 5_000_00, " skidka10 ", 500_00, 4_990_00, false},
 		{"fixed discount is applied at the minimum", 5_000_00, "WELCOME500", 500_00, 4_990_00, false},
 		{"fixed discount requires a minimum", 4_999_99, "WELCOME500", 0, 5_489_99, true},
 		{"invalid code leaves amount unchanged", 5_000_00, "INVALID", 0, 5_490_00, true},

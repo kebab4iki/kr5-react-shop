@@ -1,11 +1,11 @@
 import { useLanguage } from './language';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Breadcrumbs, ProductImage } from './components';
-import { saveOrder } from './account-data';
+import { fullName, saveOrder } from './account-data';
 import { useAccount } from './account-state';
 import { calculateCart } from './cart-calculator';
 import { maxCartQuantity, useCart } from './cart-state';
-import { formatMoney, formatPrice, pageUrl, productUrl, productsById, storeContact } from './shop';
+import { formatMoney, formatPrice, pageUrl, phonePattern, productUrl, productsById, storeContact } from './shop';
 
 const checkoutKey = 'corekit.kr5.checkout';
 
@@ -63,13 +63,20 @@ export function CartPage() {
   async function placeOrder(event) {
     event.preventDefault();
     if (!totals || !account || submissionLock.current) return;
+    const form = new FormData(event.currentTarget);
+    const contact = {
+      name: form.get('name').trim(),
+      email: form.get('email').trim(),
+      phone: form.get('phone').trim(),
+      address: delivery === 'courier' ? form.get('address').trim() : '',
+    };
     submissionLock.current = true;
     setSubmitting(true);
     setOrderError('');
     const id = crypto.randomUUID();
     const order = {
       id, accountId: account.id, number: id.slice(0, 8).toUpperCase(), createdAt: Date.now(),
-      delivery, deliveryFee: totals.delivery, discount: totals.discount,
+      contact, delivery, deliveryFee: totals.delivery, discount: totals.discount,
       promoCode: totals.discount ? promoCode : '',
       total: totals.total, quantity: totals.quantity,
       lines: items.map(({ product, quantity }, index) => ({
@@ -134,7 +141,7 @@ export function CartPage() {
               ))}
             </ul>
           </section>
-          <form className="cart-checkout surface" onSubmit={placeOrder}>
+          <form className="cart-checkout surface" key={account?.id} onSubmit={placeOrder}>
             <h2>{t('Оформление заказа', "Checkout")}</h2>
             <div className="field">
               <label htmlFor="cart-delivery">{t('Способ получения', "Delivery method")}</label>
@@ -143,12 +150,13 @@ export function CartPage() {
                 <option value="courier">{t('Доставка по Москве', "Delivery in Moscow")}</option>
               </select>
             </div>
-            {delivery === 'pickup' ? <p className="cart-hint">{storeContact.address}</p> : (
+            {delivery === 'pickup' ? <p className="cart-hint">{t(storeContact.address, storeContact.addressEn)}</p> : (
               <>
                 {totals && <p className="cart-hint">{t('Доставка', 'Delivery')} {formatMoney(totals.courierFee)}, {t('бесплатно от', 'free from')} {formatMoney(totals.freeDeliveryFrom)}.</p>}
                 {account && <div className="field">
                   <label htmlFor="cart-address">{t('Адрес доставки', "Delivery address")}</label>
-                  <input id="cart-address" name="address" autoComplete="street-address" required maxLength={200} />
+                  <input id="cart-address" name="address" autoComplete="street-address" required maxLength={200}
+                    defaultValue={account.address} pattern={String.raw`.*\S.*`} />
                 </div>}
               </>
             )}
@@ -156,7 +164,7 @@ export function CartPage() {
               <>
                 <div className="field">
                   <label htmlFor="cart-name">{t('Имя', "Name")}</label>
-                  <input id="cart-name" name="name" autoComplete="name" defaultValue={account.name} required maxLength={80} pattern={String.raw`.*\S.*`} />
+                  <input id="cart-name" name="name" autoComplete="name" defaultValue={fullName(account)} required maxLength={212} pattern={String.raw`.*\S.*`} />
                 </div>
                 <div className="field">
                   <label htmlFor="cart-email">{t('Электронная почта', "Email")}</label>
@@ -164,8 +172,8 @@ export function CartPage() {
                 </div>
                 <div className="field">
                   <label htmlFor="cart-phone">{t('Телефон', "Phone")}</label>
-                  <input id="cart-phone" name="phone" type="tel" autoComplete="tel" required
-                    pattern={String.raw`\+?[0-9][0-9\(\) \-]{6,19}`} title={t('Введите номер телефона, например +7 999 123-45-67', "Enter a phone number, for example +7 999 123-45-67")} />
+                  <input id="cart-phone" name="phone" type="tel" autoComplete="tel" required defaultValue={account.phone}
+                    pattern={phonePattern} title={t('Введите номер телефона, например +7 999 123-45-67', "Enter a phone number, for example +7 999 123-45-67")} />
                 </div>
               </>
             )}
@@ -197,22 +205,34 @@ export function CartPage() {
             {orderError && <p role="alert" className="feature-error">{t(orderError, 'Could not save your order. Please try again.')}</p>}
             {account ? <button className="button button--primary" type="submit" disabled={!totals || submitting}>{t('Оформить заказ', "Place order")}</button>
               : accountReady && <a className="button button--primary" href={pageUrl('account', { next: pageUrl('cart') })}>{t('Войти, чтобы оформить заказ', "Sign in to check out")}</a>}
-            <p className="cart-hint">{t('Учебный заказ. Оплата и данные покупателя никуда не отправляются.', "Demo order. No payment or customer data is sent.")}</p>
           </form>
         </div>
       )}
-      <dialog className="order-dialog" ref={dialog} aria-labelledby="cart-confirmation-title" onClose={() => setOrder(null)}>
+      <dialog className="order-dialog" ref={dialog} aria-labelledby="cart-confirmation-title"
+        aria-describedby="cart-confirmation-message" onClose={() => setOrder(null)}>
         {order && (
           <>
-            <h2 id="cart-confirmation-title">{t('Заказ оформлен', "Order placed")}</h2>
-            <p>{t(`Учебный заказ № ${order.number} сохранён в истории заказов.`, `Demo order #${order.number} has been saved to your order history.`)}</p>
-            <dl>
-              <div><dt>{t('Количество', "Quantity")}</dt><dd>{order.quantity}</dd></div>
-              <div><dt>{t('Итого', "Total")}</dt><dd>{formatMoney(order.total)}</dd></div>
+            <div className="order-dialog__status" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+            </div>
+            <h2 id="cart-confirmation-title">{t('Заказ оформлен', 'Order placed')}</h2>
+            <p className="order-dialog__thanks">{t('Спасибо за покупку!', 'Thank you for your purchase!')}</p>
+            <p id="cart-confirmation-message">{t('Детали заказа можно посмотреть в личном кабинете в разделе «История заказов».',
+              'You can find the order details under Order history in your account.')}</p>
+            <dl className="order-dialog__details">
+              <div><dt>{t('Номер заказа', 'Order number')}</dt><dd>№ {order.number}</dd></div>
+              <div><dt>{t('Количество товаров', 'Items')}</dt><dd>{order.quantity}</dd></div>
+              <div><dt>{t('Способ получения', 'Delivery method')}</dt>
+                <dd>{order.delivery === 'courier' ? t('Доставка', 'Delivery') : t('Самовывоз', 'Pickup')}</dd></div>
+              <div className="order-dialog__total"><dt>{t('Итого', 'Total')}</dt><dd>{formatMoney(order.total)}</dd></div>
             </dl>
-            <form method="dialog" className="review-form__actions">
+            <form method="dialog" className="order-dialog__actions">
               <a className="button button--primary" href={`${pageUrl('account')}#orders`}>{t('История заказов', "Order history")}</a>
-              <button className="button button--outline" type="submit" autoFocus>{t('Закрыть', "Close")}</button>
+              <a className="button button--outline" href={pageUrl('catalog')}>{t('Продолжить покупки', 'Continue shopping')}</a>
+              <button className="button button--quiet order-dialog__close" type="submit" autoFocus
+                aria-label={t('Закрыть', 'Close')}><span aria-hidden="true">×</span></button>
             </form>
           </>
         )}

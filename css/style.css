@@ -106,22 +106,34 @@ button { cursor: pointer; }
 .site-nav__link:hover { color: #fff; background: #211b23; }
 .site-nav__link[aria-current="page"] { color: #fff0f4; background: #2a2029; }
 .header-actions { display: flex; align-items: center; gap: .5rem; justify-self: end; grid-area: action; }
-.header-cart.button { gap: .4rem; padding-inline: .68rem; }
+.header-cart.button { position: relative; gap: .4rem; padding-inline: .68rem; }
 :is(.header-shortcut, .header-cart)[aria-current="page"] { color: #ffc8d9; border-color: #9b627d; background: #422539; }
 .header-shortcut--favorites[aria-current="page"] .heart-icon { fill: currentColor; }
 .header-cart__label, .header-shortcut span { display: none; }
 .heart-icon, .cart-icon { display: block; flex: none; width: 1.25rem; height: 1.25rem; }
 .header-cart__count { min-inline-size: 1.3rem; padding: .13rem .28rem; border-radius: 999px; background: #f5bfd3; color: #341a2a; font-size: .73rem; }
 .header-language {
+  display: flex;
+  align-items: center;
+  gap: .15rem;
+}
+.header-language button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .3rem;
+  min-width: 2.75rem;
   min-height: 2.75rem;
-  padding-inline: .5rem;
-  border: 1px solid var(--line);
-  border-radius: .72rem;
-  background: #211920;
+  padding-inline: .35rem;
+  border: 1px solid transparent;
+  border-radius: .65rem;
+  background: transparent;
   color: #f7edf2;
   font-size: .82rem;
-  cursor: pointer;
 }
+.header-language button:hover { background: #32232c; }
+.header-language button[aria-pressed="true"] { border-color: #705269; background: #342431; }
+.header-language__flag { display: block; flex: none; width: 1.15rem; height: auto; border-radius: .15rem; }
 .header-tools { grid-area: tools; display: flex; align-items: center; gap: clamp(.3rem, 1vw, 1rem); }
 .header-shortcuts { display: flex; flex: none; gap: clamp(.16rem, .65vw, .65rem); }
 .header-shortcut {
@@ -610,6 +622,7 @@ button { cursor: pointer; }
 .product-card__actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .7rem; }
 .product-card__actions { margin-top: auto; padding-top: .55rem; }
 .product-card__actions strong { font-size: 1.08rem; }
+.product-card__body--catalog > .button--primary { width: 100%; min-height: 3rem; margin-top: .35rem; }
 .product-price { display: grid; gap: .16rem; }
 .product-price span { font-size: .82rem; color: var(--muted); }
 
@@ -787,9 +800,43 @@ button { cursor: pointer; }
 .account-switch { display: flex; flex-wrap: wrap; gap: .45rem; }
 .account-switch .button[aria-pressed="true"], .compare-toggle[aria-pressed="true"] { color: #fff0f8; background: #482b42; border-color: #b07a9c; }
 .account-layout { display: grid; align-items: start; gap: 1.25rem; }
-.account-profile { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; min-width: 0; }
-.account-profile > div { flex: 1 1 100%; overflow-wrap: anywhere; }
-.account-profile p { color: var(--muted); margin-top: .3rem; }
+.account-profile { display: grid; min-width: 0; gap: 1.15rem; }
+.account-profile__header { display: flex; align-items: center; gap: clamp(.65rem, 2vw, 1rem); overflow-wrap: anywhere; }
+.account-profile__header p { color: var(--muted); margin-top: .24rem; }
+.account-profile__avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 clamp(3.35rem, 8vw, 4.65rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #845a6d;
+  border-radius: 50%;
+  background: #482b42;
+  color: #ffe4ed;
+  font-size: 1.6rem;
+  font-weight: 750;
+}
+.account-profile__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.account-profile__links, .account-profile__photo, .account-profile__save {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.account-profile__form { border-top: 1px solid var(--line); padding-top: 1rem; }
+.account-profile__fields { display: grid; gap: .8rem; }
+.account-profile__address { grid-column: 1 / -1; }
+.account-profile__photo input { flex: 1 1 13rem; min-width: 0; }
+.account-profile__photo input::file-selector-button {
+  margin-inline-end: .5rem;
+  padding: .3rem .5rem;
+  border: 0;
+  border-radius: .35rem;
+  background: #482b42;
+  color: #ffe4ed;
+  cursor: pointer;
+}
+.account-profile__save p { color: #b7e5cd; font-size: .9rem; }
 .account-order { padding: .8rem 1rem; }
 .account-order summary { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: space-between; cursor: pointer; }
 .account-order summary > span { display: grid; }
@@ -837,17 +884,48 @@ button { cursor: pointer; }
 .product-reviews__average { font-weight: 650; }
 .order-dialog {
   color: #f7eff4;
-  background: #211922;
+  background: radial-gradient(ellipse at top, #3c2837, #211922 65%);
   border: 1px solid #765764;
   border-radius: var(--radius);
   padding: clamp(1rem, 5vw, 2rem);
+  box-shadow: 0 1.1rem 3.75rem #08060bb0;
 }
 .order-dialog::backdrop { background: rgb(5 4 6 / .78); }
 .order-dialog p { margin-top: .6rem; color: var(--muted); }
-.order-dialog dl { margin-block: 1rem; }
-.order-dialog dl div { display: grid; gap: .15rem; padding-block: .48rem; border-top: 1px solid #3b2e3a; }
+.order-dialog__status {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  aspect-ratio: 1;
+  margin-bottom: .95rem;
+  border: 1px solid #62977b;
+  border-radius: 50%;
+  background: #264034;
+  color: #c4f1d8;
+}
+.order-dialog__status svg { width: 1.55rem; }
+.order-dialog .order-dialog__thanks { color: #ffdeea; font-weight: 700; }
+.order-dialog__details { margin-block: 1rem; padding: .25rem .8rem; border: 1px solid var(--line); border-radius: .75rem; background: #171219; }
+.order-dialog__details div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .35rem;
+  padding-block: .55rem;
+}
+.order-dialog__details div + div { border-top: 1px solid #3b2e3a; }
+.order-dialog__details .order-dialog__total dd { color: #ffcbdc; font-size: 1.13rem; }
 .order-dialog dd { font-weight: 650; overflow-wrap: anywhere; }
 .order-dialog dt { color: #d6bfcc; font-size: .88rem; }
+.order-dialog__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.order-dialog__actions a { flex: 1 1 11rem; }
+.order-dialog__close.button {
+  position: absolute;
+  inset: .7rem .7rem auto auto;
+  width: 2.75rem;
+  padding: 0;
+  font-size: 1.4rem;
+}
 
 .contact-panel { padding: clamp(1rem, 3vw, 1.7rem); }
 .contact-panel h2 { margin-bottom: .75rem; }

@@ -39,6 +39,28 @@ const shortcuts = [
   ['account', 'Профиль', 'Profile', ProfileIcon],
 ];
 
+function LanguageFlag({ language }) {
+  return (
+    <svg className="header-language__flag" viewBox="0 0 24 16" aria-hidden="true">
+      {language === 'ru' ? (
+        <>
+          <path fill="#fff" d="M0 0h24v16H0z" />
+          <path fill="#204faa" d="M0 5.33h24v5.34H0z" />
+          <path fill="#d5444a" d="M0 10.67h24V16H0z" />
+        </>
+      ) : (
+        <>
+          <path fill="#233770" d="M0 0h24v16H0z" />
+          <path stroke="#fff" strokeWidth="3.5" d="m0 0 24 16M24 0 0 16" />
+          <path stroke="#cf364b" strokeWidth="1.25" d="m0 0 24 16M24 0 0 16" />
+          <path stroke="#fff" strokeWidth="5" d="M12 0v16M0 8h24" />
+          <path stroke="#cf364b" strokeWidth="2.8" d="M12 0v16M0 8h24" />
+        </>
+      )}
+    </svg>
+  );
+}
+
 export function Header({ page, compact, search }) {
   const { language, setLanguage, t } = useLanguage();
   const { quantities } = useCart();
@@ -60,11 +82,14 @@ export function Header({ page, compact, search }) {
             </ul>
           </nav>
           <div className="header-actions">
-            <select className="header-language" aria-label={t('Язык сайта', 'Site language')}
-              value={language} onChange={(event) => setLanguage(event.target.value)}>
-              <option value="ru" lang="ru" aria-label="Русский">RU</option>
-              <option value="en" lang="en" aria-label="English">EN</option>
-            </select>
+            <div className="header-language" role="group" aria-label={t('Язык сайта', 'Site language')}>
+              <button type="button" lang="ru" aria-label="Русский" aria-pressed={language === 'ru'} onClick={() => setLanguage('ru')}>
+                <LanguageFlag language="ru" /><span>RU</span>
+              </button>
+              <button type="button" lang="en" aria-label="English" aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>
+                <LanguageFlag language="en" /><span>EN</span>
+              </button>
+            </div>
             <a className="button button--outline header-cart" href={pageUrl('cart')}
               aria-current={page === 'cart' ? 'page' : undefined}
               aria-label={cartCount ? t(`Корзина, товаров: ${cartCount}`, `Cart, items: ${cartCount}`) : t('Корзина', 'Cart')}>
@@ -247,6 +272,7 @@ export function ProductBadges({ product }) {
 export function ProductCard({ product, kind, titleTag = 'h3', fadePhoto = false }) {
   const { t, categoryLabel } = useLanguage();
   const Title = titleTag;
+  const inCatalog = kind === 'catalog';
   return (
     <article className="product-card">
       <a href={productUrl(product)} className={`product-card__visual product-card__visual--${product.id}${productVisualStyle(product)}`}
@@ -255,18 +281,18 @@ export function ProductCard({ product, kind, titleTag = 'h3', fadePhoto = false 
       </a>
       <ProductBadges product={product} />
       <FavoriteButton product={product} />
-      <div className="product-card__body">
+      <div className={`product-card__body${inCatalog ? ' product-card__body--catalog' : ''}`}>
         <span className="product-card__category">{categoryLabel(product.categoryId, product.category)}</span>
         <Title><a href={productUrl(product)}>{product.name}</a></Title>
         <p lang="ru">{product.summary}</p>
         <div className="product-card__actions">
           <div className="product-price">
-            <span>Цена</span>
+            <span>{t('Цена', 'Price')}</span>
             <strong>{formatPrice(product.price)}</strong>
           </div>
-          <AddToCart product={product} />
+          {inCatalog ? <CompareToggle product={product} /> : <AddToCart product={product} />}
         </div>
-        {kind === 'catalog' && <CompareToggle product={product} />}
+        {inCatalog && <AddToCart product={product} primary />}
       </div>
     </article>
   );

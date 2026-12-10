@@ -1,12 +1,10 @@
 import { useLanguage } from './language';
 import { useEffect, useState } from 'react';
 import { listOrders } from './account-data';
+import { AccountProfile } from './account-profile';
 import { useAccount } from './account-state';
 import { Breadcrumbs } from './components';
-import { formatMoney, pageUrl, productUrl } from './shop';
-
-
-
+import { formatMoney, productUrl } from './shop';
 const englishErrors = {
   'Введите имя.': 'Enter your name.',
   'Профиль с такой почтой уже есть в этом браузере.': 'An account with this email already exists in this browser.',
@@ -44,7 +42,6 @@ function AccountForm({ next }) {
         <button className="button button--outline" type="button" aria-pressed={creating} disabled={busy}
           onClick={() => { setCreating(true); setError(''); }}>{t('Регистрация', "Register")}</button>
       </div>
-      <p className="feature-hint">{t('Демонстрационный профиль хранится в этом браузере. Используйте отдельный пароль для Corekit.', "This demo profile is stored in this browser. Use a separate password for Corekit.")}</p>
       <form className="feature-form" key={String(creating)} onSubmit={submit}>
         {creating && (
           <div className="field">
@@ -108,6 +105,7 @@ function OrderHistory({ accountId }) {
               ))}
             </ul>
             <p>{order.delivery === 'courier' ? t('Доставка', 'Delivery') : t('Самовывоз', 'Pickup')} · {formatMoney(order.deliveryFee)}</p>
+            {order.contact?.address && <p>{order.contact.address}</p>}
             {order.discount > 0 && <p>{t('Промокод', 'Promo code')} {order.promoCode} · {t('скидка', 'discount')} {formatMoney(order.discount)}</p>}
           </div>
         </details>
@@ -118,12 +116,13 @@ function OrderHistory({ accountId }) {
 
 export function AccountPage({ query }) {
   const { t } = useLanguage();
-  const { account, accountReady, signOut } = useAccount();
+  const { account, accountReady } = useAccount();
+  const accountId = account?.id;
   const requested = query.get('next') ?? '';
   const next = requested === 'cart.html' || /^product-[a-z0-9-]+\.html#product-reviews$/.test(requested) ? requested : '';
   useEffect(() => {
-    if (account && window.location.hash === '#orders') document.getElementById('orders')?.scrollIntoView();
-  }, [account]);
+    if (accountId && window.location.hash === '#orders') document.getElementById('orders')?.scrollIntoView();
+  }, [accountId]);
   return (
     <>
       <Breadcrumbs current={t('Личный кабинет', "My account")} />
@@ -131,12 +130,7 @@ export function AccountPage({ query }) {
       <div className="section account-layout">
         {!accountReady ? <p role="status">{t('Загружаем профиль…', "Loading account…")}</p> : account ? (
           <>
-            <section className="account-profile surface" aria-labelledby="account-profile-title">
-              <div><h2 id="account-profile-title">{account.name}</h2><p>{account.email}</p></div>
-              <button className="button button--outline" type="button" onClick={signOut}>{t('Выйти', "Sign out")}</button>
-              {next && <a className="button button--primary" href={next}>{t('Продолжить', "Continue")}</a>}
-              <a href={pageUrl('favorites')}>{t('Избранное', "Favorites")}</a>
-            </section>
+            <AccountProfile key={accountId} account={account} next={next} />
             <OrderHistory key={account.id} accountId={account.id} />
           </>
         ) : <AccountForm next={next} />}

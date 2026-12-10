@@ -366,7 +366,7 @@ export function Contacts() {
   return (
     <>
       <Breadcrumbs current={t('Контакты', "Contacts")} />
-      <div className="page-heading"><h1>{t('Контакты', "Contacts")}</h1><p>{t('Контактные данные учебного магазина.', "Contact details for Corekit.")}</p></div>
+      <div className="page-heading"><h1>{t('Контакты', "Contacts")}</h1></div>
       <div className="contacts-grid section">
         <section className="surface contact-panel">
           <h2>{t('Связаться с Corekit', "Contact Corekit")}</h2>

@@ -1,6 +1,9 @@
 package cart
 
-import "errors"
+import (
+	"errors"
+	"strings"
+)
 
 const (
 	maxQuantity      = 99
@@ -58,9 +61,9 @@ func CalculateWithPromo(lines []Line, delivery, code string) (Totals, error) {
 		return totals, err
 	}
 
-	switch code {
+	switch strings.ToUpper(strings.TrimSpace(code)) {
 	case "":
-	case "COREKIT10":
+	case "COREKIT10", "SKIDKA10":
 		totals.Discount = totals.Subtotal / 10
 	case "WELCOME500":
 		if totals.Subtotal < 5_000_00 {

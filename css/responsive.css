@@ -64,7 +64,15 @@ img, video { display: block; max-width: 100%; height: auto; }
 
 @media (max-width: 379px) {
   .site-header__inner { column-gap: .5rem; }
-  .site-header .brand__wordmark { width: 6rem; }
+  .site-header .brand { gap: .5rem; }
+  .site-header .brand__wordmark { width: 5.3rem; }
+}
+
+@media (max-width: 479px) {
+  .header-language button span { display: none; }
+  .header-actions { gap: .32rem; }
+  .header-cart.button { min-width: 2.75rem; padding-inline: .55rem; }
+  .header-cart__count { position: absolute; inset: -.25rem -.18rem auto auto; }
 }
 
 @media (width < 640px) {
@@ -84,6 +92,7 @@ img, video { display: block; max-width: 100%; height: auto; }
   .product-card .product-card__actions { flex-direction: column; align-items: stretch; gap: .35rem; padding-top: .3rem; }
   .product-card .product-card__actions .button { min-height: 2.75rem; padding-inline: .35rem; font-size: .8rem; }
   .product-card .product-card__actions strong { font-size: .98rem; }
+  .product-card__body--catalog .compare-toggle { align-self: flex-start; }
   .product-card > .favorite-toggle { inset: .35rem .35rem auto auto; }
   .product-card > .product-badges { inset: .4rem 3.3rem auto .4rem; gap: .2rem; }
   .product-card .product-badge { padding: .18rem .38rem; font-size: .67rem; }
@@ -102,10 +111,11 @@ img, video { display: block; max-width: 100%; height: auto; }
   .products-grid { gap: clamp(.8rem, 1.7vw, 1.35rem); }
   .contacts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-visit__panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .account-profile__fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 768px) {
-  .account-layout { grid-template-columns: minmax(0, .85fr) minmax(0, 1.45fr); }
+  .account-layout { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
   .account-form { grid-column: 1 / -1; width: 100%; }
   .product-reviews__layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
   .about-selection__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -159,7 +169,6 @@ img, video { display: block; max-width: 100%; height: auto; }
   }
   .site-nav__link { min-height: 2.25rem; padding-inline: .83rem; font-size: .9rem; }
   .site-header--compact .site-nav__list { border-color: transparent; }
-  .order-dialog dl div { grid-template-columns: 1fr minmax(0, 1.5fr); gap: .75rem; }
   .site-footer__inner { padding-bottom: 1.65rem; }
   .site-footer__columns {
     grid-template-columns: minmax(0, 1fr) minmax(0, .72fr) minmax(0, 1.3fr);
