@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 
 const storageKey = 'corekit.favorites';
@@ -64,11 +65,12 @@ export function HeartIcon() {
 }
 
 export function FavoriteButton({ product }) {
+  const { t } = useLanguage();
   const { favoriteIds, toggleFavorite } = useFavorites();
   const isFavorite = favoriteIds.has(product.id);
   return (
-    <button className="favorite-toggle" type="button" aria-label={`Избранное: ${product.name}`}
-      aria-pressed={isFavorite} title={isFavorite ? 'Убрать из избранного' : 'Добавить в избранное'}
+    <button className="favorite-toggle" type="button" aria-label={t(`Избранное: ${product.name}`, `Favorite: ${product.name}`)}
+      aria-pressed={isFavorite} title={isFavorite ? t('Убрать из избранного', 'Remove from favorites') : t('Добавить в избранное', 'Add to favorites')}
       onClick={() => toggleFavorite(product.id)}>
       <HeartIcon />
     </button>

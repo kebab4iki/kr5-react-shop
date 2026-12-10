@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Breadcrumbs, ProductImage } from './components';
 import { saveOrder } from './account-data';
@@ -21,6 +22,7 @@ function readCheckout() {
 }
 
 export function CartPage() {
+  const { t } = useLanguage();
   const { quantities, changeQuantity, removeFromCart, completeOrder } = useCart();
   const { account, accountReady } = useAccount();
   const [initialCheckout] = useState(readCheckout);
@@ -94,18 +96,18 @@ export function CartPage() {
 
   return (
     <>
-      <Breadcrumbs current="Корзина" />
-      <div className="page-heading"><h1>Корзина</h1></div>
+      <Breadcrumbs current={t('Корзина', "Cart")} />
+      <div className="page-heading"><h1>{t('Корзина', "Cart")}</h1></div>
       {items.length === 0 ? (
         <div className="section">
           <div className="surface empty-state favorites-empty">
-            <p>В корзине пока нет товаров.</p>
-            <a className="button button--primary" href={pageUrl('catalog')}>Перейти к товарам</a>
+            <p>{t('В корзине пока нет товаров.', "Your cart is empty.")}</p>
+            <a className="button button--primary" href={pageUrl('catalog')}>{t('Перейти к товарам', "Browse products")}</a>
           </div>
         </div>
       ) : (
         <div className="cart-layout section">
-          <section aria-label="Товары в корзине">
+          <section aria-label={t('Товары в корзине', "Items in your cart")}>
             <ul className="cart-items">
               {items.map(({ product, quantity }, index) => (
                 <li className="cart-item surface" key={product.id}>
@@ -114,16 +116,16 @@ export function CartPage() {
                   </a>
                   <div className="cart-item__info">
                     <h2><a href={productUrl(product)}>{product.name}</a></h2>
-                    <p>{formatPrice(product.price)} за шт.</p>
+                    <p>{formatPrice(product.price)} {t('за шт.', 'each')}</p>
                     <button className="cart-remove" type="button" disabled={submitting} onClick={() => removeFromCart(product.id)}
-                      aria-label={`Удалить из корзины: ${product.name}`}>Удалить</button>
+                      aria-label={t(`Удалить из корзины: ${product.name}`, `Remove from cart: ${product.name}`)}>{t('Удалить', "Remove")}</button>
                   </div>
                   <div className="cart-item__controls">
                     <div className="cart-quantity">
-                      <button type="button" aria-label={`Уменьшить количество: ${product.name}`}
+                      <button type="button" aria-label={t(`Уменьшить количество: ${product.name}`, `Decrease quantity: ${product.name}`)}
                         disabled={quantity <= 1 || submitting} onClick={() => changeQuantity(product.id, -1)}>−</button>
-                      <output aria-label={`Количество: ${product.name}`}>{quantity}</output>
-                      <button type="button" aria-label={`Увеличить количество: ${product.name}`}
+                      <output aria-label={t(`Количество: ${product.name}`, `Quantity: ${product.name}`)}>{quantity}</output>
+                      <button type="button" aria-label={t(`Увеличить количество: ${product.name}`, `Increase quantity: ${product.name}`)}
                         disabled={quantity >= maxCartQuantity || submitting} onClick={() => changeQuantity(product.id, 1)}>+</button>
                     </div>
                     {totals && <strong>{formatMoney(totals.lineTotals[index])}</strong>}
@@ -133,19 +135,19 @@ export function CartPage() {
             </ul>
           </section>
           <form className="cart-checkout surface" onSubmit={placeOrder}>
-            <h2>Оформление заказа</h2>
+            <h2>{t('Оформление заказа', "Checkout")}</h2>
             <div className="field">
-              <label htmlFor="cart-delivery">Способ получения</label>
+              <label htmlFor="cart-delivery">{t('Способ получения', "Delivery method")}</label>
               <select id="cart-delivery" value={delivery} disabled={submitting} onChange={(event) => setDelivery(event.target.value)}>
-                <option value="pickup">Самовывоз</option>
-                <option value="courier">Доставка по Москве</option>
+                <option value="pickup">{t('Самовывоз', "Pickup")}</option>
+                <option value="courier">{t('Доставка по Москве', "Delivery in Moscow")}</option>
               </select>
             </div>
             {delivery === 'pickup' ? <p className="cart-hint">{storeContact.address}</p> : (
               <>
-                {totals && <p className="cart-hint">Доставка {formatMoney(totals.courierFee)}, бесплатно от {formatMoney(totals.freeDeliveryFrom)}.</p>}
+                {totals && <p className="cart-hint">{t('Доставка', 'Delivery')} {formatMoney(totals.courierFee)}, {t('бесплатно от', 'free from')} {formatMoney(totals.freeDeliveryFrom)}.</p>}
                 {account && <div className="field">
-                  <label htmlFor="cart-address">Адрес доставки</label>
+                  <label htmlFor="cart-address">{t('Адрес доставки', "Delivery address")}</label>
                   <input id="cart-address" name="address" autoComplete="street-address" required maxLength={200} />
                 </div>}
               </>
@@ -153,64 +155,64 @@ export function CartPage() {
             {account && (
               <>
                 <div className="field">
-                  <label htmlFor="cart-name">Имя</label>
+                  <label htmlFor="cart-name">{t('Имя', "Name")}</label>
                   <input id="cart-name" name="name" autoComplete="name" defaultValue={account.name} required maxLength={80} pattern={String.raw`.*\S.*`} />
                 </div>
                 <div className="field">
-                  <label htmlFor="cart-email">Электронная почта</label>
+                  <label htmlFor="cart-email">{t('Электронная почта', "Email")}</label>
                   <input id="cart-email" name="email" type="email" autoComplete="email" defaultValue={account.email} required maxLength={160} />
                 </div>
                 <div className="field">
-                  <label htmlFor="cart-phone">Телефон</label>
+                  <label htmlFor="cart-phone">{t('Телефон', "Phone")}</label>
                   <input id="cart-phone" name="phone" type="tel" autoComplete="tel" required
-                    pattern={String.raw`\+?[0-9][0-9\(\) \-]{6,19}`} title="Введите номер телефона, например +7 999 123-45-67" />
+                    pattern={String.raw`\+?[0-9][0-9\(\) \-]{6,19}`} title={t('Введите номер телефона, например +7 999 123-45-67', "Enter a phone number, for example +7 999 123-45-67")} />
                 </div>
               </>
             )}
             <div className="field">
-              <label htmlFor="cart-promo">Промокод</label>
+              <label htmlFor="cart-promo">{t('Промокод', "Promo code")}</label>
               <div className="cart-promo">
                 <input id="cart-promo" value={promoDraft} onChange={(event) => setPromoDraft(event.target.value)}
-                  maxLength={32} placeholder="Введите код" autoComplete="off" disabled={submitting}
+                  maxLength={32} placeholder={t('Введите код', "Enter a code")} autoComplete="off" disabled={submitting}
                   onKeyDown={(event) => { if (event.key === 'Enter') { event.preventDefault(); applyPromo(); } }} />
-                <button className="button button--outline" type="button" disabled={submitting} onClick={applyPromo}>Применить</button>
+                <button className="button button--outline" type="button" disabled={submitting} onClick={applyPromo}>{t('Применить', "Apply")}</button>
               </div>
               {promoCode && totals && (
                 <p role="status" className={totals.promoError ? 'feature-error' : 'feature-hint'}>
-                  {totals.promoError || `Промокод ${promoCode} применён.`}
+                  {totals.promoError ? t(totals.promoError, 'This promo code could not be applied.') : t(`Промокод ${promoCode} применён.`, `Promo code ${promoCode} applied.`)}
                 </p>
               )}
             </div>
             <div className="cart-summary" aria-live="polite">
               {totals ? (
                 <dl>
-                  <div><dt>Товары ({totals.quantity})</dt><dd>{formatMoney(totals.subtotal)}</dd></div>
-                  {totals.discount > 0 && <div className="cart-summary__discount"><dt>Скидка</dt><dd>−{formatMoney(totals.discount)}</dd></div>}
-                  <div><dt>Доставка</dt><dd>{totals.delivery ? formatMoney(totals.delivery) : 'Бесплатно'}</dd></div>
-                  <div className="cart-summary__total"><dt>Итого</dt><dd>{formatMoney(totals.total)}</dd></div>
+                  <div><dt>{t('Товары', 'Items')} ({totals.quantity})</dt><dd>{formatMoney(totals.subtotal)}</dd></div>
+                  {totals.discount > 0 && <div className="cart-summary__discount"><dt>{t('Скидка', "Discount")}</dt><dd>−{formatMoney(totals.discount)}</dd></div>}
+                  <div><dt>{t('Доставка', "Delivery")}</dt><dd>{totals.delivery ? formatMoney(totals.delivery) : t('Бесплатно', 'Free')}</dd></div>
+                  <div className="cart-summary__total"><dt>{t('Итого', "Total")}</dt><dd>{formatMoney(totals.total)}</dd></div>
                 </dl>
-              ) : <p>{current?.error ? 'Не удалось рассчитать стоимость.' : 'Рассчитываем стоимость…'}</p>}
+              ) : <p>{current?.error ? t('Не удалось рассчитать стоимость.', 'Could not calculate the total.') : t('Рассчитываем стоимость…', 'Calculating total…')}</p>}
             </div>
-            {current?.error && <button className="button button--outline" type="button" onClick={() => setRetry(retry + 1)}>Повторить расчёт</button>}
-            {orderError && <p role="alert" className="feature-error">{orderError}</p>}
-            {account ? <button className="button button--primary" type="submit" disabled={!totals || submitting}>Оформить заказ</button>
-              : accountReady && <a className="button button--primary" href={pageUrl('account', { next: pageUrl('cart') })}>Войти, чтобы оформить заказ</a>}
-            <p className="cart-hint">Учебный заказ. Оплата и данные покупателя никуда не отправляются.</p>
+            {current?.error && <button className="button button--outline" type="button" onClick={() => setRetry(retry + 1)}>{t('Повторить расчёт', "Try again")}</button>}
+            {orderError && <p role="alert" className="feature-error">{t(orderError, 'Could not save your order. Please try again.')}</p>}
+            {account ? <button className="button button--primary" type="submit" disabled={!totals || submitting}>{t('Оформить заказ', "Place order")}</button>
+              : accountReady && <a className="button button--primary" href={pageUrl('account', { next: pageUrl('cart') })}>{t('Войти, чтобы оформить заказ', "Sign in to check out")}</a>}
+            <p className="cart-hint">{t('Учебный заказ. Оплата и данные покупателя никуда не отправляются.', "Demo order. No payment or customer data is sent.")}</p>
           </form>
         </div>
       )}
       <dialog className="order-dialog" ref={dialog} aria-labelledby="cart-confirmation-title" onClose={() => setOrder(null)}>
         {order && (
           <>
-            <h2 id="cart-confirmation-title">Заказ оформлен</h2>
-            <p>Учебный заказ № {order.number} сохранён в истории заказов.</p>
+            <h2 id="cart-confirmation-title">{t('Заказ оформлен', "Order placed")}</h2>
+            <p>{t(`Учебный заказ № ${order.number} сохранён в истории заказов.`, `Demo order #${order.number} has been saved to your order history.`)}</p>
             <dl>
-              <div><dt>Количество</dt><dd>{order.quantity}</dd></div>
-              <div><dt>Итого</dt><dd>{formatMoney(order.total)}</dd></div>
+              <div><dt>{t('Количество', "Quantity")}</dt><dd>{order.quantity}</dd></div>
+              <div><dt>{t('Итого', "Total")}</dt><dd>{formatMoney(order.total)}</dd></div>
             </dl>
             <form method="dialog" className="review-form__actions">
-              <a className="button button--primary" href={`${pageUrl('account')}#orders`}>История заказов</a>
-              <button className="button button--outline" type="submit" autoFocus>Закрыть</button>
+              <a className="button button--primary" href={`${pageUrl('account')}#orders`}>{t('История заказов', "Order history")}</a>
+              <button className="button button--outline" type="submit" autoFocus>{t('Закрыть', "Close")}</button>
             </form>
           </>
         )}

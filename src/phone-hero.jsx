@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { featuredPhone } from './catalog-data';
 import { iphone18Finishes, iphone18Title } from './iphone-18-pro';
@@ -16,19 +17,19 @@ const promoSizes = '(min-width: 768px) 100vw, 960px';
 
 const promos = [
   {
-    id: 'gta', name: 'GTA VI', title: 'Два героя, один штат, тысячи возможностей',
-    description: 'Купить в Corekit',
-    action: 'Подробнее', destination: 'product', params: { id: gtaStandardId },
+    id: 'gta', name: 'GTA VI', title: 'Два героя, один штат, тысячи возможностей', englishTitle: 'Two characters, one state, thousands of possibilities',
+    description: 'Купить в Corekit', englishDescription: 'Shop at Corekit',
+    action: 'Подробнее', englishAction: 'View details', destination: 'product', params: { id: gtaStandardId },
   },
   {
-    id: 'gift', name: 'Подарочные карты', title: 'Подарочные карты',
-    description: 'Свобода выбора в одном подарке',
-    action: 'Выбрать номинал', destination: 'catalog', params: { category: gamesAndGiftsId, type: giftCardType },
+    id: 'gift', name: 'Подарочные карты', title: 'Подарочные карты', englishTitle: 'Gift cards',
+    description: 'Свобода выбора в одном подарке', englishDescription: 'Give them the freedom to choose',
+    action: 'Выбрать номинал', englishAction: 'Choose an amount', destination: 'catalog', params: { category: gamesAndGiftsId, type: giftCardType },
   },
   {
-    id: 'bork', name: 'BORK', title: 'Технологии как искусство',
-    description: 'Новинки для вас и вашего дома',
-    action: 'Смотреть товары', destination: 'catalog', params: { brand: 'BORK' },
+    id: 'bork', name: 'BORK', title: 'Технологии как искусство', englishTitle: 'Technology as art',
+    description: 'Новинки для вас и вашего дома', englishDescription: 'New arrivals for you and your home',
+    action: 'Смотреть товары', englishAction: 'Browse products', destination: 'catalog', params: { brand: 'BORK' },
   },
 ];
 const slideNames = [iphone18Title, ...promos.map(({ name }) => name)];
@@ -36,6 +37,7 @@ const slideInterval = 15000;
 const slideTransition = 600;
 
 export function HomeShowcase() {
+  const { t } = useLanguage();
   const [slides, setSlides] = useState({ active: 0, previous: null });
   const { active, previous } = slides;
   const [introComplete, setIntroComplete] = useState(() => globalThis.matchMedia?.(reducedMotion).matches ?? true);
@@ -100,7 +102,7 @@ export function HomeShowcase() {
   }, [active, previous, slides]);
 
   return (
-    <section className="home-showcase" style={{ '--showcase-transition': `${slideTransition}ms` }} aria-label="Новости Corekit">
+    <section className="home-showcase" style={{ '--showcase-transition': `${slideTransition}ms` }} aria-label={t('Новости Corekit', "Corekit news")}>
       <div id="showcase-slide" className="home-showcase__viewport" ref={viewport}
         onFocus={() => setContentFocused(true)} onBlur={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) setContentFocused(false);
@@ -119,7 +121,7 @@ export function HomeShowcase() {
       </div>
       <div className="home-showcase__controls">
         {introComplete && (
-          <div className="slide-dots slide-dots--showcase" role="group" aria-label="Баннеры главной">
+          <div className="slide-dots slide-dots--showcase" role="group" aria-label={t('Баннеры главной', "Featured banners")}>
             {slideNames.map((name, index) => (
               <button key={name} type="button" aria-controls="showcase-slide" aria-label={name}
                 aria-pressed={active === index} onClick={() => showSlide(index)} />
@@ -132,6 +134,7 @@ export function HomeShowcase() {
 }
 
 function PromoSlide({ promo }) {
+  const { t } = useLanguage();
   const filename = `home-promo-${promo.id}.webp`;
   return (
     <div className={`promo promo--${promo.id}`}>
@@ -140,9 +143,9 @@ function PromoSlide({ promo }) {
         <div className="promo__copy">
           {promo.id === 'bork' && <img className="promo__logo" src={imageUrl('home-promo-bork-logo.webp')}
             width="427" height="79" alt="BORK" />}
-          <h1>{promo.title}</h1>
-          <p>{promo.description}</p>
-          <a className="button button--primary" href={pageUrl(promo.destination, promo.params)}>{promo.action}</a>
+          <h1>{t(promo.title, promo.englishTitle)}</h1>
+          <p>{t(promo.description, promo.englishDescription)}</p>
+          <a className="button button--primary" href={pageUrl(promo.destination, promo.params)}>{t(promo.action, promo.englishAction)}</a>
         </div>
       </div>
     </div>
@@ -150,6 +153,7 @@ function PromoSlide({ promo }) {
 }
 
 function PhoneHero({ intro, showPoster }) {
+  const { t } = useLanguage();
   const [wide] = useState(() => globalThis.matchMedia?.(wideScreen).matches ?? false);
   const [posterReady, setPosterReady] = useState(false);
   const video = useRef(null);
@@ -210,14 +214,14 @@ function PhoneHero({ intro, showPoster }) {
             src={assetUrl(`media/iphone-lineup-${wide ? 'desktop' : 'mobile'}-studio60.mp4`)}
             onEnded={showPoster} onError={showPoster} />
         )}
-        <p className="hero__badge">Новинка</p>
+        <p className="hero__badge">{t('Новинка', "New")}</p>
       </div>
       <div className="hero__footer">
         <div className="hero__footer-inner container">
-          <p className="hero__finishes">{iphone18Finishes.join(' · ')}</p>
+          <p className="hero__finishes">{t(iphone18Finishes.join(' · '), 'Burgundy · Blue · Silver · Black')}</p>
           <div className="hero__actions">
             <AddToCart product={featuredPhone} primary />
-            <a className="button button--outline" href={productUrl(featuredPhone)}>Подробнее</a>
+            <a className="button button--outline" href={productUrl(featuredPhone)}>{t('Подробнее', "View details")}</a>
           </div>
         </div>
       </div>

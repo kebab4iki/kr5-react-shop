@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { createContext, useContext, useEffect, useState } from 'react';
 import { pageUrl, productsById } from './shop';
 
@@ -67,21 +68,32 @@ export function useCompare() {
 }
 
 export function CompareToggle({ product }) {
+  const { t } = useLanguage();
   const { selection, toggle } = useCompare();
   return (
-    <button className="compare-toggle button button--outline" type="button" aria-label={`Сравнить ${product.name}`}
+    <button className="compare-toggle button button--outline" type="button" aria-label={t(`Сравнить ${product.name}`, `Compare ${product.name}`)}
       aria-pressed={selection.some(({ id }) => id === product.id)} onClick={() => toggle(product)}>
-      Сравнить
+      {t('Сравнить', "Compare")}
     </button>
   );
 }
 
+const englishMessages = {
+  'Сравнение доступно до обновления страницы.': 'Your comparison is available until the page reloads.',
+  'Товар убран из сравнения.': 'Product removed from comparison.',
+  'Для сравнения выберите товары одной категории.': 'Choose products in the same category to compare.',
+  'Можно сравнить до трёх товаров.': 'You can compare up to three products.',
+  'Товар добавлен к сравнению.': 'Product added to comparison.',
+  'Список сравнения очищен.': 'Comparison cleared.',
+};
+
 export function CompareLink() {
+  const { t } = useLanguage();
   const { selection, message } = useCompare();
   return (
     <div className="compare-access">
-      <a className="button button--outline" href={pageUrl('compare')}>Сравнение{selection.length > 0 && ` (${selection.length})`}</a>
-      <p role="status" className="compare-access__notice">{message}</p>
+      <a className="button button--outline" href={pageUrl('compare')}>{t('Сравнение', "Compare")}{selection.length > 0 && ` (${selection.length})`}</a>
+      <p role="status" className="compare-access__notice">{t(message, englishMessages[message] ?? message)}</p>
     </div>
   );
 }

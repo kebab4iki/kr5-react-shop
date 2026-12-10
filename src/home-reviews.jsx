@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { useEffect, useRef, useState } from 'react';
 
 const reviewPrefix = 'corekit.review.v1.';
@@ -45,7 +46,15 @@ function readReviews() {
   return reviews.sort((first, second) => second.createdAt - first.createdAt);
 }
 
+const englishStatuses = {
+  'Не удалось сохранить изменение. Проверьте, разрешено ли хранение данных в браузере.': 'Could not save your change. Check that browser storage is enabled.',
+  'Отзыв добавлен.': 'Review added.',
+  'Отзыв удалён.': 'Review deleted.',
+  'Введите имя и текст отзыва.': 'Enter your name and review.',
+};
+
 export function HomeReviews() {
+  const { t } = useLanguage();
   const [reviews, setReviews] = useState(readReviews);
   const [status, setStatus] = useState('');
   const reviewList = useRef(null);
@@ -97,39 +106,39 @@ export function HomeReviews() {
   return (
     <section className="section home-reviews" id="reviews" aria-labelledby="reviews-title">
       <div className="container">
-        <h2 id="reviews-title">Отзывы</h2>
+        <h2 id="reviews-title">{t('Отзывы', "Reviews")}</h2>
         <div className="home-reviews__layout">
           <form className="surface review-form" aria-labelledby="review-form-title" onSubmit={submitReview}>
-            <h3 id="review-form-title">Оставить отзыв</h3>
+            <h3 id="review-form-title">{t('Оставить отзыв', "Write a review")}</h3>
             <div className="field">
-              <label htmlFor="review-name">Имя</label>
+              <label htmlFor="review-name">{t('Имя', "Name")}</label>
               <input id="review-name" name="name" autoComplete="nickname" maxLength={60} required />
             </div>
             <div className="field">
-              <label htmlFor="review-rating">Оценка</label>
+              <label htmlFor="review-rating">{t('Оценка', "Rating")}</label>
               <select id="review-rating" name="rating" defaultValue="" required>
-                <option value="" disabled>Выберите оценку</option>
-                {[5, 4, 3, 2, 1].map((value) => <option key={value} value={value}>{value} из 5</option>)}
+                <option value="" disabled>{t('Выберите оценку', "Select a rating")}</option>
+                {[5, 4, 3, 2, 1].map((value) => <option key={value} value={value}>{value} {t('из 5', 'out of 5')}</option>)}
               </select>
             </div>
             <div className="field">
-              <label htmlFor="review-text">Отзыв</label>
+              <label htmlFor="review-text">{t('Отзыв', "Review")}</label>
               <textarea id="review-text" name="text" rows={3} maxLength={1500} required />
             </div>
             <div className="review-form__actions">
-              <button className="button button--primary" type="submit">Добавить отзыв</button>
-              <p className="review-form__status" role="status">{status}</p>
+              <button className="button button--primary" type="submit">{t('Добавить отзыв', "Post review")}</button>
+              <p className="review-form__status" role="status">{t(status, englishStatuses[status] ?? status)}</p>
             </div>
           </form>
           <div className="review-list">
             <div className="review-list__header">
-              <h3>Все отзывы</h3>
+              <h3>{t('Все отзывы', "All reviews")}</h3>
               <div className="review-list__rating">
-                <RatingStars rating={average} label={`Средняя оценка ${formattedAverage} из 5 по всем отзывам`} />
+                <RatingStars rating={average} label={t(`Средняя оценка ${formattedAverage} из 5 по всем отзывам`, `Average rating ${formattedAverage} out of 5`)} />
                 <strong aria-hidden="true">{formattedAverage}</strong>
               </div>
             </div>
-            <div className="review-list__scroll" ref={reviewList} role="region" aria-label="Список отзывов" tabIndex={0}>
+            <div className="review-list__scroll" ref={reviewList} role="region" aria-label={t('Список отзывов', "Review list")} tabIndex={0}>
               {allReviews.map(({ key, name, text, rating, createdAt }) => (
                 <article className="surface review-card" key={key}>
                   <div className="review-card__header">
@@ -140,7 +149,7 @@ export function HomeReviews() {
                   {createdAt !== undefined && (
                     <div className="review-card__footer">
                       <time dateTime={new Date(createdAt).toISOString()}>{dateFormat.format(createdAt)}</time>
-                      <button className="button button--quiet" type="button" onClick={() => saveReview(key)}>Удалить отзыв</button>
+                      <button className="button button--quiet" type="button" onClick={() => saveReview(key)}>{t('Удалить отзыв', "Delete review")}</button>
                     </div>
                   )}
                 </article>

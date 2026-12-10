@@ -18,6 +18,7 @@ export function formatMoney(kopecks) {
 
 export const storeContact = {
   address: 'Пресненская наб., 2, ТРЦ Афимолл Сити, этаж 3',
+  addressEn: '2 Presnenskaya Embankment, Afimall City, level 3',
   hours: '10:00–22:00',
   phone: '+7(999) 916 45 50',
   phoneHref: 'tel:+79999164550',

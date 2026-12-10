@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { BackToTop } from './components';
 import { imageUrl } from './shop';
@@ -5,6 +6,7 @@ import { imageUrl } from './shop';
 const confirmation = 'Консультант уже увидел ваш запрос и скоро вам ответит.';
 
 export function FloatingTools({ showTop }) {
+  const { t } = useLanguage();
   const dialog = useRef(null);
   const launcher = useRef(null);
   const conversation = useRef(null);
@@ -57,7 +59,7 @@ export function FloatingTools({ showTop }) {
   return (
     <div className="floating-tools">
       <BackToTop visible={showTop} />
-      <button ref={launcher} className="assistant-launcher" type="button" aria-label="Открыть чат с консультантом"
+      <button ref={launcher} className="assistant-launcher" type="button" aria-label={t('Открыть чат с консультантом', "Open support chat")}
         aria-haspopup="dialog" onClick={openAssistant}>
         <span className="assistant-launcher__icon" aria-hidden="true"><span /></span>
       </button>
@@ -66,25 +68,25 @@ export function FloatingTools({ showTop }) {
         <div className="assistant-panel__header">
           <img className="assistant-panel__avatar" src={imageUrl('consultant-adolf.webp')} alt="" width="48" height="48" />
           <div className="assistant-panel__profile">
-            <h2 id="assistant-title">Адольф</h2>
-            <p id="assistant-role">Консультант Corekit</p>
+            <h2 id="assistant-title">{t('Адольф', 'Adolf')}</h2>
+            <p id="assistant-role">{t('Консультант Corekit', "Corekit support")}</p>
           </div>
-          <button className="assistant-panel__close" type="button" aria-label="Закрыть чат" autoFocus
+          <button className="assistant-panel__close" type="button" aria-label={t('Закрыть чат', "Close chat")} autoFocus
             onClick={() => dialog.current.close()}><span aria-hidden="true">×</span></button>
         </div>
-        <div ref={conversation} className="assistant-panel__conversation" role="log" aria-label="Сообщения чата"
+        <div ref={conversation} className="assistant-panel__conversation" role="log" aria-label={t('Сообщения чата', "Chat messages")}
           tabIndex={messages.length ? 0 : undefined}>
           {messages.map((message, index) => (
             <div className="assistant-panel__exchange" key={index}>
               <p className="assistant-message assistant-message--outgoing">{message}</p>
-              <p className="assistant-message">{confirmation}</p>
+              <p className="assistant-message">{t(confirmation, 'Our consultant has seen your message and will reply soon.')}</p>
             </div>
           ))}
         </div>
         <form className="assistant-panel__composer" onSubmit={sendMessage}>
-          <input ref={input} type="text" aria-label="Сообщение" placeholder="Напишите сообщение"
+          <input ref={input} type="text" aria-label={t('Сообщение', "Message")} placeholder={t('Напишите сообщение', "Type a message")}
             value={draft} onChange={(event) => setDraft(event.target.value)} maxLength={1000} autoComplete="off" />
-          <button className="assistant-panel__send" type="submit" aria-label="Отправить сообщение" disabled={!draft.trim()}>
+          <button className="assistant-panel__send" type="submit" aria-label={t('Отправить сообщение', "Send message")} disabled={!draft.trim()}>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
               strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               <path d="M4 12h15m-6-6 6 6-6 6" />

@@ -11,11 +11,14 @@ import { AccountPage } from './account-page';
 import { AccountProvider } from './account-state';
 import { ComparePage } from './compare-page';
 import { CompareProvider } from './compare-state';
+import { LanguageProvider } from './language';
+import { SearchPage } from './search-ui';
+import { searchQuery } from './site-search';
 
 const routes = {
   index: Home, catalog: Catalog, favorites: Favorites,
   category: Category, product: Product, cart: CartPage, contacts: Contacts, about: About,
-  account: AccountPage, compare: ComparePage,
+  account: AccountPage, compare: ComparePage, search: SearchPage,
 };
 
 export function resolveRoute(name, query) {
@@ -44,19 +47,21 @@ export function App({ entry, query }) {
   }, []);
 
   return (
-    <AccountProvider>
-      <CartProvider>
-        <CompareProvider>
-          <FavoritesProvider>
-            <Header page={entry} compact={compact} />
-            <main id="main" className={entry === 'index' ? 'page-main page-main--home' : 'container page-main'} tabIndex={-1}>
-              <Content query={query} />
-            </main>
-            <Footer />
-            <FloatingTools showTop={showTop} />
-          </FavoritesProvider>
-        </CompareProvider>
-      </CartProvider>
-    </AccountProvider>
+    <LanguageProvider entry={entry} query={query}>
+      <AccountProvider>
+        <CartProvider>
+          <CompareProvider>
+            <FavoritesProvider>
+              <Header page={entry} compact={compact} search={entry === 'search' ? searchQuery(query.get('q')) : ''} />
+              <main id="main" className={entry === 'index' ? 'page-main page-main--home' : 'container page-main'} tabIndex={-1}>
+                <Content query={query} />
+              </main>
+              <Footer />
+              <FloatingTools showTop={showTop} />
+            </FavoritesProvider>
+          </CompareProvider>
+        </CartProvider>
+      </AccountProvider>
+    </LanguageProvider>
   );
 }

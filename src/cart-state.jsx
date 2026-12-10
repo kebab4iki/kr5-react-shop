@@ -1,3 +1,4 @@
+import { useLanguage } from './language';
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { productsById } from './shop';
 
@@ -92,13 +93,14 @@ export function CartIcon() {
 }
 
 export function AddToCart({ product, primary = false }) {
+  const { t } = useLanguage();
   const { quantities, changeQuantity } = useCart();
   const quantity = quantities.get(product.id) ?? 0;
   const maximum = quantity >= maxCartQuantity;
   return (
     <button className={`button ${primary ? 'button--primary' : 'button--quiet'}`} type="button" disabled={maximum}
-      aria-label={`${maximum ? 'В корзине 99' : 'В корзину'}: ${product.name}`} onClick={() => changeQuantity(product.id, 1)}>
-      {maximum ? 'В корзине 99' : quantity ? `В корзину · ${quantity}` : 'В корзину'}
+      aria-label={`${maximum ? t('В корзине 99', '99 in cart') : t('В корзину', 'Add to cart')}: ${product.name}`} onClick={() => changeQuantity(product.id, 1)}>
+      {maximum ? t('В корзине 99', '99 in cart') : quantity ? t(`В корзину · ${quantity}`, `Add to cart · ${quantity}`) : t('В корзину', 'Add to cart')}
     </button>
   );
 }

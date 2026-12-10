@@ -15,6 +15,7 @@ const pageDetails = {
   cart: ['Корзина — Corekit', 'Корзина Corekit с расчётом стоимости товаров и доставки.'],
   account: ['Личный кабинет — Corekit', 'Профиль покупателя и история заказов в Corekit.'],
   compare: ['Сравнение товаров — Corekit', 'Сравнение цен и характеристик товаров в каталоге Corekit.'],
+  search: ['Поиск по сайту — Corekit', 'Поиск по товарам, категориям и страницам магазина Corekit.'],
   product: ['Карточка товара — Corekit', 'Фотографии, цена и характеристики товара из каталога Corekit.'],
   category: ['Категория каталога — Corekit', 'Товары выбранной категории Corekit с фотографиями, ценами и характеристиками.'],
 };
@@ -76,7 +77,7 @@ export function getSeo(entry, query = new URLSearchParams()) {
       structured: [breadcrumbs([['Каталог', absoluteUrl('catalog.html')], [category.name, canonical]])],
     };
   }
-  if (['cart', 'favorites', 'account', 'compare'].includes(entry)) return defaults;
+  if (['cart', 'favorites', 'account', 'compare', 'search'].includes(entry)) return defaults;
   const canonical = entry === 'index' ? siteUrl : absoluteUrl(`${entry}.html`);
   const structured = entry === 'index'
     ? [{ '@type': 'WebSite', name: 'Corekit', url: siteUrl, inLanguage: 'ru' }]
@@ -86,7 +87,7 @@ export function getSeo(entry, query = new URLSearchParams()) {
 
 export function seoPages() {
   return [
-    ...['index', 'catalog', 'about', 'contacts', 'favorites', 'cart', 'account', 'compare'].map((entry) => ({
+    ...['index', 'catalog', 'about', 'contacts', 'favorites', 'cart', 'account', 'compare', 'search'].map((entry) => ({
       entry, filename: `${entry}.html`, query: new URLSearchParams(),
     })),
     ...[...categories.map(({ id }) => ['category', id]), ...catalogProducts.map(({ id }) => ['product', id])].map(([entry, id]) => ({
