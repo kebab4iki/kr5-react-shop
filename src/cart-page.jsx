@@ -1,11 +1,11 @@
 import { useLanguage } from './language';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Breadcrumbs, ProductImage } from './components';
+import { Breadcrumbs, ProductImage, StoresLink } from './components';
 import { fullName, saveOrder } from './account-data';
 import { useAccount } from './account-state';
 import { calculateCart } from './cart-calculator';
 import { maxCartQuantity, useCart } from './cart-state';
-import { formatMoney, formatPrice, pageUrl, phonePattern, productUrl, productsById, storeContact } from './shop';
+import { formatMoney, formatPrice, pageUrl, phonePattern, productUrl, productsById } from './shop';
 
 const checkoutKey = 'corekit.kr5.checkout';
 
@@ -150,7 +150,7 @@ export function CartPage() {
                 <option value="courier">{t('Доставка по Москве', "Delivery in Moscow")}</option>
               </select>
             </div>
-            {delivery === 'pickup' ? <p className="cart-hint">{t(storeContact.address, storeContact.addressEn)}</p> : (
+            {delivery === 'pickup' ? <p className="cart-hint"><StoresLink /></p> : (
               <>
                 {totals && <p className="cart-hint">{t('Доставка', 'Delivery')} {formatMoney(totals.courierFee)}, {t('бесплатно от', 'free from')} {formatMoney(totals.freeDeliveryFrom)}.</p>}
                 {account && <div className="field">

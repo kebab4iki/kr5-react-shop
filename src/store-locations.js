@@ -16,7 +16,7 @@ export const stores = locations.map(([id, name, englishName, address, englishAdd
   id, latitude, longitude,
   name: `ТЦ «${name}»`, englishName: `${englishName} Shopping Center`,
   address: `г. Москва, ${address}`, englishAddress: `${englishAddress}, Moscow`,
-  hours: id === 'afimall' ? storeContact.hours : '',
+  ...(id === 'afimall' && { hours: storeContact.hours, floor: 3 }),
 }));
 
 export function normalizeLocationSearch(value) {

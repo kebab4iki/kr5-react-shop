@@ -1,6 +1,6 @@
 import { useLanguage } from './language';
 import { useEffect, useRef, useState } from 'react';
-import { Breadcrumbs, ProductBadges, ProductCard, ProductGallery } from './components';
+import { Breadcrumbs, ProductBadges, ProductCard, ProductGallery, StoresLink } from './components';
 import { AddToCart } from './cart-state';
 import { FavoriteButton, useFavorites } from './favorites';
 import { CompareLink, CompareToggle } from './compare-state';
@@ -374,10 +374,9 @@ export function Contacts() {
             <div><span>{t('Телефон', "Phone")}</span><a href={storeContact.phoneHref}>{storeContact.phone}</a></div>
             <div><span>{t('Электронная почта', "Email")}</span><a href={`mailto:${storeContact.email}`}>{storeContact.email}</a></div>
             <div><span>{t('Город', "City")}</span><strong>{t('Москва', "Moscow")}</strong></div>
-            <div><span>{t('Адрес', "Address")}</span><strong>{t(storeContact.address, storeContact.addressEn)}</strong></div>
+            <div><span>{t('Адреса', 'Locations')}</span><StoresLink /></div>
             <div><span>{t('Режим работы', "Opening hours")}</span><strong>{storeContact.hours}</strong></div>
           </address>
-          <a className="button button--outline contact-panel__stores" href={pageUrl('stores')}>{t('Все магазины', 'All stores')}</a>
         </section>
         <section className="surface contact-panel">
           <h2>{t('Заказы', "Orders")}</h2>

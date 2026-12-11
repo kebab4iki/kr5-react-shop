@@ -1,5 +1,5 @@
 import { useLanguage } from './language';
-import { Breadcrumbs } from './components';
+import { Breadcrumbs, StoresLink } from './components';
 import { responsiveSource } from './responsive-image';
 import { imageUrl, pageUrl, storeContact } from './shop';
 
@@ -72,7 +72,7 @@ export function About() {
         <div className="about-visit__panel surface">
           <div>
             <h3>{t('Где нас найти', "Find us")}</h3>
-            <p>{t(storeContact.address, storeContact.addressEn)}</p>
+            <StoresLink />
             <p>{storeContact.hours}</p>
             <a className="button button--outline" href={pageUrl('contacts')}>{t('Контакты', "Contacts")}</a>
           </div>

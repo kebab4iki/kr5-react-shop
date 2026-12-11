@@ -173,10 +173,15 @@ export function Header({ page, compact, search }) {
   );
 }
 
+export function StoresLink() {
+  const { t } = useLanguage();
+  return <a href={pageUrl('stores')}>{t('Наши магазины', 'Our stores')}</a>;
+}
+
 export function Footer() {
   const { t } = useLanguage();
   const contacts = [
-    ['⌖', t('Адрес', 'Address'), t(storeContact.address, storeContact.addressEn)],
+    ['⌖', t('Адреса', 'Locations'), <StoresLink />],
     ['☎︎', t('Телефон', 'Phone'), <a href={storeContact.phoneHref}>{storeContact.phone}</a>],
     ['◷', t('Режим работы', 'Opening hours'), storeContact.hours],
     ['✉︎', t('Почта', 'Email'), <a href={`mailto:${storeContact.email}`}>{storeContact.email}</a>],

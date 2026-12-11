@@ -953,7 +953,6 @@ button { cursor: pointer; }
 .contact-panel address { font-style: normal; display: grid; gap: .75rem; overflow-wrap: anywhere; }
 .contact-panel address div { display: grid; }
 .contact-panel address span { color: var(--muted); font-size: .88rem; }
-.contact-panel__stores { margin-top: 1.1rem; }
 
 .stores-heading { margin-bottom: clamp(1rem, 3vw, 1.8rem); }
 .stores-heading h1 { font-size: clamp(1.9rem, 4vw, 3.2rem); }

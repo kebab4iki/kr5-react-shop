@@ -1,5 +1,6 @@
 import { useLanguage } from './language';
-import { pageUrl, storeContact } from './shop';
+import { StoresLink } from './components';
+import { pageUrl } from './shop';
 
 export const shopQuestions = [
     {
@@ -23,9 +24,8 @@ export const shopQuestions = [
       topic: 'Адрес и режим работы',
       question: 'Где указаны адрес и часы работы?',
       englishQuestion: 'Where can I find the address and opening hours?',
-      englishAnswer: <>Visit the <a href={pageUrl('contacts')}>Contacts page</a> for our Moscow address, phone number and email. We are open {storeContact.hours}.</>,
-      answer: <>На странице <a href={pageUrl('contacts')}>«Контакты»</a> указан адрес в Москве — {storeContact.address}.
-        Режим работы — {storeContact.hours}. На этой же странице есть телефон и электронная почта.</>,
+      englishAnswer: <>Visit <StoresLink /> for store addresses and opening hours. Our phone number and email are on the <a href={pageUrl('contacts')}>Contacts page</a>.</>,
+      answer: <>Адреса и часы работы указаны на странице «<StoresLink />». Телефон и электронная почта есть в разделе <a href={pageUrl('contacts')}>«Контакты»</a>.</>,
     },
 ];
 

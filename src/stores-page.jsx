@@ -156,7 +156,9 @@ export function StoresPage({ query }) {
               <span className="store-card__icon"><StoreIcon /></span>
               <div>
                 <h2 id="store-detail-title">{mapTitle}</h2>
-                <p>{t(activeStore.address, activeStore.englishAddress)}</p>
+                <p>{t(activeStore.address, activeStore.englishAddress)}
+                  {activeStore.floor && t(`, этаж ${activeStore.floor}`, `, level ${activeStore.floor}`)}
+                </p>
               </div>
             </div>
             {activeStore.hours && (
